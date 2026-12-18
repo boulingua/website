@@ -3,14 +3,14 @@ title: "Design & colours"
 description: "The worksheet colours across Boulingua and the resource directory."
 ---
 
-The course cards, platform links and map markers use the colours of the printed worksheets. English is green, French is orange and German is blue. Grey marks the Ressourcen-Hub. Every colour has a written label so that the pages also work in greyscale.
+The colours used for course cards, platform links and map markers correspond to those of the printed worksheets. Green identifies English, orange French and blue German. Grey identifies the Ressourcen-Hub. The written labels distinguish the same categories in greyscale.
 
 {{< worksheet-palette >}}
 
 ## Light and dark mode
 
-Boulingua starts with your system setting. Use the sun or moon in the header to change the display. Your browser saves the choice locally when storage is available.
+The initial display follows your system setting. To switch modes, select the sun or moon in the header. If local storage is available, the browser retains your selection.
 
-The coloured edges and map dots keep their hue. Text uses a darker shade on pale paper and a lighter shade on dark backgrounds. Printable worksheets and original artwork keep their own colours.
+The hue of the coloured edges and map dots remains unchanged. Text appears darker on pale paper and lighter on dark backgrounds. Printable worksheets and original artwork retain their own colours.
 
 The [worksheet palette](https://github.com/boulingua/website/blob/main/data/worksheets.yaml) supplies these values. Languages in preparation use the shared [Boulingua kit](https://github.com/boulingua/kit) palette.

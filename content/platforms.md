@@ -3,18 +3,18 @@ title: "Platforms"
 date: 2025-01-01
 ---
 
-All three languages have **20 courses and 240 units**. Each course has twelve units. Choose one of five CEFR levels from A1 through C1, a G + M course for years 5–10 or an E course for years 5–13. Each collection includes worksheets, slides and optional practice assessments.
+For each of the three languages, **20 courses and 240 units** are available, with twelve units per course. Choose one of five CEFR levels from A1 through C1, a G + M course for years 5–10 or an E course for years 5–13. Each collection includes worksheets, slides and optional practice assessments.
 
 - [English · EFL](https://boulingua.github.io/efl/) covers listening, reading, speaking and writing in English.
 - [Français · FLE](https://boulingua.github.io/fle/) combines French dialogues, vocabulary and written and spoken tasks.
 - [Deutsch · DaF](https://boulingua.github.io/daf/) offers German-language study for school and independent learning.
 - [Ressourcen-Hub](https://boulingua.github.io/ressources/) lists resources for all three languages. Check the original provider’s reuse terms.
 
-[**Boulingua Lab**](../lab/) offers all 720 units as digital worksheets in a local Shiny app. Curriculum mappings are proposals. Review the tasks, timing and scoring before classroom use.
+[**Boulingua Lab**](../lab/) provides all 720 units as digital worksheets in a local Shiny app. The curriculum mappings are provisional. Check the tasks, timing and scoring before using the materials in class.
 
 ## Where the languages are spoken
 
-Select a capital or hover over a country to explore language estimates.
+To display the language estimates, select a capital or hover over a country.
 
 {{< worldmap >}}
 
