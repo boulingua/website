@@ -6,17 +6,18 @@ courses, resource catalogue and reading products. See the organisation's
 [architecture](https://github.com/boulingua/.github/blob/main/docs/suite-architecture.md)
 and this repository's [refinement record](REFINEMENT.md) for current scope.
 
-Live site: <https://boulingua.github.io/website/>. The local refinement candidate
-has not been deployed.
+The [public website](https://boulingua.github.io/website/) links to 60 courses with 720 units.
+[Lab](https://boulingua.github.io/website/lab/) explains the R package, the local
+Shiny app and optional on-device feedback. [Worksheet colours](data/worksheets.yaml)
+are shared by the course cards, links and world map. The header offers light and
+dark modes. A manual choice takes precedence over the system setting.
 
 ## Build and preview
 
-Prerequisites: Hugo extended 0.159.2, Go 1.26.1, Python 3.12 and Node 22.
-Place matching `kit`, `curriculum`, `.github` and `website` checkouts beside one
-another. The refinement candidate requires its matching unpublished checkouts;
-existing public dependency tags do not contain these changes yet.
-
-From this repository:
+Use Hugo extended 0.159.2, Go 1.26.1, Python 3.12 and Node 22.
+Place `kit`, `curriculum`, `.github` and `website` checkouts beside one
+another. Use the revisions from [release-pins.json](release-pins.json).
+Run these commands from this repository.
 
 ```sh
 python3.12 -m venv .venv

@@ -28,7 +28,7 @@ enableRobotsTXT = true
   # of the kit's head partial.
   font_preload = [
     "fonts/source-sans-3-v19-latin_latin-ext-regular.woff2",
-    "fonts/jetbrains-mono-v24-latin_latin-ext-regular.woff2",
+    "fonts/source-sans-3-v19-latin_latin-ext-700.woff2",
   ]
   license = "CC BY-SA 4.0"
   author = "S. Le Boulanger"
@@ -43,6 +43,8 @@ enableRobotsTXT = true
   hideCredits = false
   since = 2025
   colorScheme = "auto"
+  # Resolve the selected scheme in the header before the first paint.
+  disableDefaultJsScripts = true
   # Disable the theme's floating toggle; the navbar #dark-mode-toggle is the single control.
   hideColorSchemeToggle = true
   customCSS = ["css/tokens.css", "css/custom.css"]
@@ -59,17 +61,21 @@ enableRobotsTXT = true
   weight = 1
   url = "https://github.com/boulingua"
 
-# Top-level nav grouped into three: the products (Platforms), everything
-# about the project (About ▾), and the formal pages (Legal ▾).
+# Main navigation
 [[menu.main]]
   name = "Platforms"
   weight = 1
   url = "platforms/"
 
 [[menu.main]]
+  name = "Lab"
+  weight = 2
+  url = "lab/"
+
+[[menu.main]]
   identifier = "about"
   name = "About"
-  weight = 2
+  weight = 3
   url = "about/"
 [[menu.main]]
   parent = "about"
@@ -90,7 +96,7 @@ enableRobotsTXT = true
 [[menu.main]]
   identifier = "legal"
   name = "Legal"
-  weight = 3
+  weight = 4
   url = "#"
 [[menu.main]]
   parent = "legal"

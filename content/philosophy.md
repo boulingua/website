@@ -16,7 +16,7 @@ Six principles shape every decision behind boulingua.
       </svg>
     </div>
     <h3>Open access</h3>
-    <p>Education materials should be free to use, share, and adapt. Boulingua draws only on openly licensed sources and publishes everything under open licences — MIT for code, CC-BY-SA 4.0 for content. No paywalls, no logins, no tracking.</p>
+    <p>Education materials should be free to use, share, and adapt. Boulingua draws only on openly licensed sources and publishes everything under open licences — MIT for code, CC-BY-SA 4.0 for content. You can read and download the materials without paying or signing in.</p>
   </div>
 
   <div class="philosophy-panel">

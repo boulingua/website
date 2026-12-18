@@ -1,0 +1,24 @@
+{{ $p := hugo.Data.worksheets }}
+:root {
+  --ink: {{ $p.ink }};
+  --muted: {{ $p.muted }};
+  --white: {{ $p.paper }};
+  --night: {{ $p.night }};
+  --surface: {{ $p.surface }};
+  --bright: {{ $p.bright }};
+  --subtle: {{ $p.subtle }};
+  {{ range $p.courses }}
+  --{{ .code }}: {{ .accent }};
+  --{{ .code }}-text: {{ .text }};
+  --{{ .code }}-paper: {{ .paper }};
+  --{{ .code }}-night: {{ .night }};
+  --{{ .code }}-bright: {{ .bright }};
+  {{ end }}
+}
+{{ range $p.courses }}
+[data-code="{{ .code }}"], a[href^="https://boulingua.github.io/{{ .code }}/"] {
+  --stripe: var(--{{ .code }});
+  --tone: light-dark(var(--{{ .code }}-text), var(--{{ .code }}-bright));
+  --panel: light-dark(var(--{{ .code }}-paper), var(--{{ .code }}-night));
+}
+{{ end }}

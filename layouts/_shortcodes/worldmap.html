@@ -2,6 +2,7 @@
      inhabitants who speak an offered language (darker = more; approximate). A coloured
      dot marks the capital of every covered country. Natural Earth 110m, public domain. */}}
 {{- $acc := dict -}}{{- range hugo.Data.accents -}}{{- $acc = merge $acc (dict .code .accent) -}}{{- end -}}
+{{- range hugo.Data.worksheets.courses }}{{ $acc = merge $acc (dict .code .accent) }}{{ end -}}
 <figure class="worldmap">
   <div class="worldmap-stage">
     <svg class="worldmap-svg" viewBox="0 20 1000 385" role="img" aria-label="World map of boulingua languages" preserveAspectRatio="xMidYMid meet">
@@ -62,7 +63,7 @@ body.colorscheme-dark .wm-dot{stroke:#1c1f26}
 .wm-leg a{display:inline;cursor:pointer}
 .wm-sw{width:13px;height:13px;border-radius:50%;display:inline-block;flex:none;border:1px solid rgba(0,0,0,.15)}
 .wm-badge{font-size:.6rem;text-transform:uppercase;letter-spacing:.05em;border-radius:3px;padding:.02rem .3rem;line-height:1.55;font-weight:600}
-.wm-live{color:#fff;background:var(--boulingua-cefr-a,#4CAF50)}
+.wm-leg.wm-active .wm-live{background:var(--panel);color:var(--tone)}
 .wm-soon{border:1px solid currentColor}
 .wm-leg.wm-upcoming{opacity:.74}
 .wm-leg.is-hi{opacity:1;font-weight:600}

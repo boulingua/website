@@ -61,6 +61,17 @@ Abrechnung urheberrechtlicher Vergütungsansprüche. Weitere Informationen
 sowie Widerspruchsmöglichkeiten finden sich unter
 [https://www.vgwort.de/datenschutz.html](https://www.vgwort.de/datenschutz.html).
 
+## Darstellung und lokale Lernanwendung
+
+Die Website übernimmt zunächst den hellen oder dunklen Modus Ihres Geräts.
+Wenn Sie die Darstellung wechseln, speichert der Browser die Auswahl
+unter `colorscheme` im lokalen Webspeicher, sofern dieser verfügbar ist.
+Sie können die Einstellung über die Websitedaten Ihres Browsers entfernen.
+
+Die Seite „Lab“ beschreibt eine separat auf Ihrem Computer installierte
+Lernanwendung. Eingaben und Lernfortschritte der lokalen Anwendung werden
+nicht an diese Website übermittelt.
+
 ## 5. Externe Links
 
 Die Website enthält Links zu externen Websites Dritter (insbesondere zu den

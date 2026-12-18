@@ -36,3 +36,10 @@ shortcodes:
     latex_deferred: Homepage navigation has no worksheet equivalent.
     owns: [home-cards, home-card]
     a11y: Each card has one descriptive link and its language written out.
+  - name: worksheet-palette
+    kind: furniture
+    html: layouts/_shortcodes/worksheet-palette.html
+    latex: null
+    latex_deferred: The palette key appears only in the portal design guide.
+    owns: [palette-key]
+    a11y: Collection names and colour codes accompany every swatch.

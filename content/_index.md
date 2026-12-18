@@ -3,7 +3,7 @@ title: "boulingua"
 description: "Multilingual Teaching Platform"
 ---
 
-Open teaching materials for English, German and French. Choose a course to find lessons and classroom activities.
+Open language courses for classrooms and independent study.
 
 {{< course-cards >}}
 

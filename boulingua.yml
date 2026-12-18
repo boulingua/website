@@ -39,3 +39,4 @@ templates:
   - _shortcodes/worldmap.html
   - _shortcodes/upcoming-courses.html
   - _shortcodes/course-cards.html
+  - _shortcodes/worksheet-palette.html

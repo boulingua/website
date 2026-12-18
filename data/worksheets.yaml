@@ -1,0 +1,13 @@
+# Worksheet edition 1.1. Accents identify each collection in both modes.
+ink: "#142B3A"
+muted: "#384F5E"
+paper: "#FFFFFF"
+night: "#101C27"
+surface: "#192B3B"
+bright: "#EFF5FC"
+subtle: "#B7C7D6"
+courses:
+  - {code: efl, name: English, label: EFL, accent: "#3DBC74", text: "#177641", paper: "#E8F7EE", night: "#17362C", bright: "#7FE2AC"}
+  - {code: fle, name: Français, label: FLE, accent: "#F78212", text: "#9D530B", paper: "#FEF0E3", night: "#38291E", bright: "#FFB876"}
+  - {code: daf, name: Deutsch, label: DaF, accent: "#4680F6", text: "#1058E9", paper: "#E9F0FE", night: "#192E4C", bright: "#99BFFF"}
+  - {code: ressources, name: "Ressourcen-Hub", label: Resources, accent: "#818A94", text: "#48535F", paper: "#F0F2F4", night: "#2B333C", bright: "#CFD6DE"}

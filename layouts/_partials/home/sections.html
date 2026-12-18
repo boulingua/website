@@ -1,34 +1,29 @@
-{{/* boulingua home: platform lead + sister-site cards (accent per language). */}}
-{{- $a := dict -}}{{- range hugo.Data.accents -}}{{- $a = merge $a (dict .code .) -}}{{- end -}}
-<section class="container home-cards-wrap">
+<section class="container home-cards-wrap" aria-label="Courses and study tools">
   <div class="home-cards">
-    <a class="home-card" style="--c:{{ (index $a "efl").accent }};--night:{{ (index $a "efl").dark }}" href="https://boulingua.github.io/efl/">
-      <span class="home-card-code">EFL · English</span>
-      <span class="home-card-title">English as a Foreign Language</span>
-      <span class="home-card-desc">180 units, Klassen 5–13, two tracks with G/M/E differentiation.</span>
-      <span class="home-card-go">Open the course ↗</span>
+    {{ range first 3 hugo.Data.worksheets.courses }}
+    <a class="home-card" data-code="{{ .code }}" href="https://boulingua.github.io/{{ .code }}/">
+      <span class="home-card-code">{{ .label }} <span aria-hidden="true">↗</span></span>
+      <span class="home-card-title" lang="{{ index (dict "daf" "de" "efl" "en" "fle" "fr") .code }}">{{ .name }}</span>
+      <span>20 courses · 240 units</span>
+      <span class="home-card-go">A1–C1 · Years 5–13</span>
     </a>
-    <a class="home-card" style="--c:{{ (index $a "fle").accent }};--night:{{ (index $a "fle").dark }}" href="https://boulingua.github.io/fle/">
-      <span class="home-card-code">FLE · Français</span>
-      <span class="home-card-title">Français Langue Étrangère</span>
-      <span class="home-card-desc">156 unités, classes 6–13, différenciation G/M/E.</span>
-      <span class="home-card-go">Open the course ↗</span>
+    {{ end }}
+  </div>
+  <div class="tool-links">
+    <a class="home-card lab-link" href="{{ "lab/" | relLangURL }}">
+      <span class="home-card-code">Study offline <span aria-hidden="true">→</span></span>
+      <span class="home-card-title">Boulingua Lab</span>
+      <span>Practise on illustrated worksheets in a local Shiny app. Save your progress and get optional feedback.</span>
     </a>
-    <a class="home-card" style="--c:{{ (index $a "daf").accent }};--night:{{ (index $a "daf").dark }}" href="https://boulingua.github.io/daf/">
-      <span class="home-card-code">DaF · Deutsch</span>
-      <span class="home-card-title">Deutsch als Fremdsprache</span>
-      <span class="home-card-desc">60 Einheiten, Niveau A1–C1, nach GER-Stufen geordnet.</span>
-      <span class="home-card-go">Open the course ↗</span>
-    </a>
-    <a class="home-card" style="--c:var(--boulingua-accent)" href="https://boulingua.github.io/ressources/">
-      <span class="home-card-code">Ressourcen-Hub</span>
-      <span class="home-card-title">Curated open teaching resources</span>
-      <span class="home-card-desc">Teaching resources for English, French and German.</span>
-      <span class="home-card-go">Browse resources ↗</span>
+    <a class="home-card" data-code="ressources" href="https://boulingua.github.io/ressources/">
+      <span class="home-card-code">Teaching resources <span aria-hidden="true">↗</span></span>
+      <span class="home-card-title" lang="de">Ressourcen-Hub</span>
+      <span>Find classroom materials by language, level, skill and licence.</span>
     </a>
   </div>
-  <p class="home-cards-more"><strong>Coming soon</strong> ·
-    <a href="{{ "platforms/" | relLangURL }}#coming-soon">{{ len (where hugo.Data.worldmap "status" "upcoming") }} more languages</a>
+  <p class="home-cards-more">
+    <a href="{{ "platforms/" | relLangURL }}">All platforms and the world map</a> ·
+    <a href="{{ "platforms/" | relLangURL }}#coming-soon">{{ len (where hugo.Data.worldmap "status" "upcoming") }} languages in preparation</a> ·
+    <a href="https://github.com/boulingua">GitHub</a>
   </p>
-  <p class="home-cards-more"><a href="{{ "platforms/" | relLangURL }}">Explore all platforms and the world map →</a></p>
 </section>

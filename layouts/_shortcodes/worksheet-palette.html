@@ -1,0 +1,10 @@
+<ul class="palette-key">
+  {{ range hugo.Data.worksheets.courses }}
+  <li data-code="{{ .code }}">
+    <strong>{{ .name }}</strong>
+    <span>Accent <code>{{ .accent }}</code></span>
+    <span>Text on light <code>{{ .text }}</code></span>
+    <span>Text on dark <code>{{ .bright }}</code></span>
+  </li>
+  {{ end }}
+</ul>
