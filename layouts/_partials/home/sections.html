@@ -1,31 +1,34 @@
 {{/* boulingua home: platform lead + sister-site cards (accent per language). */}}
-{{- $a := dict -}}{{- range hugo.Data.accents -}}{{- $a = merge $a (dict .code .accent) -}}{{- end -}}
+{{- $a := dict -}}{{- range hugo.Data.accents -}}{{- $a = merge $a (dict .code .) -}}{{- end -}}
 <section class="container home-cards-wrap">
   <div class="home-cards">
-    <a class="home-card" style="--c:{{ index $a "efl" }}" href="https://boulingua.github.io/efl/">
+    <a class="home-card" style="--c:{{ (index $a "efl").accent }};--night:{{ (index $a "efl").dark }}" href="https://boulingua.github.io/efl/">
       <span class="home-card-code">EFL · English</span>
       <span class="home-card-title">English as a Foreign Language</span>
-      <span class="home-card-desc">~180 units, Klassen 5–13, two tracks with G/M/E differentiation.</span>
+      <span class="home-card-desc">180 units, Klassen 5–13, two tracks with G/M/E differentiation.</span>
       <span class="home-card-go">Open the course ↗</span>
     </a>
-    <a class="home-card" style="--c:{{ index $a "fle" }}" href="https://boulingua.github.io/fle/">
+    <a class="home-card" style="--c:{{ (index $a "fle").accent }};--night:{{ (index $a "fle").dark }}" href="https://boulingua.github.io/fle/">
       <span class="home-card-code">FLE · Français</span>
       <span class="home-card-title">Français Langue Étrangère</span>
-      <span class="home-card-desc">~156 unités, classes 6–13, différenciation G/M/E.</span>
+      <span class="home-card-desc">156 unités, classes 6–13, différenciation G/M/E.</span>
       <span class="home-card-go">Open the course ↗</span>
     </a>
-    <a class="home-card" style="--c:{{ index $a "daf" }}" href="https://boulingua.github.io/daf/">
+    <a class="home-card" style="--c:{{ (index $a "daf").accent }};--night:{{ (index $a "daf").dark }}" href="https://boulingua.github.io/daf/">
       <span class="home-card-code">DaF · Deutsch</span>
       <span class="home-card-title">Deutsch als Fremdsprache</span>
-      <span class="home-card-desc">~60 Einheiten, Niveau A1–C1, nach GER-Stufen geordnet.</span>
+      <span class="home-card-desc">60 Einheiten, Niveau A1–C1, nach GER-Stufen geordnet.</span>
       <span class="home-card-go">Open the course ↗</span>
     </a>
-    <a class="home-card" style="--c:#1A73E8" href="https://boulingua.github.io/ressources/">
+    <a class="home-card" style="--c:var(--boulingua-accent)" href="https://boulingua.github.io/ressources/">
       <span class="home-card-code">Ressourcen-Hub</span>
       <span class="home-card-title">Curated open teaching resources</span>
-      <span class="home-card-desc">48 free, openly-licensed resources for English, French and German.</span>
+      <span class="home-card-desc">Teaching resources for English, French and German.</span>
       <span class="home-card-go">Browse resources ↗</span>
     </a>
   </div>
-  <p class="home-cards-more"><a href="{{ "platforms/" | relLangURL }}">Explore the whole language family on the world map →</a></p>
+  <p class="home-cards-more"><strong>Coming soon</strong> ·
+    <a href="{{ "platforms/" | relLangURL }}#coming-soon">{{ len (where hugo.Data.worldmap "status" "upcoming") }} more languages</a>
+  </p>
+  <p class="home-cards-more"><a href="{{ "platforms/" | relLangURL }}">Explore all platforms and the world map →</a></p>
 </section>

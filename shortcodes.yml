@@ -22,3 +22,17 @@ shortcodes:
       the three live courses link out from their dots. The map is decorative
       relative to the list beneath it, which carries the same information in
       reading order.
+  - name: upcoming-courses
+    kind: furniture
+    html: layouts/_shortcodes/upcoming-courses.html
+    latex: null
+    latex_deferred: The course directory appears only on the website.
+    owns: [language-list, language-status]
+    a11y: Each list item includes a visible status and has no link to unpublished material.
+  - name: course-cards
+    kind: furniture
+    html: layouts/_shortcodes/course-cards.html
+    latex: null
+    latex_deferred: Homepage navigation has no worksheet equivalent.
+    owns: [home-cards, home-card]
+    a11y: Each card has one descriptive link and its language written out.

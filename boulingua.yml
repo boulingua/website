@@ -37,3 +37,5 @@ templates:
   - _partials/home/extensions.html
   - _partials/home/sections.html
   - _shortcodes/worldmap.html
+  - _shortcodes/upcoming-courses.html
+  - _shortcodes/course-cards.html

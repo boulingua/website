@@ -72,11 +72,9 @@ reversible practice rules to supported web pages as a sideloaded Chrome
 extension. The substitutions are simplified reading exercises; they do not
 translate text or establish pronunciation equivalence or learning effectiveness.
 
-## In Vorbereitung
+## Coming soon
 
-These courses have repositories and development plans. Their review drafts,
-where available, are not approved teaching releases. Read each course's status
-page for what is currently available. The list uses the shared language registry
-also used by the map and [design page](/design/).
+The following courses are in preparation. Lessons, assessments and downloads
+will stay offline until their review is complete.
 
-{{< languages >}}
+{{< upcoming-courses >}}

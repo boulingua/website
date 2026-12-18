@@ -1,0 +1,13 @@
+{{- $colours := dict -}}
+{{- range hugo.Data.accents -}}
+  {{- $colours = merge $colours (dict .code .accent) -}}
+{{- end -}}
+<ul class="language-list">
+  {{- range sort (where hugo.Data.worldmap "status" "upcoming") "lang" -}}
+    <li data-code="{{ .code }}">
+      <span class="language-dot" style="background:{{ index $colours .code }}" aria-hidden="true"></span>
+      <span>{{ .lang }}</span> <code>{{ .code }}</code>
+      <span class="language-status">Coming soon</span>
+    </li>
+  {{- end -}}
+</ul>
