@@ -36,7 +36,9 @@ templates:
   - _partials/home/author.html
   - _partials/home/extensions.html
   - _partials/home/sections.html
+  - _partials/home/practice.html
   - _shortcodes/worldmap.html
-  - _shortcodes/upcoming-courses.html
+  - _shortcodes/practice-courses.html
+  - _shortcodes/partner.html
   - _shortcodes/course-cards.html
   - _shortcodes/worksheet-palette.html

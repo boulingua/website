@@ -19,16 +19,16 @@ shortcodes:
     owns: [worldmap, worldmap-dot, worldmap-tooltip]
     a11y: >-
       Each capital dot carries the language name as text, not colour alone, and
-      the three live courses link out from their dots. The map is decorative
-      relative to the list beneath it, which carries the same information in
+      all capitals link to the corresponding course. A skip link bypasses the map. Every link has a text equivalent
+      in the list beneath it, which carries the same information in
       reading order.
-  - name: upcoming-courses
+  - name: practice-courses
     kind: furniture
-    html: layouts/_shortcodes/upcoming-courses.html
+    html: layouts/_shortcodes/practice-courses.html
     latex: null
     latex_deferred: The course directory appears only on the website.
-    owns: [language-list, language-status]
-    a11y: Each list item includes a visible status and has no link to unpublished material.
+    owns: [practice-languages]
+    a11y: Each link names its language. A heading and surrounding text identify the practice editions.
   - name: course-cards
     kind: furniture
     html: layouts/_shortcodes/course-cards.html
@@ -43,3 +43,10 @@ shortcodes:
     latex_deferred: The palette key appears only in the portal design guide.
     owns: [palette-key]
     a11y: Collection names and colour codes accompany every swatch.
+  - name: partner
+    kind: furniture
+    html: layouts/_shortcodes/partner.html
+    latex: null
+    latex_deferred: The portal links to the existing printable worksheets in each course.
+    owns: [pair-choose, pair-result]
+    a11y: Labelled selectors, a live status and separate native disclosures for the text and answer. Each edition sets the passage language and direction.

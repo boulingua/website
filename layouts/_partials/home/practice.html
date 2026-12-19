@@ -1,0 +1,11 @@
+{{- $colours := dict -}}
+{{- range hugo.Data.accents -}}
+  {{- $colours = merge $colours (dict .code .accent) -}}
+{{- end -}}
+<ul class="practice-languages" aria-label="Open practice editions">
+  {{- range sort (where hugo.Data.worldmap "status" "practice") "lang" -}}
+    <li data-code="{{ .code }}">
+      <a href="{{ .url }}" style="--course-dot:{{ index $colours .code }}">{{ .lang }} <span aria-hidden="true">↗</span></a>
+    </li>
+  {{- end -}}
+</ul>

@@ -9,6 +9,12 @@
     </a>
     {{ end }}
   </div>
+  <section class="practice-hub" aria-labelledby="more-languages">
+    <h2 id="more-languages">Practice in 15 more languages</h2>
+    <p>Read, write and check your answers with German instructions. These open editions await language and classroom review.</p>
+    {{ partial "home/practice.html" . }}
+    <p><a href="{{ "platforms/" | relLangURL }}#partner">Practise in pairs with a reader and a listener →</a></p>
+  </section>
   <div class="tool-links">
     <a class="home-card lab-link" href="{{ "lab/" | relLangURL }}">
       <span class="home-card-code">Study offline <span aria-hidden="true">→</span></span>
@@ -23,7 +29,6 @@
   </div>
   <p class="home-cards-more">
     <a href="{{ "platforms/" | relLangURL }}">All platforms and the world map</a> ·
-    <a href="{{ "platforms/" | relLangURL }}#coming-soon">{{ len (where hugo.Data.worldmap "status" "upcoming") }} languages in preparation</a> ·
     <a href="https://github.com/boulingua">GitHub</a>
   </p>
 </section>

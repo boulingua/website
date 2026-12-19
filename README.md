@@ -1,12 +1,12 @@
 # Boulingua website
 
 The suite's public introduction, language map and navigation hub, authored by
-S. Le Boulanger. It connects the three established courses, fifteen developing
-courses, resource catalogue and reading products. See the organisation's
+S. Le Boulanger. It connects the three original collections, fifteen open practice
+editions, resource catalogue and reading products. See the organisation's
 [architecture](https://github.com/boulingua/.github/blob/main/docs/suite-architecture.md)
 and this repository's [refinement record](REFINEMENT.md) for current scope.
 
-The [public website](https://boulingua.github.io/website/) links to 60 courses with 720 units.
+The [public website](https://boulingua.github.io/website/) links to 60 original courses with 720 units and 300 practice courses with 3,600 units.
 [Lab](https://boulingua.github.io/website/lab/) explains the R package, the local
 Shiny app and optional on-device feedback. [Worksheet colours](data/worksheets.yaml)
 are shared by the course cards, links and world map. The header offers light and
@@ -40,3 +40,5 @@ commands; reuse an existing matching workspace/link on subsequent runs.
 Code is MIT; original content is CC BY-SA 4.0. Third-party assets retain their
 documented licences. Release/deployment requires compatible published pins and
 observed hosted checks; a local build alone is not a production deployment.
+
+The partner activity on the platforms page reads a live course index and one lesson on request. The unit link, reading passage, second question and suggested answer come from the same edition. It stores no answers or recordings. Check both the language and reading direction when testing new courses. If a course layout changes, check the text selectors in layouts/_shortcodes/partner.html.

@@ -1,0 +1,126 @@
+<section id="partner" lang="de" aria-labelledby="partner-heading">
+  <h3 id="partner-heading">Zu zweit üben</h3>
+  <p>Wählt eine Einheit. Lest beide zuerst die Frage. Eine Person bekommt den Text, die andere hört zu. Für die nächste Runde tauscht ihr die Rollen.</p>
+  <noscript>Öffnet oben einen Kurs. Nehmt zum Vorlesen den Text unter „Lesen und verstehen“ und dazu die zweite Frage unter „Üben“.</noscript>
+  <form class="pair-choose" hidden>
+    <label>Sprache
+      <select name="language">
+        {{ $names := dict "afl" "Arabisch" "cfl" "Chinesisch" "gfl" "Griechisch" "ils" "Italienisch" "jfl" "Japanisch" "lle" "Latein" "nvt" "Niederländisch" "nsf" "Norwegisch" "pfa" "Persisch" "pfl" "Polnisch" "ple" "Portugiesisch" "rki" "Russisch" "ele" "Spanisch" "tfl" "Türkisch" "ufl" "Ukrainisch" }}
+        {{ range $code, $name := $names }}
+          {{ $match := index (where hugo.Data.worldmap "code" $code) 0 }}
+          <option value="{{ $code }}" data-url="{{ $match.url }}" {{ if eq $code "ele" }}selected{{ end }}>{{ $name }}</option>
+        {{ end }}
+      </select>
+    </label>
+    <label>Kurs
+      <select name="course">
+        <optgroup label="Stufe">
+          {{ range slice "A1" "A2" "B1" "B2" "C1" }}<option value="kurs-{{ lower . }}">{{ . }}</option>{{ end }}
+        </optgroup>
+        <optgroup label="G+M">
+          {{ range seq 5 10 }}<option value="track-gm-kl{{ printf "%02d" . }}">G+M · Klasse {{ . }}</option>{{ end }}
+        </optgroup>
+        <optgroup label="E">
+          {{ range seq 5 13 }}<option value="track-e-kl{{ printf "%02d" . }}">E · Klasse {{ . }}</option>{{ end }}
+        </optgroup>
+      </select>
+    </label>
+    <label>Einheit
+      <select name="unit">{{ range seq 1 12 }}<option value="{{ printf "%02d" . }}">{{ . }}</option>{{ end }}</select>
+    </label>
+    <button type="submit">Aufgabe laden</button>
+  </form>
+  <div role="status"></div>
+  <div class="pair-result" hidden>
+    <h4></h4>
+    <p class="pair-question"></p>
+    <details>
+      <summary>Vorlage für Person A</summary>
+      <p class="pair-role"></p>
+      <p class="pair-text"></p>
+    </details>
+    <p class="pair-reply"></p>
+    <details>
+      <summary>Antwort besprechen</summary>
+      <p class="pair-key"></p>
+      <p>Welche Stelle stützt eure Antwort? Wenn ihr zu einem anderen Ergebnis kommt, vergleicht die Formulierungen im Text. Mehrere Antworten können passen.</p>
+    </details>
+    <p><a class="pair-source">Zur Einheit mit allen Aufgaben</a> · S. Le Boulanger · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+  </div>
+</section>
+<script>
+(() => {
+  const box = document.getElementById("partner");
+  const find = selector => box.querySelector(selector);
+  const form = find("form");
+  const out = find(".pair-result");
+  const message = find('[role="status"]');
+  const language = form.elements.language;
+  const course = form.elements.course;
+  const unit = form.elements.unit;
+  let active;
+  function clear() {
+    active?.abort();
+    out.hidden = true;
+    message.replaceChildren();
+    box.querySelectorAll("details").forEach(d => { d.open = false; });
+  }
+  async function load(url, signal) {
+    const response = await fetch(url, {signal, credentials:"omit", redirect:"error"});
+    if (!response.ok) throw new Error("Course unavailable");
+    // Parse in an inert template. Only the four text fields enter the page.
+    const source = document.createElement("template");
+    source.innerHTML = await response.text();
+    return source.content;
+  }
+  form.addEventListener("change", clear);
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    clear();
+    active = new AbortController();
+    const signal = active.signal;
+    const root = new URL(course.value + "/", language.selectedOptions[0].dataset.url);
+    const latin = language.value === "lle";
+    message.textContent = "Die Einheit wird geladen …";
+    try {
+      const index = await load(root, signal);
+      const prefix = root.pathname + "units/unit" + unit.value + "-";
+      const anchor = [...index.querySelectorAll("article a[href]")].find(el => {
+        const path = el.getAttribute("href");
+        return path.startsWith(prefix) && path.endsWith("/") && !path.endsWith("-exam/");
+      });
+      const url = new URL(anchor.getAttribute("href"), root);
+      if (url.origin !== root.origin || !url.pathname.startsWith(prefix)) throw new Error("Unexpected link");
+      const page = await load(url, signal);
+      if (signal.aborted) return;
+      const reading = page.querySelector("article #input + .tl[lang]");
+      const question = page.querySelector('article #practise ~ h3[id^="aufgabe-2-"] + p');
+      const answer = page.querySelector('article details[data-role="key"] ol > li:nth-child(2)');
+      if (![reading, question, answer].every(el => el?.textContent.trim())) throw new Error("Incomplete exercise");
+      find("h4").textContent = language.selectedOptions[0].text + " · " + anchor.textContent.trim();
+      find(".pair-question").textContent = question.textContent.trim();
+      find(".pair-role").textContent = latin ?
+        "Lies die lateinische Vorlage abschnittsweise. Lass B eine Satzgrenze begründen und eine erste Übersetzung versuchen." :
+        "Lies den Text zweimal vor. Mache beim zweiten Mal Pausen an Sinneinheiten. Wiederhole auf Nachfrage eine Stelle im Wortlaut.";
+      const passage = find(".pair-text");
+      passage.lang = reading.lang;
+      passage.dir = ["ar","fa"].includes(reading.lang) ? "rtl" : "ltr";
+      passage.textContent = reading.textContent.trim();
+      find(".pair-reply").textContent = latin ?
+        "B nennt auf Deutsch eine mögliche Übersetzung und erklärt, welche Endung oder Wortgruppe die Entscheidung stützt. Vergleicht anschließend beide Fassungen." :
+        "B nennt nach dem ersten Hören das Thema und notiert beim zweiten Hören zwei Stichwörter. Dann beantwortet B die Frage und bittet in der Kurssprache um eine Wiederholung oder Präzisierung. A fasst zusammen, was B verstanden hat.";
+      find(".pair-key").textContent = answer.textContent.trim();
+      find(".pair-source").href = url.href;
+      out.hidden = false;
+      message.textContent = "Die Aufgabe ist bereit.";
+    } catch {
+      if (signal.aborted) return;
+      const link = document.createElement("a");
+      link.href = root.href;
+      link.textContent = "Kurs öffnen";
+      message.replaceChildren("Die Übung konnte nicht geladen werden. ", link);
+    }
+  });
+  form.hidden = false;
+})();
+</script>

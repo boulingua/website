@@ -222,3 +222,28 @@ body[class] .worldmap .wm-badge {font-size:1.15rem}
 body[class] .worldmap .worldmap-tip {font-size:1.45rem;white-space:normal;min-width:12rem;max-width:22rem}
 body[class] .worldmap .worldmap-tip .s {font-size:1.3rem}
 body[class] .worldmap .wm-cap:focus-visible {outline:2px solid currentColor}
+
+.practice-hub {margin-block:3.2rem}
+.practice-hub h2 {margin-bottom:.8rem}
+.practice-languages {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(19rem,100%),1fr));gap:.5rem 1.6rem;list-style:none;padding-inline-start:0;margin:1.6rem 0 2.4rem}
+.practice-languages li {margin:0;min-width:0}
+.practice-languages a {display:flex;align-items:center;gap:1rem;padding:.9rem .3rem;min-height:4.4rem;border-bottom:1px solid color-mix(in srgb,currentColor 22%,transparent);font-weight:600}
+.practice-languages a::before {content:"";flex:none;width:.95rem;height:.95rem;border-radius:50%;background:var(--course-dot)}
+.practice-languages a span {margin-inline-start:auto}
+.practice-languages a:focus-visible {outline:2px solid currentColor;outline-offset:2px}
+
+#partner{margin-block:2.6rem;padding:clamp(1.4rem,3vw,2.6rem);border:1px solid currentColor;border-radius:.7rem;scroll-margin-top:6rem}
+#partner h3,#partner h4{margin-top:0}
+#partner .pair-choose:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));align-items:end;gap:1.2rem}
+#partner label{font-weight:600;display:grid;gap:.45rem;min-width:0}
+#partner select,#partner button{font:inherit;font-size:1.65rem;min-width:0;min-height:4.6rem;padding:.7rem;border-radius:.45rem;border:1px solid currentColor}
+#partner button{cursor:pointer;background:var(--boulingua-fg);color:var(--boulingua-page-bg);font-weight:600}
+#partner select{color:var(--boulingua-fg);background:var(--boulingua-surface)}
+#partner :focus-visible{outline:2px solid var(--boulingua-fg);outline-offset:3px}
+#partner [role=status]:not(:empty){margin-top:1.5rem}
+#partner .pair-result{margin-top:1.8rem}
+#partner .pair-question{font-size:1.12em;font-weight:600}
+#partner details{padding:1.3rem .6rem;border-block:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+#partner summary{font-weight:600;cursor:pointer}
+#partner .pair-text{font-size:1.12em;text-align:start;line-height:1.7;border-inline-start:.35rem solid;padding-inline-start:1.2rem}
+#partner .pair-text[dir=rtl]{font-family:system-ui,sans-serif}

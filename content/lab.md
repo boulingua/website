@@ -1,14 +1,14 @@
 ---
 title: "Boulingua Lab"
-description: "Use the R package and local Shiny app to practise German, English or French with optional local feedback."
+description: "Use the R package and local Shiny app to practise in 18 languages with optional local feedback."
 ---
 
-**Boulingua Lab** provides all 720 units in a Shiny app that runs on your computer. Once installed, the app supports offline study from the first dialogue to the final practice assessment.
+**Boulingua Lab** includes 720 units in German, English and French in a Shiny app that runs on your computer. Once installed, the app supports offline study from the first dialogue to the final practice assessment.
 
 <div class="lab-links">
   <a href="https://github.com/boulingua/boulinguaLab#start-in-r">Package guide</a>
   <a href="https://github.com/boulingua/boulinguaLab">GitHub</a>
-  <a href="https://github.com/boulingua/boulinguaLab/releases/download/v0.3.0/boulingua.sqlite">Download all courses · SQLite</a>
+  <a href="https://github.com/boulingua/boulinguaLab/releases/download/v0.3.0/boulingua.sqlite">Download 60 bundled courses · SQLite</a>
 </div>
 
 ## Install the R package
@@ -17,11 +17,25 @@ Installation requires internet access and R 4.1 or later. Run the following comm
 
 ```r
 install.packages("remotes")
-remotes::install_github("boulingua/boulinguaLab@v0.3.0", upgrade = "never")
+remotes::install_github("boulingua/boulinguaLab@main", upgrade = "never")
 boulinguaLab::run_app()
 ```
 
 Download the illustrated guide for offline use in [English](https://github.com/boulingua/boulinguaLab/releases/download/v0.3.0/getting-started.html), [Deutsch](https://github.com/boulingua/boulinguaLab/releases/download/v0.3.0/getting-started-de.html) or [français](https://github.com/boulingua/boulinguaLab/releases/download/v0.3.0/getting-started-fr.html).
+
+## Optional editions
+
+The development version on GitHub can also open [15 practice editions](../platforms/#open-practice-editions) with German instructions. Each download adds 20 courses for one language. The drafts await language and classroom review. Microphone exercises are available in the three bundled languages.
+
+In the reading step, **Read with device voice** appears when the browser reports a matching local voice. It reads the passage only. Computer pronunciation may vary. These editions do not include reviewed recordings.
+
+Run the download once while online. For Spanish, use the code ele. Keep the saved file and use the last line to reopen it offline.
+
+~~~r
+boulinguaLab::practice_editions()
+boulinguaLab::download_practice("ele", "ele.sqlite")
+boulinguaLab::run_app(db = "ele.sqlite", interface = "de")
+~~~
 
 ## Work through a lesson in Shiny
 
