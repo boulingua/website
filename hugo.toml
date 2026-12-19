@@ -19,6 +19,7 @@ enableRobotsTXT = true
   category = "categories"
 
 [params]
+  customJS = ["js/explanations.js"]
   # The site's own registry key. Every kit script that needs to know which
   # accent, icon and LaTeX colour a repo owns reads this one value rather than
   # inferring it from the directory name — five repos were checked out under a
@@ -47,7 +48,7 @@ enableRobotsTXT = true
   disableDefaultJsScripts = true
   # Disable the theme's floating toggle; the navbar #dark-mode-toggle is the single control.
   hideColorSchemeToggle = true
-  customCSS = ["css/tokens.css", "css/custom.css"]
+  customCSS = ["css/tokens.css", "css/custom.css", "css/explanations.css"]
 
 [params.plausible]
   # Gate C9 compares this against the data-domain the layout emits. Five repos

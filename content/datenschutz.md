@@ -63,6 +63,15 @@ sowie Widerspruchsmöglichkeiten finden sich unter
 
 ## Darstellung und lokale Lernanwendung
 
+Wenn Sie den Sprachregler bedienen, speichert diese Seite Ihre Auswahl unter
+`boulingua.explanations.v1` im lokalen Speicher Ihres Browsers, sofern dieser
+verfügbar ist. Die Boulingua-Kursseiten und das Portal unter demselben
+Webursprung verwenden diese Einstellung gemeinsam. Ohne eine gespeicherte
+Auswahl wird Englisch verwendet. Sie können die Auswahl über die Websitedaten
+Ihres Browsers löschen. Der Regler lädt vorab übersetzte Texte von der
+jeweiligen Kursseite. Ihre Eingaben werden dafür an keinen Übersetzungsdienst
+geschickt.
+
 Die Website übernimmt zunächst den hellen oder dunklen Modus Ihres Geräts.
 Wenn Sie die Darstellung wechseln, speichert der Browser die Auswahl
 unter `colorscheme` im lokalen Webspeicher, sofern dieser verfügbar ist.

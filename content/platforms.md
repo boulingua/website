@@ -14,7 +14,7 @@ For each of the three original languages, **20 courses and 240 units** are avail
 
 ## Open practice editions
 
-Choose a language for 20 courses, 240 illustrated lessons and 240 practice assessments with public solutions. Tasks are in German. Latin focuses on reading and translation. Language review, curriculum alignment and classroom trials are pending. [Download an optional edition for Boulingua Lab](../lab/#optional-editions) to work offline.
+Choose a language for 20 courses, 240 illustrated lessons and 240 practice assessments with public solutions. Use the slider to change the language of explanations. Latin focuses on reading and translation. Language review, curriculum alignment and classroom trials are pending. [Download an optional edition for Boulingua Lab](../lab/#optional-editions) to work offline.
 
 {{< practice-courses >}}
 

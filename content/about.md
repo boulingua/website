@@ -8,7 +8,7 @@ S. Le Boulanger. It is built for language teachers and learners working in the
 German school system — specifically Gesamtschule — and for international
 learners of German following the Common European Framework of Reference (CEFR).
 
-The three original collections and [15 open practice editions](../platforms/#open-practice-editions) each offer 20 courses with 240 units. The additional editions have German instructions and await review. Choose a CEFR level from A1 to C1, a G + M course for years 5–10 or an E course for years 5–13. [Boulingua Lab](../lab/) pairs each worksheet with an interactive form for local practice. The [Ressourcen-Hub](https://boulingua.github.io/ressources/) collects additional teaching materials.
+The three original collections and [15 open practice editions](../platforms/#open-practice-editions) each offer 20 courses with 240 units. Choose the language of the explanations with the slider. The additional editions await review. Choose a CEFR level from A1 to C1, a G + M course for years 5–10 or an E course for years 5–13. [Boulingua Lab](../lab/) pairs each worksheet with an interactive form for local practice. The [Ressourcen-Hub](https://boulingua.github.io/ressources/) collects additional teaching materials.
 
 The curriculum links are proposals. Practice assessments have public solutions for self-checking. They require teacher review before classroom use and cannot certify a proficiency level.
 
