@@ -1,0 +1,1722 @@
+{
+ "kurs-a1": [
+  {
+   "unit": "/efl/kurs-a1/units/unit01-the-green-badge/",
+   "en": "The green badge",
+   "de": "Das grüne Abzeichen",
+   "fr": "Le badge vert",
+   "exam": "/efl/kurs-a1/units/unit01-the-green-badge-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit02-four-on-the-stairs/",
+   "en": "Four on the stairs",
+   "de": "Vier auf der Treppe",
+   "fr": "Quatre sur l'escalier",
+   "exam": "/efl/kurs-a1/units/unit02-four-on-the-stairs-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit03-a-room-for-jo/",
+   "en": "A room for Jo",
+   "de": "Ein Zimmer für Jo",
+   "fr": "Une chambre pour Jo",
+   "exam": "/efl/kurs-a1/units/unit03-a-room-for-jo-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit04-before-the-first-bus/",
+   "en": "Before the first bus",
+   "de": "Vor dem ersten Bus",
+   "fr": "Avant le premier bus",
+   "exam": "/efl/kurs-a1/units/unit04-before-the-first-bus-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit05-two-trays-for-lunch/",
+   "en": "Two trays for lunch",
+   "de": "Zwei Tabletts zum Mittagessen",
+   "fr": "Deux plateaux pour le déjeuner",
+   "exam": "/efl/kurs-a1/units/unit05-two-trays-for-lunch-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit06-the-last-three-pounds/",
+   "en": "The last three pounds",
+   "de": "Die letzten drei Pfund",
+   "fr": "Les trois derniers livres",
+   "exam": "/efl/kurs-a1/units/unit06-the-last-three-pounds-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit07-whose-coat-is-this/",
+   "en": "Whose coat is this?",
+   "de": "Wessen Mantel ist das?",
+   "fr": "À qui est ce manteau?",
+   "exam": "/efl/kurs-a1/units/unit07-whose-coat-is-this-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit08-turn-after-the-bakery/",
+   "en": "Turn after the bakery",
+   "de": "Wende dich nach der Bäckerei um",
+   "fr": "Tourne après la boulangerie",
+   "exam": "/efl/kurs-a1/units/unit08-turn-after-the-bakery-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit09-the-spare-racket/",
+   "en": "The spare racket",
+   "de": "Der Ersatzschläger",
+   "fr": "La raquette de secours",
+   "exam": "/efl/kurs-a1/units/unit09-the-spare-racket-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit10-rain-on-market-day/",
+   "en": "Rain on market day",
+   "de": "Regen am Markttag",
+   "fr": "Pluie le jour du marché",
+   "exam": "/efl/kurs-a1/units/unit10-rain-on-market-day-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit11-a-cake-for-ten/",
+   "en": "A cake for ten",
+   "de": "Ein Kuchen für zehn",
+   "fr": "Un gâteau pour dix",
+   "exam": "/efl/kurs-a1/units/unit11-a-cake-for-ten-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a1/units/unit12-see-you-on-platform-two/",
+   "en": "See you on platform two",
+   "de": "Wir sehen uns auf der Plattform 2",
+   "fr": "Rendez-vous sur la plateforme 2.",
+   "exam": "/efl/kurs-a1/units/unit12-see-you-on-platform-two-exam/"
+  }
+ ],
+ "kurs-a2": [
+  {
+   "unit": "/efl/kurs-a2/units/unit01-a-ticket-for-saturday/",
+   "en": "A ticket for Saturday",
+   "de": "Ein Ticket für Samstag",
+   "fr": "Un billet pour samedi",
+   "exam": "/efl/kurs-a2/units/unit01-a-ticket-for-saturday-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit02-the-borrowed-flat/",
+   "en": "The borrowed flat",
+   "de": "Die geliehene Wohnung",
+   "fr": "L'appartement emprunté",
+   "exam": "/efl/kurs-a2/units/unit02-the-borrowed-flat-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit03-the-moving-shift/",
+   "en": "The moving shift",
+   "de": "Die bewegte Verschiebung",
+   "fr": "Le changement de cap",
+   "exam": "/efl/kurs-a2/units/unit03-the-moving-shift-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit04-the-extra-bowl/",
+   "en": "The extra bowl",
+   "de": "Die Extra-Becke",
+   "fr": "Le bol supplémentaire",
+   "exam": "/efl/kurs-a2/units/unit04-the-extra-bowl-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit05-the-photo-in-the-drawer/",
+   "en": "The photo in the drawer",
+   "de": "Das Foto in der Schublade",
+   "fr": "La photo dans le tiroir",
+   "exam": "/efl/kurs-a2/units/unit05-the-photo-in-the-drawer-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit06-enough-for-soup/",
+   "en": "Enough for soup",
+   "de": "Genug für Suppe",
+   "fr": "Assez pour la soupe",
+   "exam": "/efl/kurs-a2/units/unit06-enough-for-soup-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit07-a-call-across-two-clocks/",
+   "en": "A call across two clocks",
+   "de": "Ein Anruf über zwei Uhren",
+   "fr": "Un appel sur deux horloges",
+   "exam": "/efl/kurs-a2/units/unit07-a-call-across-two-clocks-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit08-a-wet-weekend-away/",
+   "en": "A wet weekend away",
+   "de": "Ein nasses Wochenende entfernt",
+   "fr": "Un week-end humide loin",
+   "exam": "/efl/kurs-a2/units/unit08-a-wet-weekend-away-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit09-another-way-to-ask/",
+   "en": "Another way to ask",
+   "de": "Eine andere Möglichkeit zu fragen",
+   "fr": "Une autre façon de demander",
+   "exam": "/efl/kurs-a2/units/unit09-another-way-to-ask-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit10-two-days-at-the-bookshop/",
+   "en": "Two days at the bookshop",
+   "de": "Zwei Tage im Buchladen",
+   "fr": "Deux jours à la librairie",
+   "exam": "/efl/kurs-a2/units/unit10-two-days-at-the-bookshop-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit11-a-club-with-a-quieter-room/",
+   "en": "A club with a quieter room",
+   "de": "Ein Club mit einem ruhigeren Zimmer",
+   "fr": "Un club avec une chambre plus calme",
+   "exam": "/efl/kurs-a2/units/unit11-a-club-with-a-quieter-room-exam/"
+  },
+  {
+   "unit": "/efl/kurs-a2/units/unit12-the-shared-supper/",
+   "en": "The shared supper",
+   "de": "Das gemeinsame Abendessen",
+   "fr": "Le dîner partagé",
+   "exam": "/efl/kurs-a2/units/unit12-the-shared-supper-exam/"
+  }
+ ],
+ "kurs-b1": [
+  {
+   "unit": "/efl/kurs-b1/units/unit01-the-empty-plot/",
+   "en": "The empty plot",
+   "de": "Die leere Parzelle",
+   "fr": "La parcelle vide",
+   "exam": "/efl/kurs-b1/units/unit01-the-empty-plot-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit02-a-fair-rota/",
+   "en": "A fair rota",
+   "de": "Eine faire Rotation",
+   "fr": "Un bon rota",
+   "exam": "/efl/kurs-b1/units/unit02-a-fair-rota-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit03-the-misleading-invitation/",
+   "en": "The misleading invitation",
+   "de": "Die irreführende Einladung",
+   "fr": "L'invitation trompeuse",
+   "exam": "/efl/kurs-b1/units/unit03-the-misleading-invitation-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit04-an-inbox-after-the-flood/",
+   "en": "An inbox after the flood",
+   "de": "Ein Posteingang nach der Flut",
+   "fr": "Une boîte de réception après l'inondation",
+   "exam": "/efl/kurs-b1/units/unit04-an-inbox-after-the-flood-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit05-a-ferry-with-no-return/",
+   "en": "A ferry with no return",
+   "de": "Fähre ohne Rückkehr",
+   "fr": "Un ferry sans retour",
+   "exam": "/efl/kurs-b1/units/unit05-a-ferry-with-no-return-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit06-a-minute-on-the-air/",
+   "en": "A minute on the air",
+   "de": "Eine Minute in der Luft",
+   "fr": "Une minute à l'antenne",
+   "exam": "/efl/kurs-b1/units/unit06-a-minute-on-the-air-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit07-the-quiet-hour/",
+   "en": "The quiet hour",
+   "de": "Die ruhige Stunde",
+   "fr": "L'heure tranquille",
+   "exam": "/efl/kurs-b1/units/unit07-the-quiet-hour-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit08-the-tool-fund/",
+   "en": "The tool fund",
+   "de": "Der Tool Fund",
+   "fr": "Le fonds d'outils",
+   "exam": "/efl/kurs-b1/units/unit08-the-tool-fund-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit09-routes-back-home/",
+   "en": "Routes back home",
+   "de": "Routen nach Hause",
+   "fr": "Routes de retour",
+   "exam": "/efl/kurs-b1/units/unit09-routes-back-home-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit10-a-name-in-print/",
+   "en": "A name in print",
+   "de": "Ein Name in gedruckter Form",
+   "fr": "Un nom imprimé",
+   "exam": "/efl/kurs-b1/units/unit10-a-name-in-print-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit11-three-minutes-at-the-meeting/",
+   "en": "Three minutes at the meeting",
+   "de": "Drei Minuten bei der Sitzung",
+   "fr": "Trois minutes à la réunion",
+   "exam": "/efl/kurs-b1/units/unit11-three-minutes-at-the-meeting-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b1/units/unit12-a-trial-worth-keeping/",
+   "en": "A trial worth keeping",
+   "de": "Ein Prozess, der es wert ist, gehalten zu werden",
+   "fr": "Un procès qui mérite d'être tenu",
+   "exam": "/efl/kurs-b1/units/unit12-a-trial-worth-keeping-exam/"
+  }
+ ],
+ "kurs-b2": [
+  {
+   "unit": "/efl/kurs-b2/units/unit01-a-headline-outpaces-the-facts/",
+   "en": "A headline outpaces the facts",
+   "de": "Eine Schlagzeile übertrifft die Fakten",
+   "fr": "Un titre surpasse les faits",
+   "exam": "/efl/kurs-b2/units/unit01-a-headline-outpaces-the-facts-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit02-whose-answers-count/",
+   "en": "Whose answers count",
+   "de": "Wessen Antworten zählen",
+   "fr": "dont les réponses comptent",
+   "exam": "/efl/kurs-b2/units/unit02-whose-answers-count-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit03-wind-above-the-ridge/",
+   "en": "Wind above the ridge",
+   "de": "Wind über dem Kamm",
+   "fr": "Vent au-dessus de la crête",
+   "exam": "/efl/kurs-b2/units/unit03-wind-above-the-ridge-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit04-the-second-batch/",
+   "en": "The second batch",
+   "de": "Die zweite Charge",
+   "fr": "Le deuxième lot",
+   "exam": "/efl/kurs-b2/units/unit04-the-second-batch-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit05-the-letter-behind-the-quote/",
+   "en": "The letter behind the quote",
+   "de": "Der Brief hinter dem Zitat",
+   "fr": "La lettre derrière la citation",
+   "exam": "/efl/kurs-b2/units/unit05-the-letter-behind-the-quote-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit06-a-camera-at-the-gate/",
+   "en": "A camera at the gate",
+   "de": "Eine Kamera am Gate",
+   "fr": "Une caméra à la porte",
+   "exam": "/efl/kurs-b2/units/unit06-a-camera-at-the-gate-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit07-feedback-that-changes-a-draft/",
+   "en": "Feedback that changes a draft",
+   "de": "Feedback, das einen Entwurf ändert",
+   "fr": "Rétroaction qui modifie un projet",
+   "exam": "/efl/kurs-b2/units/unit07-feedback-that-changes-a-draft-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit08-the-interview-in-two-voices/",
+   "en": "The interview in two voices",
+   "de": "Interview mit zwei Stimmen",
+   "fr": "L'interview en deux voix",
+   "exam": "/efl/kurs-b2/units/unit08-the-interview-in-two-voices-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit09-from-minutes-to-a-message/",
+   "en": "From minutes to a message",
+   "de": "Von Minuten zu einer Nachricht",
+   "fr": "De minutes à un message",
+   "exam": "/efl/kurs-b2/units/unit09-from-minutes-to-a-message-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit10-two-reviews-of-one-room/",
+   "en": "Two reviews of one room",
+   "de": "Zwei Bewertungen von einem Raum",
+   "fr": "Deux avis d'une chambre",
+   "exam": "/efl/kurs-b2/units/unit10-two-reviews-of-one-room-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit11-the-strongest-objection/",
+   "en": "The strongest objection",
+   "de": "Der stärkste Einwand",
+   "fr": "La plus forte objection",
+   "exam": "/efl/kurs-b2/units/unit11-the-strongest-objection-exam/"
+  },
+  {
+   "unit": "/efl/kurs-b2/units/unit12-a-decision-with-a-review-date/",
+   "en": "A decision with a review date",
+   "de": "Eine Entscheidung mit Überprüfungstermin",
+   "fr": "Une décision avec une date de réexamen",
+   "exam": "/efl/kurs-b2/units/unit12-a-decision-with-a-review-date-exam/"
+  }
+ ],
+ "kurs-c1": [
+  {
+   "unit": "/efl/kurs-c1/units/unit01-the-grammar-of-an-apology/",
+   "en": "The grammar of an apology",
+   "de": "Die Grammatik einer Entschuldigung",
+   "fr": "La grammaire d'une excuse",
+   "exam": "/efl/kurs-c1/units/unit01-the-grammar-of-an-apology-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit02-a-photograph-without-a-date/",
+   "en": "A photograph without a date",
+   "de": "Ein Foto ohne Datum",
+   "fr": "Une photographie sans date",
+   "exam": "/efl/kurs-c1/units/unit02-a-photograph-without-a-date-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit03-a-city-measured-in-windows/",
+   "en": "A city measured in windows",
+   "de": "Eine Stadt, die in Fenstern gemessen wird",
+   "fr": "Une ville mesurée dans des fenêtres",
+   "exam": "/efl/kurs-c1/units/unit03-a-city-measured-in-windows-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit04-the-missing-line-break/",
+   "en": "The missing line break",
+   "de": "Der fehlende Line Break",
+   "fr": "La rupture de ligne manquante",
+   "exam": "/efl/kurs-c1/units/unit04-the-missing-line-break-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit05-who-speaks-for-the-harbour/",
+   "en": "Who speaks for the harbour",
+   "de": "Wer für den Hafen spricht",
+   "fr": "Qui parle pour le port",
+   "exam": "/efl/kurs-c1/units/unit05-who-speaks-for-the-harbour-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit06-two-sources-or-one/",
+   "en": "Two sources or one",
+   "de": "Zwei Quellen oder eine",
+   "fr": "Deux sources ou une",
+   "exam": "/efl/kurs-c1/units/unit06-two-sources-or-one-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit07-an-answer-to-a-different-question/",
+   "en": "An answer to a different question",
+   "de": "Eine Antwort auf eine andere Frage",
+   "fr": "Une réponse à une autre question",
+   "exam": "/efl/kurs-c1/units/unit07-an-answer-to-a-different-question-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit08-what-a-summary-can-afford-to-lose/",
+   "en": "What a summary can afford to lose",
+   "de": "Was eine Zusammenfassung sich leisten kann zu verlieren",
+   "fr": "Quel résumé peut se permettre de perdre",
+   "exam": "/efl/kurs-c1/units/unit08-what-a-summary-can-afford-to-lose-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit09-the-interpreter-s-dilemma/",
+   "en": "The interpreter’s dilemma",
+   "de": "Das Dilemma des Dolmetschers",
+   "fr": "Le dilemme de l'interprète",
+   "exam": "/efl/kurs-c1/units/unit09-the-interpreter-s-dilemma-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit10-when-simplification-changes-the-finding/",
+   "en": "When simplification changes the finding",
+   "de": "Wenn die Vereinfachung den Befund ändert",
+   "fr": "Lorsque la simplification modifie la constatation",
+   "exam": "/efl/kurs-c1/units/unit10-when-simplification-changes-the-finding-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit11-the-exception-that-tests-a-rule/",
+   "en": "The exception that tests a rule",
+   "de": "Die Ausnahme, die eine Regel testet",
+   "fr": "L'exception qui teste une règle",
+   "exam": "/efl/kurs-c1/units/unit11-the-exception-that-tests-a-rule-exam/"
+  },
+  {
+   "unit": "/efl/kurs-c1/units/unit12-the-archive-of-tomorrow/",
+   "en": "The archive of tomorrow",
+   "de": "Das Archiv von morgen",
+   "fr": "Les archives de demain",
+   "exam": "/efl/kurs-c1/units/unit12-the-archive-of-tomorrow-exam/"
+  }
+ ],
+ "track-gm-kl05": [
+  {
+   "unit": "/efl/track-gm/kl05/units/unit01-hello-world/",
+   "en": "Hello World",
+   "de": "Hello World",
+   "fr": "Bonjour, monde",
+   "exam": "/efl/track-gm/kl05/units/unit01-hello-world-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit02-my-family/",
+   "en": "My Family",
+   "de": "Meine Familie",
+   "fr": "Ma famille",
+   "exam": "/efl/track-gm/kl05/units/unit02-my-family-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit03-home-and-room/",
+   "en": "Home and My Room",
+   "de": "Zuhause und mein Zimmer",
+   "fr": "Ma chambre et ma maison",
+   "exam": "/efl/track-gm/kl05/units/unit03-home-and-room-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit04-school-day/",
+   "en": "A School Day",
+   "de": "Ein Schultag",
+   "fr": "Journée scolaire",
+   "exam": "/efl/track-gm/kl05/units/unit04-school-day-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit05-food-and-drinks/",
+   "en": "Food and Drinks",
+   "de": "Speisen und Getränke",
+   "fr": "Alimentation et boissons",
+   "exam": "/efl/track-gm/kl05/units/unit05-food-and-drinks-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit06-animals-and-pets/",
+   "en": "Animals and Pets",
+   "de": "Tiere und Haustiere",
+   "fr": "Animaux et animaux",
+   "exam": "/efl/track-gm/kl05/units/unit06-animals-and-pets-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit07-weather-and-seasons/",
+   "en": "Weather and Seasons",
+   "de": "Wetter und Jahreszeiten",
+   "fr": "Météo et saisons",
+   "exam": "/efl/track-gm/kl05/units/unit07-weather-and-seasons-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit08-hobbies-and-sports/",
+   "en": "Hobbies and Sports",
+   "de": "Hobbys und Sport",
+   "fr": "Loisirs et sports",
+   "exam": "/efl/track-gm/kl05/units/unit08-hobbies-and-sports-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit09-birthday-and-friends/",
+   "en": "Birthday and Friends",
+   "de": "Geburtstag und Freunde",
+   "fr": "Anniversaire et amis",
+   "exam": "/efl/track-gm/kl05/units/unit09-birthday-and-friends-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit10-a-day-in-london/",
+   "en": "A Day in London",
+   "de": "Ein Tag in London",
+   "fr": "Une journée à Londres",
+   "exam": "/efl/track-gm/kl05/units/unit10-a-day-in-london-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit11-clothes-and-colours/",
+   "en": "Clothes and Colours",
+   "de": "Kleidung und Farben",
+   "fr": "Vêtements et couleurs",
+   "exam": "/efl/track-gm/kl05/units/unit11-clothes-and-colours-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl05/units/unit12-review-and-show/",
+   "en": "Review and Show",
+   "de": "Review und Show",
+   "fr": "Revue et présentation",
+   "exam": "/efl/track-gm/kl05/units/unit12-review-and-show-exam/"
+  }
+ ],
+ "track-gm-kl06": [
+  {
+   "unit": "/efl/track-gm/kl06/units/unit01-a-new-year-at-school/",
+   "en": "A New Year at School",
+   "de": "Ein neues Jahr in der Schule",
+   "fr": "Une nouvelle année à l'école",
+   "exam": "/efl/track-gm/kl06/units/unit01-a-new-year-at-school-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit02-on-holiday/",
+   "en": "On Holiday",
+   "de": "In Ferien",
+   "fr": "En vacances",
+   "exam": "/efl/track-gm/kl06/units/unit02-on-holiday-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit03-in-the-city/",
+   "en": "In the City",
+   "de": "In der Stadt",
+   "fr": "Dans la ville",
+   "exam": "/efl/track-gm/kl06/units/unit03-in-the-city-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit04-food-around-the-world/",
+   "en": "Food Around the World",
+   "de": "Essen auf der ganzen Welt",
+   "fr": "La nourriture dans le monde",
+   "exam": "/efl/track-gm/kl06/units/unit04-food-around-the-world-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit05-daily-routines/",
+   "en": "Daily Routines",
+   "de": "Tägliche Routinen",
+   "fr": "Routines quotidiennes",
+   "exam": "/efl/track-gm/kl06/units/unit05-daily-routines-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit06-friends-and-feelings/",
+   "en": "Friends and Feelings",
+   "de": "Freunde und Gefühle",
+   "fr": "Amis et sentiments",
+   "exam": "/efl/track-gm/kl06/units/unit06-friends-and-feelings-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit07-an-adventure-story/",
+   "en": "An Adventure Story",
+   "de": "Eine Abenteuergeschichte",
+   "fr": "Une histoire d'aventure",
+   "exam": "/efl/track-gm/kl06/units/unit07-an-adventure-story-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit08-school-around-the-world/",
+   "en": "School Around the World",
+   "de": "Schule auf der ganzen Welt",
+   "fr": "L'école dans le monde",
+   "exam": "/efl/track-gm/kl06/units/unit08-school-around-the-world-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit09-body-and-health/",
+   "en": "Body and Health",
+   "de": "Körper und Gesundheit",
+   "fr": "Santé et corps",
+   "exam": "/efl/track-gm/kl06/units/unit09-body-and-health-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit10-travelling-by-train/",
+   "en": "Travelling by Train",
+   "de": "Reisen mit dem Zug",
+   "fr": "Voyage en train",
+   "exam": "/efl/track-gm/kl06/units/unit10-travelling-by-train-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit11-captain-codys-map/",
+   "en": "Captain Cody's Map",
+   "de": "Captain Cody's Map",
+   "fr": "Carte du capitaine Cody",
+   "exam": "/efl/track-gm/kl06/units/unit11-captain-codys-map-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl06/units/unit12-year-end-festival/",
+   "en": "Year-End Festival",
+   "de": "Festival zum Jahresende",
+   "fr": "Festival de fin d'année",
+   "exam": "/efl/track-gm/kl06/units/unit12-year-end-festival-exam/"
+  }
+ ],
+ "track-gm-kl07": [
+  {
+   "unit": "/efl/track-gm/kl07/units/unit01-first-day-back/",
+   "en": "First Day Back",
+   "de": "Erster Tag zurück",
+   "fr": "Premier jour",
+   "exam": "/efl/track-gm/kl07/units/unit01-first-day-back-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit02-growing-up/",
+   "en": "Growing Up",
+   "de": "Aufwachsen",
+   "fr": "Grandir",
+   "exam": "/efl/track-gm/kl07/units/unit02-growing-up-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit03-media-in-our-lives/",
+   "en": "Media in Our Lives",
+   "de": "Medien in unserem Leben",
+   "fr": "Les médias dans nos vies",
+   "exam": "/efl/track-gm/kl07/units/unit03-media-in-our-lives-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit04-a-trip-to-scotland/",
+   "en": "A Trip to Scotland",
+   "de": "Eine Reise nach Schottland",
+   "fr": "Un voyage en Écosse",
+   "exam": "/efl/track-gm/kl07/units/unit04-a-trip-to-scotland-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit05-the-united-states-today/",
+   "en": "The United States Today",
+   "de": "Die Vereinigten Staaten heute",
+   "fr": "Les États-Unis d'aujourd'hui",
+   "exam": "/efl/track-gm/kl07/units/unit05-the-united-states-today-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit06-food-cultures/",
+   "en": "Food Cultures",
+   "de": "Lebensmittelkulturen",
+   "fr": "Cultures alimentaires",
+   "exam": "/efl/track-gm/kl07/units/unit06-food-cultures-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit07-being-a-friend/",
+   "en": "Being a Friend",
+   "de": "Ein Freund sein",
+   "fr": "Être un ami",
+   "exam": "/efl/track-gm/kl07/units/unit07-being-a-friend-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit08-first-mediation/",
+   "en": "Erste Mediation: A German E-mail",
+   "de": "Erste Mediation: Eine deutsche E-Mail",
+   "fr": "Erste Médiation: un courriel allemand",
+   "exam": "/efl/track-gm/kl07/units/unit08-first-mediation-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit09-school-rules-and-rights/",
+   "en": "School Rules and Rights",
+   "de": "Schulregeln und Rechte",
+   "fr": "Règles et droits scolaires",
+   "exam": "/efl/track-gm/kl07/units/unit09-school-rules-and-rights-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit10-a-short-story/",
+   "en": "Reading a Short Story",
+   "de": "Eine kurze Geschichte lesen",
+   "fr": "Lire une courte histoire",
+   "exam": "/efl/track-gm/kl07/units/unit10-a-short-story-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit11-plans-for-the-summer/",
+   "en": "Plans for the Summer",
+   "de": "Pläne für den Sommer",
+   "fr": "Plans pour l'été",
+   "exam": "/efl/track-gm/kl07/units/unit11-plans-for-the-summer-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl07/units/unit12-year-review-and-podcast/",
+   "en": "Year Review: A Class Podcast",
+   "de": "Jahrrückblick: Ein Klassen-Podcast",
+   "fr": "Revue annuelle: Un balado de classe",
+   "exam": "/efl/track-gm/kl07/units/unit12-year-review-and-podcast-exam/"
+  }
+ ],
+ "track-gm-kl08": [
+  {
+   "unit": "/efl/track-gm/kl08/units/unit01-identities/",
+   "en": "Identities",
+   "de": "Identitäten",
+   "fr": "Identités",
+   "exam": "/efl/track-gm/kl08/units/unit01-identities-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit02-school-life-elsewhere/",
+   "en": "School Life Elsewhere",
+   "de": "Schulleben anderswo",
+   "fr": "Vie scolaire ailleurs",
+   "exam": "/efl/track-gm/kl08/units/unit02-school-life-elsewhere-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit03-fairness-at-school/",
+   "en": "Fairness at School",
+   "de": "Fairness in der Schule",
+   "fr": "L'équité à l'école",
+   "exam": "/efl/track-gm/kl08/units/unit03-fairness-at-school-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit04-ireland-stories/",
+   "en": "Ireland: Stories from the Island",
+   "de": "Irland: Geschichten von der Insel",
+   "fr": "Irlande: Histoires de l'île",
+   "exam": "/efl/track-gm/kl08/units/unit04-ireland-stories-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit05-digital-friendships/",
+   "en": "Digital Friendships",
+   "de": "Digitale Freundschaften",
+   "fr": "Amitiés numériques",
+   "exam": "/efl/track-gm/kl08/units/unit05-digital-friendships-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit06-opinion-writing/",
+   "en": "Writing an Opinion",
+   "de": "Eine Meinung schreiben",
+   "fr": "Écrire un avis",
+   "exam": "/efl/track-gm/kl08/units/unit06-opinion-writing-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit07-teen-magazine-mediation/",
+   "en": "Mediation: A Teen Magazine",
+   "de": "Mediation: Ein Teen Magazine",
+   "fr": "Médiation : un magazine pour adolescents",
+   "exam": "/efl/track-gm/kl08/units/unit07-teen-magazine-mediation-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit08-music-and-belonging/",
+   "en": "Music and Belonging",
+   "de": "Musik und Zugehörigkeit",
+   "fr": "Musique et appartenance",
+   "exam": "/efl/track-gm/kl08/units/unit08-music-and-belonging-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit09-rural-and-urban/",
+   "en": "Rural and Urban Lives",
+   "de": "Ländliches und städtisches Leben",
+   "fr": "Vies rurales et urbaines",
+   "exam": "/efl/track-gm/kl08/units/unit09-rural-and-urban-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit10-a-novella-in-class/",
+   "en": "A Novella in Class",
+   "de": "Novella in der Klasse",
+   "fr": "Un roman en classe",
+   "exam": "/efl/track-gm/kl08/units/unit10-a-novella-in-class-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit11-public-speaking/",
+   "en": "Public Speaking: A Short Talk",
+   "de": "Public Speaking: Ein kurzer Vortrag",
+   "fr": "Discours en public : une courte conversation",
+   "exam": "/efl/track-gm/kl08/units/unit11-public-speaking-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl08/units/unit12-school-magazine-issue/",
+   "en": "Class Magazine Issue",
+   "de": "Ausgabe des Klassenmagazins",
+   "fr": "Numéro de la revue de classe",
+   "exam": "/efl/track-gm/kl08/units/unit12-school-magazine-issue-exam/"
+  }
+ ],
+ "track-gm-kl09": [
+  {
+   "unit": "/efl/track-gm/kl09/units/unit01-future-careers/",
+   "en": "Future Careers",
+   "de": "Zukünftige Karrieren",
+   "fr": "Carrières futures",
+   "exam": "/efl/track-gm/kl09/units/unit01-future-careers-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit02-money-and-choices/",
+   "en": "Money and Choices",
+   "de": "Geld und Wahlmöglichkeiten",
+   "fr": "Monnaie et choix",
+   "exam": "/efl/track-gm/kl09/units/unit02-money-and-choices-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit03-the-environment-locally/",
+   "en": "The Environment, Locally",
+   "de": "Umwelt, lokal",
+   "fr": "L'environnement, localement",
+   "exam": "/efl/track-gm/kl09/units/unit03-the-environment-locally-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit04-canada-perspectives/",
+   "en": "Canada: Perspectives",
+   "de": "Kanada: Perspektiven",
+   "fr": "Canada : Perspectives",
+   "exam": "/efl/track-gm/kl09/units/unit04-canada-perspectives-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit05-media-literacy/",
+   "en": "Media Literacy",
+   "de": "Medienkompetenz",
+   "fr": "Alphabétisation des médias",
+   "exam": "/efl/track-gm/kl09/units/unit05-media-literacy-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit06-interview-and-portrait/",
+   "en": "Interview and Portrait",
+   "de": "Interview und Portrait",
+   "fr": "Entretien et portrait",
+   "exam": "/efl/track-gm/kl09/units/unit06-interview-and-portrait-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit07-mediation-news-article/",
+   "en": "Mediation: A German News Article",
+   "de": "Mediation: Ein deutscher Nachrichtenartikel",
+   "fr": "Médiation : un article de nouvelles allemands",
+   "exam": "/efl/track-gm/kl09/units/unit07-mediation-news-article-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit08-inequality-and-voice/",
+   "en": "Inequality and Voice",
+   "de": "Ungleichheit und Stimme",
+   "fr": "Inégalités et voix",
+   "exam": "/efl/track-gm/kl09/units/unit08-inequality-and-voice-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit09-short-fiction/",
+   "en": "Short Fiction in the Classroom",
+   "de": "Kurzgeschichte im Klassenzimmer",
+   "fr": "Courte fiction dans la salle de classe",
+   "exam": "/efl/track-gm/kl09/units/unit09-short-fiction-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit10-application-letter/",
+   "en": "Writing an Application Letter",
+   "de": "Schreiben eines Bewerbungsschreibens",
+   "fr": "Écrire une lettre de demande",
+   "exam": "/efl/track-gm/kl09/units/unit10-application-letter-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit11-debate-and-discussion/",
+   "en": "Debate and Discussion",
+   "de": "Debatte und Diskussion",
+   "fr": "Débat et discussion",
+   "exam": "/efl/track-gm/kl09/units/unit11-debate-and-discussion-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl09/units/unit12-year-review-portfolio/",
+   "en": "Year Review: Portfolio",
+   "de": "Jahresrückblick: Portfolio",
+   "fr": "Examen annuel : Portefeuille",
+   "exam": "/efl/track-gm/kl09/units/unit12-year-review-portfolio-exam/"
+  }
+ ],
+ "track-gm-kl10": [
+  {
+   "unit": "/efl/track-gm/kl10/units/unit01-transition-after-grade-10/",
+   "en": "Transition After Grade 10",
+   "de": "Übergang nach Grad 10",
+   "fr": "Transition après la 10e année",
+   "exam": "/efl/track-gm/kl10/units/unit01-transition-after-grade-10-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit02-the-world-of-work/",
+   "en": "The World of Work",
+   "de": "Die Arbeitswelt",
+   "fr": "Le monde du travail",
+   "exam": "/efl/track-gm/kl10/units/unit02-the-world-of-work-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit03-digital-lives-at-work/",
+   "en": "Digital Lives at Work",
+   "de": "Digitales Leben bei der Arbeit",
+   "fr": "La vie numérique au travail",
+   "exam": "/efl/track-gm/kl10/units/unit03-digital-lives-at-work-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit04-australia-now/",
+   "en": "Australia Now",
+   "de": "Australien jetzt",
+   "fr": "Australie Maintenant",
+   "exam": "/efl/track-gm/kl10/units/unit04-australia-now-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit05-media-and-truth/",
+   "en": "Media and Truth",
+   "de": "Medien und Wahrheit",
+   "fr": "Médias et vérité",
+   "exam": "/efl/track-gm/kl10/units/unit05-media-and-truth-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit06-contemporary-short-fiction/",
+   "en": "Contemporary Short Fiction",
+   "de": "Zeitgenössische Kurzgeschichte",
+   "fr": "Courte fiction contemporaine",
+   "exam": "/efl/track-gm/kl10/units/unit06-contemporary-short-fiction-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit07-mediation-workplace-text/",
+   "en": "Mediation: A Workplace Text",
+   "de": "Mediation: Ein Arbeitsplatz Text",
+   "fr": "Médiation : un texte sur le lieu de travail",
+   "exam": "/efl/track-gm/kl10/units/unit07-mediation-workplace-text-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit08-civic-english/",
+   "en": "Civic English: Rights and Voices",
+   "de": "Bürgerliches Englisch: Rechte und Stimmen",
+   "fr": "Anglais civique : droits et voix",
+   "exam": "/efl/track-gm/kl10/units/unit08-civic-english-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit09-youth-and-the-future/",
+   "en": "Youth and the Future",
+   "de": "Jugend und Zukunft",
+   "fr": "La jeunesse et l'avenir",
+   "exam": "/efl/track-gm/kl10/units/unit09-youth-and-the-future-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit10-project-and-presentation/",
+   "en": "Project and Presentation",
+   "de": "Projekt und Präsentation",
+   "fr": "Projet et présentation",
+   "exam": "/efl/track-gm/kl10/units/unit10-project-and-presentation-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit11-a-short-novel/",
+   "en": "A Short Novel",
+   "de": "Ein kurzer Roman",
+   "fr": "Un court roman",
+   "exam": "/efl/track-gm/kl10/units/unit11-a-short-novel-exam/"
+  },
+  {
+   "unit": "/efl/track-gm/kl10/units/unit12-year-review-graduation/",
+   "en": "Year Review: Graduation Exam Prep",
+   "de": "Jahrrückblick: Graduation Exam Prep",
+   "fr": "Revue annuelle: Préparation de l'examen de fin d'études",
+   "exam": "/efl/track-gm/kl10/units/unit12-year-review-graduation-exam/"
+  }
+ ],
+ "track-e-kl05": [
+  {
+   "unit": "/efl/track-e/kl05/units/unit01-hello-world/",
+   "en": "Hello World",
+   "de": "Hello World",
+   "fr": "Bonjour, monde",
+   "exam": "/efl/track-e/kl05/units/unit01-hello-world-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit02-my-family/",
+   "en": "My Family",
+   "de": "Meine Familie",
+   "fr": "Ma famille",
+   "exam": "/efl/track-e/kl05/units/unit02-my-family-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit03-home-and-room/",
+   "en": "Home and My Room",
+   "de": "Zuhause und mein Zimmer",
+   "fr": "Ma chambre et ma maison",
+   "exam": "/efl/track-e/kl05/units/unit03-home-and-room-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit04-school-day/",
+   "en": "A School Day",
+   "de": "Ein Schultag",
+   "fr": "Journée scolaire",
+   "exam": "/efl/track-e/kl05/units/unit04-school-day-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit05-food-and-drinks/",
+   "en": "Food and Drinks",
+   "de": "Speisen und Getränke",
+   "fr": "Alimentation et boissons",
+   "exam": "/efl/track-e/kl05/units/unit05-food-and-drinks-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit06-animals-and-pets/",
+   "en": "Animals and Pets",
+   "de": "Tiere und Haustiere",
+   "fr": "Animaux et animaux",
+   "exam": "/efl/track-e/kl05/units/unit06-animals-and-pets-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit07-weather-and-seasons/",
+   "en": "Weather and Seasons",
+   "de": "Wetter und Jahreszeiten",
+   "fr": "Météo et saisons",
+   "exam": "/efl/track-e/kl05/units/unit07-weather-and-seasons-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit08-hobbies-and-sports/",
+   "en": "Hobbies and Sports",
+   "de": "Hobbys und Sport",
+   "fr": "Loisirs et sports",
+   "exam": "/efl/track-e/kl05/units/unit08-hobbies-and-sports-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit09-birthday-and-friends/",
+   "en": "Birthday and Friends",
+   "de": "Geburtstag und Freunde",
+   "fr": "Anniversaire et amis",
+   "exam": "/efl/track-e/kl05/units/unit09-birthday-and-friends-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit10-a-day-in-london/",
+   "en": "A Day in London",
+   "de": "Ein Tag in London",
+   "fr": "Une journée à Londres",
+   "exam": "/efl/track-e/kl05/units/unit10-a-day-in-london-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit11-clothes-and-colours/",
+   "en": "Clothes and Colours",
+   "de": "Kleidung und Farben",
+   "fr": "Vêtements et couleurs",
+   "exam": "/efl/track-e/kl05/units/unit11-clothes-and-colours-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl05/units/unit12-review-and-show/",
+   "en": "Review and Show",
+   "de": "Review und Show",
+   "fr": "Revue et présentation",
+   "exam": "/efl/track-e/kl05/units/unit12-review-and-show-exam/"
+  }
+ ],
+ "track-e-kl06": [
+  {
+   "unit": "/efl/track-e/kl06/units/unit01-a-new-year-at-school/",
+   "en": "A New Year at School",
+   "de": "Ein neues Jahr in der Schule",
+   "fr": "Une nouvelle année à l'école",
+   "exam": "/efl/track-e/kl06/units/unit01-a-new-year-at-school-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit02-on-holiday/",
+   "en": "On Holiday",
+   "de": "In Ferien",
+   "fr": "En vacances",
+   "exam": "/efl/track-e/kl06/units/unit02-on-holiday-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit03-in-the-city/",
+   "en": "In the City",
+   "de": "In der Stadt",
+   "fr": "Dans la ville",
+   "exam": "/efl/track-e/kl06/units/unit03-in-the-city-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit04-food-around-the-world/",
+   "en": "Food Around the World",
+   "de": "Essen auf der ganzen Welt",
+   "fr": "La nourriture dans le monde",
+   "exam": "/efl/track-e/kl06/units/unit04-food-around-the-world-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit05-daily-routines/",
+   "en": "Daily Routines",
+   "de": "Tägliche Routinen",
+   "fr": "Routines quotidiennes",
+   "exam": "/efl/track-e/kl06/units/unit05-daily-routines-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit06-friends-and-feelings/",
+   "en": "Friends and Feelings",
+   "de": "Freunde und Gefühle",
+   "fr": "Amis et sentiments",
+   "exam": "/efl/track-e/kl06/units/unit06-friends-and-feelings-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit07-an-adventure-story/",
+   "en": "An Adventure Story",
+   "de": "Eine Abenteuergeschichte",
+   "fr": "Une histoire d'aventure",
+   "exam": "/efl/track-e/kl06/units/unit07-an-adventure-story-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit08-school-around-the-world/",
+   "en": "School Around the World",
+   "de": "Schule auf der ganzen Welt",
+   "fr": "L'école dans le monde",
+   "exam": "/efl/track-e/kl06/units/unit08-school-around-the-world-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit09-body-and-health/",
+   "en": "Body and Health",
+   "de": "Körper und Gesundheit",
+   "fr": "Santé et corps",
+   "exam": "/efl/track-e/kl06/units/unit09-body-and-health-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit10-travelling-by-train/",
+   "en": "Travelling by Train",
+   "de": "Reisen mit dem Zug",
+   "fr": "Voyage en train",
+   "exam": "/efl/track-e/kl06/units/unit10-travelling-by-train-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit11-captain-codys-map/",
+   "en": "Captain Cody's Map",
+   "de": "Captain Cody's Map",
+   "fr": "Carte du capitaine Cody",
+   "exam": "/efl/track-e/kl06/units/unit11-captain-codys-map-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl06/units/unit12-year-end-festival/",
+   "en": "Year-End Festival",
+   "de": "Festival zum Jahresende",
+   "fr": "Festival de fin d'année",
+   "exam": "/efl/track-e/kl06/units/unit12-year-end-festival-exam/"
+  }
+ ],
+ "track-e-kl07": [
+  {
+   "unit": "/efl/track-e/kl07/units/unit01-first-day-back/",
+   "en": "First Day Back",
+   "de": "Erster Tag zurück",
+   "fr": "Premier jour",
+   "exam": "/efl/track-e/kl07/units/unit01-first-day-back-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit02-growing-up/",
+   "en": "Growing Up",
+   "de": "Aufwachsen",
+   "fr": "Grandir",
+   "exam": "/efl/track-e/kl07/units/unit02-growing-up-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit03-media-in-our-lives/",
+   "en": "Media in Our Lives",
+   "de": "Medien in unserem Leben",
+   "fr": "Les médias dans nos vies",
+   "exam": "/efl/track-e/kl07/units/unit03-media-in-our-lives-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit04-a-trip-to-scotland/",
+   "en": "A Trip to Scotland",
+   "de": "Eine Reise nach Schottland",
+   "fr": "Un voyage en Écosse",
+   "exam": "/efl/track-e/kl07/units/unit04-a-trip-to-scotland-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit05-the-united-states-today/",
+   "en": "The United States Today",
+   "de": "Die Vereinigten Staaten heute",
+   "fr": "Les États-Unis d'aujourd'hui",
+   "exam": "/efl/track-e/kl07/units/unit05-the-united-states-today-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit06-food-cultures/",
+   "en": "Food Cultures",
+   "de": "Lebensmittelkulturen",
+   "fr": "Cultures alimentaires",
+   "exam": "/efl/track-e/kl07/units/unit06-food-cultures-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit07-being-a-friend/",
+   "en": "Being a Friend",
+   "de": "Ein Freund sein",
+   "fr": "Être un ami",
+   "exam": "/efl/track-e/kl07/units/unit07-being-a-friend-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit08-first-mediation/",
+   "en": "Erste Mediation: A German E-mail",
+   "de": "Erste Mediation: Eine deutsche E-Mail",
+   "fr": "Erste Médiation: un courriel allemand",
+   "exam": "/efl/track-e/kl07/units/unit08-first-mediation-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit09-school-rules-and-rights/",
+   "en": "School Rules and Rights",
+   "de": "Schulregeln und Rechte",
+   "fr": "Règles et droits scolaires",
+   "exam": "/efl/track-e/kl07/units/unit09-school-rules-and-rights-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit10-a-short-story/",
+   "en": "Reading a Short Story",
+   "de": "Eine kurze Geschichte lesen",
+   "fr": "Lire une courte histoire",
+   "exam": "/efl/track-e/kl07/units/unit10-a-short-story-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit11-plans-for-the-summer/",
+   "en": "Plans for the Summer",
+   "de": "Pläne für den Sommer",
+   "fr": "Plans pour l'été",
+   "exam": "/efl/track-e/kl07/units/unit11-plans-for-the-summer-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl07/units/unit12-year-review-and-podcast/",
+   "en": "Year Review: A Class Podcast",
+   "de": "Jahrrückblick: Ein Klassen-Podcast",
+   "fr": "Revue annuelle: Un balado de classe",
+   "exam": "/efl/track-e/kl07/units/unit12-year-review-and-podcast-exam/"
+  }
+ ],
+ "track-e-kl08": [
+  {
+   "unit": "/efl/track-e/kl08/units/unit01-identities/",
+   "en": "Identities",
+   "de": "Identitäten",
+   "fr": "Identités",
+   "exam": "/efl/track-e/kl08/units/unit01-identities-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit02-school-life-elsewhere/",
+   "en": "School Life Elsewhere",
+   "de": "Schulleben anderswo",
+   "fr": "Vie scolaire ailleurs",
+   "exam": "/efl/track-e/kl08/units/unit02-school-life-elsewhere-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit03-fairness-at-school/",
+   "en": "Fairness at School",
+   "de": "Fairness in der Schule",
+   "fr": "L'équité à l'école",
+   "exam": "/efl/track-e/kl08/units/unit03-fairness-at-school-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit04-ireland-stories/",
+   "en": "Ireland: Stories from the Island",
+   "de": "Irland: Geschichten von der Insel",
+   "fr": "Irlande: Histoires de l'île",
+   "exam": "/efl/track-e/kl08/units/unit04-ireland-stories-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit05-digital-friendships/",
+   "en": "Digital Friendships",
+   "de": "Digitale Freundschaften",
+   "fr": "Amitiés numériques",
+   "exam": "/efl/track-e/kl08/units/unit05-digital-friendships-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit06-opinion-writing/",
+   "en": "Writing an Opinion",
+   "de": "Eine Meinung schreiben",
+   "fr": "Écrire un avis",
+   "exam": "/efl/track-e/kl08/units/unit06-opinion-writing-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit07-teen-magazine-mediation/",
+   "en": "Mediation: A Teen Magazine",
+   "de": "Mediation: Ein Teen Magazine",
+   "fr": "Médiation : un magazine pour adolescents",
+   "exam": "/efl/track-e/kl08/units/unit07-teen-magazine-mediation-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit08-music-and-belonging/",
+   "en": "Music and Belonging",
+   "de": "Musik und Zugehörigkeit",
+   "fr": "Musique et appartenance",
+   "exam": "/efl/track-e/kl08/units/unit08-music-and-belonging-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit09-rural-and-urban/",
+   "en": "Rural and Urban Lives",
+   "de": "Ländliches und städtisches Leben",
+   "fr": "Vies rurales et urbaines",
+   "exam": "/efl/track-e/kl08/units/unit09-rural-and-urban-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit10-a-novella-in-class/",
+   "en": "A Novella in Class",
+   "de": "Novella in der Klasse",
+   "fr": "Un roman en classe",
+   "exam": "/efl/track-e/kl08/units/unit10-a-novella-in-class-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit11-public-speaking/",
+   "en": "Public Speaking: A Short Talk",
+   "de": "Public Speaking: Ein kurzer Vortrag",
+   "fr": "Discours en public : une courte conversation",
+   "exam": "/efl/track-e/kl08/units/unit11-public-speaking-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl08/units/unit12-school-magazine-issue/",
+   "en": "Class Magazine Issue",
+   "de": "Ausgabe des Klassenmagazins",
+   "fr": "Numéro de la revue de classe",
+   "exam": "/efl/track-e/kl08/units/unit12-school-magazine-issue-exam/"
+  }
+ ],
+ "track-e-kl09": [
+  {
+   "unit": "/efl/track-e/kl09/units/unit01-future-careers/",
+   "en": "Future Careers",
+   "de": "Zukünftige Karrieren",
+   "fr": "Carrières futures",
+   "exam": "/efl/track-e/kl09/units/unit01-future-careers-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit02-money-and-choices/",
+   "en": "Money and Choices",
+   "de": "Geld und Wahlmöglichkeiten",
+   "fr": "Monnaie et choix",
+   "exam": "/efl/track-e/kl09/units/unit02-money-and-choices-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit03-the-environment-locally/",
+   "en": "The Environment, Locally",
+   "de": "Umwelt, lokal",
+   "fr": "L'environnement, localement",
+   "exam": "/efl/track-e/kl09/units/unit03-the-environment-locally-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit04-canada-perspectives/",
+   "en": "Canada: Perspectives",
+   "de": "Kanada: Perspektiven",
+   "fr": "Canada : Perspectives",
+   "exam": "/efl/track-e/kl09/units/unit04-canada-perspectives-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit05-media-literacy/",
+   "en": "Media Literacy",
+   "de": "Medienkompetenz",
+   "fr": "Alphabétisation des médias",
+   "exam": "/efl/track-e/kl09/units/unit05-media-literacy-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit06-interview-and-portrait/",
+   "en": "Interview and Portrait",
+   "de": "Interview und Portrait",
+   "fr": "Entretien et portrait",
+   "exam": "/efl/track-e/kl09/units/unit06-interview-and-portrait-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit07-mediation-news-article/",
+   "en": "Mediation: A German News Article",
+   "de": "Mediation: Ein deutscher Nachrichtenartikel",
+   "fr": "Médiation : un article de nouvelles allemands",
+   "exam": "/efl/track-e/kl09/units/unit07-mediation-news-article-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit08-inequality-and-voice/",
+   "en": "Inequality and Voice",
+   "de": "Ungleichheit und Stimme",
+   "fr": "Inégalités et voix",
+   "exam": "/efl/track-e/kl09/units/unit08-inequality-and-voice-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit09-short-fiction/",
+   "en": "Short Fiction in the Classroom",
+   "de": "Kurzgeschichte im Klassenzimmer",
+   "fr": "Courte fiction dans la salle de classe",
+   "exam": "/efl/track-e/kl09/units/unit09-short-fiction-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit10-application-letter/",
+   "en": "Writing an Application Letter",
+   "de": "Schreiben eines Bewerbungsschreibens",
+   "fr": "Écrire une lettre de demande",
+   "exam": "/efl/track-e/kl09/units/unit10-application-letter-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit11-debate-and-discussion/",
+   "en": "Debate and Discussion",
+   "de": "Debatte und Diskussion",
+   "fr": "Débat et discussion",
+   "exam": "/efl/track-e/kl09/units/unit11-debate-and-discussion-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl09/units/unit12-year-review-portfolio/",
+   "en": "Year Review: Portfolio",
+   "de": "Jahresrückblick: Portfolio",
+   "fr": "Examen annuel : Portefeuille",
+   "exam": "/efl/track-e/kl09/units/unit12-year-review-portfolio-exam/"
+  }
+ ],
+ "track-e-kl10": [
+  {
+   "unit": "/efl/track-e/kl10/units/unit01-identity-in-a-global-world/",
+   "en": "Identity in a Global World",
+   "de": "Identität in einer globalen Welt",
+   "fr": "L'identité dans un monde mondial",
+   "exam": "/efl/track-e/kl10/units/unit01-identity-in-a-global-world-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit02-the-world-of-work/",
+   "en": "The World of Work",
+   "de": "Die Arbeitswelt",
+   "fr": "Le monde du travail",
+   "exam": "/efl/track-e/kl10/units/unit02-the-world-of-work-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit03-digital-lives/",
+   "en": "Digital Lives",
+   "de": "Digitales Leben",
+   "fr": "Vies numériques",
+   "exam": "/efl/track-e/kl10/units/unit03-digital-lives-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit04-australia-and-new-zealand/",
+   "en": "Australia and New Zealand",
+   "de": "Australien und Neuseeland",
+   "fr": "Australie et Nouvelle-Zélande",
+   "exam": "/efl/track-e/kl10/units/unit04-australia-and-new-zealand-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit05-media-and-democracy/",
+   "en": "Media and Democracy",
+   "de": "Medien und Demokratie",
+   "fr": "Médias et démocratie",
+   "exam": "/efl/track-e/kl10/units/unit05-media-and-democracy-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit06-contemporary-short-fiction/",
+   "en": "Contemporary Short Fiction",
+   "de": "Zeitgenössische Kurzgeschichte",
+   "fr": "Courte fiction contemporaine",
+   "exam": "/efl/track-e/kl10/units/unit06-contemporary-short-fiction-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit07-mediation-feature-article/",
+   "en": "Mediation: A German Feature Article",
+   "de": "Mediation: Ein deutscher Feature-Artikel",
+   "fr": "Médiation: un article de fond allemand",
+   "exam": "/efl/track-e/kl10/units/unit07-mediation-feature-article-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit08-science-and-society/",
+   "en": "Science and Society",
+   "de": "Wissenschaft und Gesellschaft",
+   "fr": "Science et société",
+   "exam": "/efl/track-e/kl10/units/unit08-science-and-society-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit09-youth-protest-movements/",
+   "en": "Youth Protest Movements",
+   "de": "Jugendprotestbewegungen",
+   "fr": "Mouvements de protestation des jeunes",
+   "exam": "/efl/track-e/kl10/units/unit09-youth-protest-movements-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit10-a-short-novel/",
+   "en": "A Short Novel",
+   "de": "Ein kurzer Roman",
+   "fr": "Un court roman",
+   "exam": "/efl/track-e/kl10/units/unit10-a-short-novel-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit11-public-speaking-and-debate/",
+   "en": "Public Speaking and Debate",
+   "de": "Öffentliches Reden und Debatten",
+   "fr": "Discours et débat publics",
+   "exam": "/efl/track-e/kl10/units/unit11-public-speaking-and-debate-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl10/units/unit12-year-review-toward-oberstufe/",
+   "en": "Year Review: Toward Oberstufe",
+   "de": "Jahresrückblick: Auf dem Weg zur Oberstufe",
+   "fr": "Bilan annuel : Vers Oberstufe",
+   "exam": "/efl/track-e/kl10/units/unit12-year-review-toward-oberstufe-exam/"
+  }
+ ],
+ "track-e-kl11": [
+  {
+   "unit": "/efl/track-e/kl11/units/unit01-british-cultural-anchors/",
+   "en": "British Cultural Anchors",
+   "de": "Britische Kulturanker",
+   "fr": "Ancres culturelles britanniques",
+   "exam": "/efl/track-e/kl11/units/unit01-british-cultural-anchors-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit02-the-american-dream/",
+   "en": "The American Dream",
+   "de": "Der amerikanische Traum",
+   "fr": "Le rêve américain",
+   "exam": "/efl/track-e/kl11/units/unit02-the-american-dream-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit03-post-colonial-voices-intro/",
+   "en": "Post-Colonial Voices: An Introduction",
+   "de": "Postkoloniale Stimmen: Eine Einführung",
+   "fr": "Voix post-coloniales : une introduction",
+   "exam": "/efl/track-e/kl11/units/unit03-post-colonial-voices-intro-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit04-short-stories-and-style/",
+   "en": "Short Stories and Style",
+   "de": "Kurzgeschichten und Stil",
+   "fr": "Histoires et style",
+   "exam": "/efl/track-e/kl11/units/unit04-short-stories-and-style-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit05-poetry-from-the-anthology/",
+   "en": "Poetry from the Anthology",
+   "de": "Poesie aus der Anthologie",
+   "fr": "Poésie de l'anthologie",
+   "exam": "/efl/track-e/kl11/units/unit05-poetry-from-the-anthology-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit06-media-literacy-advanced/",
+   "en": "Media Literacy, Advanced",
+   "de": "Medienkompetenz, Fortgeschrittene",
+   "fr": "Connaissance des médias, avancée",
+   "exam": "/efl/track-e/kl11/units/unit06-media-literacy-advanced-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit07-mediation-as-a-skill/",
+   "en": "Mediation as a Skill",
+   "de": "Mediation als Geschick",
+   "fr": "La médiation comme compétence",
+   "exam": "/efl/track-e/kl11/units/unit07-mediation-as-a-skill-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit08-opinion-essay-writing/",
+   "en": "Opinion Essay Writing",
+   "de": "Meinung Essay Writing",
+   "fr": "Essai d'opinion rédaction",
+   "exam": "/efl/track-e/kl11/units/unit08-opinion-essay-writing-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit09-a-modern-novel-bf/",
+   "en": "A Modern Novel (Basisfach focus)",
+   "de": "A Modern Novel (Fokus Basisfach)",
+   "fr": "Un roman moderne (axe de base)",
+   "exam": "/efl/track-e/kl11/units/unit09-a-modern-novel-bf-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit10-a-classic-text-lf/",
+   "en": "A Classic Text (Leistungsfach focus)",
+   "de": "Ein klassischer Text (Leistungsfachfokus)",
+   "fr": "Un texte classique (Leistungsfach focus)",
+   "exam": "/efl/track-e/kl11/units/unit10-a-classic-text-lf-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit11-public-speaking-prep/",
+   "en": "Public Speaking: Toward the Komm-Prüfung",
+   "de": "Public Speaking: Auf dem Weg zur Komm-Prüfung",
+   "fr": "Discours public: vers le Komm-Prüfung",
+   "exam": "/efl/track-e/kl11/units/unit11-public-speaking-prep-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl11/units/unit12-klausur-prep-exam-rehearsal/",
+   "en": "Klausur Prep: Exam Rehearsal",
+   "de": "Klausur Prep: Prüfungsprobe",
+   "fr": "Klausur Prep: répétition d'examen",
+   "exam": "/efl/track-e/kl11/units/unit12-klausur-prep-exam-rehearsal-exam/"
+  }
+ ],
+ "track-e-kl12": [
+  {
+   "unit": "/efl/track-e/kl12/units/unit01-dystopias/",
+   "en": "Dystopias",
+   "de": "Dystopien",
+   "fr": "Dystopies",
+   "exam": "/efl/track-e/kl12/units/unit01-dystopias-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit02-globalisation-debates/",
+   "en": "Globalisation Debates",
+   "de": "Globalisierungsdebatten",
+   "fr": "Débats sur la mondialisation",
+   "exam": "/efl/track-e/kl12/units/unit02-globalisation-debates-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit03-science-and-ethics/",
+   "en": "Science and Ethics",
+   "de": "Wissenschaft und Ethik",
+   "fr": "Science et éthique",
+   "exam": "/efl/track-e/kl12/units/unit03-science-and-ethics-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit04-shakespeare-extract/",
+   "en": "Shakespeare in Extract",
+   "de": "Shakespeare im Extrakt",
+   "fr": "Shakespeare dans l'extrait",
+   "exam": "/efl/track-e/kl12/units/unit04-shakespeare-extract-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit05-political-discourse/",
+   "en": "Political Discourse",
+   "de": "Politischer Diskurs",
+   "fr": "Discours politique",
+   "exam": "/efl/track-e/kl12/units/unit05-political-discourse-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit06-the-non-fiction-essay/",
+   "en": "The Non-Fiction Essay",
+   "de": "Der Non-Fiction-Essay",
+   "fr": "L'essai de non-fiction",
+   "exam": "/efl/track-e/kl12/units/unit06-the-non-fiction-essay-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit07-mediation-academic-text/",
+   "en": "Mediation: An Academic Text",
+   "de": "Mediation: Ein akademischer Text",
+   "fr": "Médiation : un texte académique",
+   "exam": "/efl/track-e/kl12/units/unit07-mediation-academic-text-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit08-post-colonial-voices-advanced/",
+   "en": "Post-Colonial Voices, Advanced",
+   "de": "Postkoloniale Stimmen, Fortgeschrittene",
+   "fr": "Voix post-coloniales, avancées",
+   "exam": "/efl/track-e/kl12/units/unit08-post-colonial-voices-advanced-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit09-a-novel-in-full/",
+   "en": "A Novel in Full",
+   "de": "Ein Roman in voller Länge",
+   "fr": "Un roman complet",
+   "exam": "/efl/track-e/kl12/units/unit09-a-novel-in-full-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit10-kommunikationspruefung-mock/",
+   "en": "Kommunikationsprüfung Mock",
+   "de": "Kommunikationsprüfungsfehler",
+   "fr": "Kommunikationsprüfung Mock",
+   "exam": "/efl/track-e/kl12/units/unit10-kommunikationspruefung-mock-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit11-klausur-comprehension-analysis/",
+   "en": "Klausur: Comprehension and Analysis",
+   "de": "Klausur: Verständnis und Analyse",
+   "fr": "Klausur: Compréhension et analyse",
+   "exam": "/efl/track-e/kl12/units/unit11-klausur-comprehension-analysis-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl12/units/unit12-klausur-composition-and-comment/",
+   "en": "Klausur: Composition and Comment",
+   "de": "Klausur: Komposition und Kommentar",
+   "fr": "Klausur: Composition et commentaire",
+   "exam": "/efl/track-e/kl12/units/unit12-klausur-composition-and-comment-exam/"
+  }
+ ],
+ "track-e-kl13": [
+  {
+   "unit": "/efl/track-e/kl13/units/unit01-globalisation-and-the-self/",
+   "en": "Globalisation and the Self",
+   "de": "Globalisierung und das Selbst",
+   "fr": "La mondialisation et le Moi",
+   "exam": "/efl/track-e/kl13/units/unit01-globalisation-and-the-self-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit02-political-discourse-advanced/",
+   "en": "Political Discourse, Advanced",
+   "de": "Politischer Diskurs, Fortgeschrittene",
+   "fr": "Discours politique, avancé",
+   "exam": "/efl/track-e/kl13/units/unit02-political-discourse-advanced-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit03-dystopias-and-utopias/",
+   "en": "Dystopias and Utopias",
+   "de": "Dystopien und Utopien",
+   "fr": "Dystopias et Utopias",
+   "exam": "/efl/track-e/kl13/units/unit03-dystopias-and-utopias-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit04-contemporary-poetry/",
+   "en": "Contemporary Poetry",
+   "de": "Zeitgenössische Poesie",
+   "fr": "Poésie contemporaine",
+   "exam": "/efl/track-e/kl13/units/unit04-contemporary-poetry-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit05-media-and-public-opinion/",
+   "en": "Media and Public Opinion",
+   "de": "Medien und öffentliche Meinung",
+   "fr": "Médias et opinion publique",
+   "exam": "/efl/track-e/kl13/units/unit05-media-and-public-opinion-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit06-mediation-policy-text/",
+   "en": "Mediation: A German Policy Text",
+   "de": "Mediation: Ein deutscher Politiktext",
+   "fr": "Médiation : un texte politique allemand",
+   "exam": "/efl/track-e/kl13/units/unit06-mediation-policy-text-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit07-the-abitur-essay/",
+   "en": "The Abitur Essay",
+   "de": "Der Abitur-Essay",
+   "fr": "L'essai d'Abitur",
+   "exam": "/efl/track-e/kl13/units/unit07-the-abitur-essay-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit08-the-abitur-comprehension/",
+   "en": "The Abitur Comprehension Task",
+   "de": "Die Aufgabe des Abitur-Verstehens",
+   "fr": "La tâche de compréhension d'Abitur",
+   "exam": "/efl/track-e/kl13/units/unit08-the-abitur-comprehension-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit09-the-abitur-analysis/",
+   "en": "The Abitur Analysis Task",
+   "de": "Die Abituranalyse-Aufgabe",
+   "fr": "La tâche d'analyse Abitur",
+   "exam": "/efl/track-e/kl13/units/unit09-the-abitur-analysis-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit10-kommunikationspruefung-full-mock/",
+   "en": "Kommunikationsprüfung: Full Mock",
+   "de": "Kommunikationsprüfung: Full Mock",
+   "fr": "Kommunikationsprüfung: Mock complet",
+   "exam": "/efl/track-e/kl13/units/unit10-kommunikationspruefung-full-mock-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit11-issue-framed-debate/",
+   "en": "Issue-Framed Debate",
+   "de": "Issue-Frame-Debatte",
+   "fr": "Débat en débat",
+   "exam": "/efl/track-e/kl13/units/unit11-issue-framed-debate-exam/"
+  },
+  {
+   "unit": "/efl/track-e/kl13/units/unit12-year-review-and-handover/",
+   "en": "Year Review and Handover",
+   "de": "Jahresrückblick und Übergabe",
+   "fr": "Examen et remise des données",
+   "exam": "/efl/track-e/kl13/units/unit12-year-review-and-handover-exam/"
+  }
+ ]
+}

@@ -33,7 +33,7 @@ enableRobotsTXT = true
   ]
   license = "CC BY-SA 4.0"
   author = "S. Le Boulanger"
-  description = "Multilingual Teaching · EFL · FLE · DaF"
+  description = "Find a lesson, worksheet or practice test in 18 languages. Browse by level or school year."
   keywords = "language teaching,EFL,FLE,DaF,OER,CEFR,curriculum"
   info = ["Multilingual Teaching Platform", "EFL · FLE · DaF", "Ressources"]
   avatarURL = "images/avatar.png"

@@ -1,4 +1,5 @@
 <section class="container home-cards-wrap" aria-label="Courses and study tools">
+  {{ partial "home/finder.html" . }}
   <div class="home-cards">
     {{ range first 3 hugo.Data.worksheets.courses }}
     <a class="home-card" data-code="{{ .code }}" href="https://boulingua.github.io/{{ .code }}/">

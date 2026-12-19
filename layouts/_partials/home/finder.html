@@ -1,0 +1,42 @@
+<section id="course-finder" class="finder" aria-labelledby="finder-title" data-pagefind-ignore="all" tabindex="-1" hidden>
+  <h2 id="finder-title">Find a lesson</h2>
+  <div class="finder-controls">
+    <label><span>Course language</span>
+      <select id="finder-language">
+        {{ range sort hugo.Data.worldmap "lang" }}
+          {{ $catalogue := resources.Get (printf "courses/%s.json" .code) | fingerprint }}
+          <option value="{{ .code }}" data-index="{{ $catalogue.RelPermalink }}" data-home="{{ .url }}"{{ if eq .code "efl" }} selected{{ end }}>{{ .lang }}</option>
+        {{ end }}
+      </select>
+    </label>
+    <label><span>Level or year</span>
+      <select id="finder-level">
+        <optgroup label="CEFR">
+          {{ range slice "A1" "A2" "B1" "B2" "C1" }}<option value="kurs-{{ lower . }}">{{ . }}</option>{{ end }}
+        </optgroup>
+        {{ range slice "gm" "e" }}
+          {{ $track := . }}
+          {{ $name := cond (eq . "gm") "G+M" "E" }}
+          <optgroup label="{{ $name }}">
+            {{ range seq 5 (cond (eq . "gm") 10 13) }}
+              <option value="track-{{ $track }}-kl{{ printf "%02d" . }}">{{ $name }} · Year {{ . }}</option>
+            {{ end }}
+          </optgroup>
+        {{ end }}
+      </select>
+    </label>
+    <label><span>Lesson</span>
+      <select id="finder-lesson" disabled translate="no"></select>
+    </label>
+  </div>
+  <div class="finder-actions">
+    <p role="status" aria-live="polite" aria-atomic="true"></p>
+    <a class="finder-unit" hidden>Open lesson</a>
+    <a class="finder-exam" hidden>Practice test</a>
+    <a class="finder-home" hidden>Open course catalogue</a>
+    <button type="button" hidden>Try again</button>
+  </div>
+</section>
+{{ with resources.Get "js/finder.js" | minify | fingerprint }}
+  <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{ end }}

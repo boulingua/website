@@ -71,8 +71,7 @@ third parties for the self-hosted model.
 
 ## Citing Boulingua
 
-Machine-readable metadata is provided in each subsite's
-`CITATION.cff`. A suggested citation for the project as a whole:
+When citing a lesson, include its title, course, edition and URL. For the project as a whole, use the following citation.
 
 > Le Boulanger, S. (2026). *Boulingua — Multilingual Teaching
 > Platform (EFL · FLE · DaF · Ressourcen).* boulingua.
@@ -93,9 +92,9 @@ BibTeX:
 }
 ```
 
-To cite a specific subsite, use its `CITATION.cff`:
+Course repositories provide citation files where available. The resource catalogue lists licences and source information in its README.
 
 - [EFL](https://github.com/boulingua/efl/blob/main/CITATION.cff)
 - [FLE](https://github.com/boulingua/fle/blob/main/CITATION.cff)
 - [DaF](https://github.com/boulingua/daf/blob/main/CITATION.cff)
-- [Ressourcen](https://github.com/boulingua/ressources/blob/main/CITATION.cff)
+- [Ressourcen](https://github.com/boulingua/ressources#readme)

@@ -42,3 +42,9 @@ documented licences. Release/deployment requires compatible published pins and
 observed hosted checks; a local build alone is not a production deployment.
 
 The partner activity on the platforms page reads a live course index and one lesson on request. The unit link, reading passage, second question and suggested answer come from the same edition. It stores no answers or recordings. Check both the language and reading direction when testing new courses. If a course layout changes, check the text selectors in layouts/_shortcodes/partner.html.
+
+## Lesson finder
+
+The [lesson finder](https://boulingua.github.io/website/#course-finder) opens the lesson or the corresponding practice test. Switching the language or level keeps the lesson number. The displayed title follows the selected explanation language. Each collection has one local index, loaded on demand, with an independent cache version. No learner information is stored.
+
+To update titles or paths, place the course checkouts beside this repository, install PyYAML and run `python3 scripts/course_index.py`. Use `--repos PATH` for another parent directory. Review the changes in `assets/courses/` and run `python3 scripts/course_index.py --check`. The script expects twelve complete lesson and test pairs for each listed course. Check generated links against the published URL inventory before changing course slugs.

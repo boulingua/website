@@ -1,0 +1,1722 @@
+{
+ "kurs-a1": [
+  {
+   "unit": "/daf/kurs_a1/units/unit01_begruessung-und-name/",
+   "en": "Greetings and introductions",
+   "de": "Begrüßung und Name",
+   "fr": "Saluer et se présenter",
+   "exam": "/daf/kurs_a1/units/unit01_begruessung-und-name_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit02_meine-familie/",
+   "en": "My family",
+   "de": "Meine Familie",
+   "fr": "Ma famille",
+   "exam": "/daf/kurs_a1/units/unit02_meine-familie_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit03_woher-kommst-du/",
+   "en": "Where do you come from?",
+   "de": "Woher kommst du?",
+   "fr": "D'où venez-vous?",
+   "exam": "/daf/kurs_a1/units/unit03_woher-kommst-du_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit04_meine-wohnung/",
+   "en": "My apartment",
+   "de": "Meine Wohnung",
+   "fr": "Mon appartement",
+   "exam": "/daf/kurs_a1/units/unit04_meine-wohnung_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit05_essen-und-trinken/",
+   "en": "Eating and drinking",
+   "de": "Essen und trinken",
+   "fr": "Manger et boire",
+   "exam": "/daf/kurs_a1/units/unit05_essen-und-trinken_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit06_einkaufen-und-preise/",
+   "en": "Shopping and Prices",
+   "de": "Einkaufen und Preise",
+   "fr": "Shopping et prix",
+   "exam": "/daf/kurs_a1/units/unit06_einkaufen-und-preise_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit07_uhrzeit-und-wochenplan/",
+   "en": "Time and weekly schedule",
+   "de": "Uhrzeit und Wochenplan",
+   "fr": "Horaire et horaire hebdomadaires",
+   "exam": "/daf/kurs_a1/units/unit07_uhrzeit-und-wochenplan_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit08_wetter-und-jahreszeiten/",
+   "en": "Weather and seasons",
+   "de": "Wetter und Jahreszeiten",
+   "fr": "Météo et saisons",
+   "exam": "/daf/kurs_a1/units/unit08_wetter-und-jahreszeiten_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit09_koerper-und-gesundheit/",
+   "en": "Body and health",
+   "de": "Körper und Gesundheit",
+   "fr": "Corps et santé",
+   "exam": "/daf/kurs_a1/units/unit09_koerper-und-gesundheit_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit10_mein-beruf/",
+   "en": "My profession",
+   "de": "Mein Beruf",
+   "fr": "Ma profession",
+   "exam": "/daf/kurs_a1/units/unit10_mein-beruf_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit11_meine-freizeit/",
+   "en": "My free time and hobbies",
+   "de": "Meine Freizeit und Hobbys",
+   "fr": "Mes loisirs et mes loisirs",
+   "exam": "/daf/kurs_a1/units/unit11_meine-freizeit_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a1/units/unit12_reisen-und-unterwegs/",
+   "en": "Travel and on the road",
+   "de": "Reisen und unterwegs",
+   "fr": "Voyages et sur la route",
+   "exam": "/daf/kurs_a1/units/unit12_reisen-und-unterwegs_exam/"
+  }
+ ],
+ "kurs-a2": [
+  {
+   "unit": "/daf/kurs_a2/units/unit01_arbeitssuche-und-stellenanzeige/",
+   "en": "Job search and job advertisement",
+   "de": "Arbeitssuche und Stellenanzeige",
+   "fr": "Recherche d'emploi et publicité",
+   "exam": "/daf/kurs_a2/units/unit01_arbeitssuche-und-stellenanzeige_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit02_wohnung-mieten/",
+   "en": "Apartment rental",
+   "de": "Wohnung mieten",
+   "fr": "Location d'appartements",
+   "exam": "/daf/kurs_a2/units/unit02_wohnung-mieten_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit03_beim-arzt/",
+   "en": "At the doctor and in the pharmacy",
+   "de": "Beim Arzt und in der Apotheke",
+   "fr": "Chez le médecin et dans la pharmacie",
+   "exam": "/daf/kurs_a2/units/unit03_beim-arzt_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit04_im-amt/",
+   "en": "In office: Forms and appointments",
+   "de": "Im Amt: Formulare und Termine",
+   "fr": "En fonction : Formulaires et nominations",
+   "exam": "/daf/kurs_a2/units/unit04_im-amt_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit05_reiseplanung/",
+   "en": "Travel planning with budget",
+   "de": "Reiseplanung mit Budget",
+   "fr": "Planification des voyages avec budget",
+   "exam": "/daf/kurs_a2/units/unit05_reiseplanung_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit06_hobbys-und-vereine/",
+   "en": "Hobbies and clubs",
+   "de": "Hobbys und Vereine",
+   "fr": "Loisirs et clubs",
+   "exam": "/daf/kurs_a2/units/unit06_hobbys-und-vereine_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit07_feste-und-traditionen/",
+   "en": "Festivals and traditions in the DACH area",
+   "de": "Feste und Traditionen im DACH-Raum",
+   "fr": "Festivals et traditions dans la région de DACH",
+   "exam": "/daf/kurs_a2/units/unit07_feste-und-traditionen_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit08_gestern-und-vergangenheit/",
+   "en": "Yesterday — Telling Events",
+   "de": "Gestern — Ereignisse erzählen",
+   "fr": "Hier — À propos des événements",
+   "exam": "/daf/kurs_a2/units/unit08_gestern-und-vergangenheit_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit09_plaene-und-zukunft/",
+   "en": "Plans and future",
+   "de": "Pläne und Zukunft",
+   "fr": "Plans et avenir",
+   "exam": "/daf/kurs_a2/units/unit09_plaene-und-zukunft_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit10_medien-im-alltag/",
+   "en": "Media in everyday life",
+   "de": "Medien im Alltag",
+   "fr": "Les médias dans la vie quotidienne",
+   "exam": "/daf/kurs_a2/units/unit10_medien-im-alltag_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit11_umwelt-und-alltag/",
+   "en": "Environment in everyday life: separating waste, saving",
+   "de": "Umwelt im Alltag: Müll trennen, sparen",
+   "fr": "L'environnement dans la vie quotidienne: séparer les déchets, sauver",
+   "exam": "/daf/kurs_a2/units/unit11_umwelt-und-alltag_exam/"
+  },
+  {
+   "unit": "/daf/kurs_a2/units/unit12_freundschaft-und-familiengeschichte/",
+   "en": "Friendship and Family History",
+   "de": "Freundschaft und Familiengeschichte",
+   "fr": "L'amitié et l'histoire de la famille",
+   "exam": "/daf/kurs_a2/units/unit12_freundschaft-und-familiengeschichte_exam/"
+  }
+ ],
+ "kurs-b1": [
+  {
+   "unit": "/daf/kurs_b1/units/unit01_neuanfang-in-basel/",
+   "en": "New beginning in Basel",
+   "de": "Neuanfang in Basel",
+   "fr": "Nouveau départ à Bâle",
+   "exam": "/daf/kurs_b1/units/unit01_neuanfang-in-basel_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit02_der-bewerbungsweg/",
+   "en": "The application process",
+   "de": "Der Bewerbungsweg",
+   "fr": "Le processus de demande",
+   "exam": "/daf/kurs_b1/units/unit02_der-bewerbungsweg_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit03_weiterbildung-und-studium/",
+   "en": "Further education and study",
+   "de": "Weiterbildung und Studium",
+   "fr": "Enseignement supérieur et études",
+   "exam": "/daf/kurs_b1/units/unit03_weiterbildung-und-studium_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit04_gesundheitssystem-dach/",
+   "en": "Health system in the DACH area",
+   "de": "Gesundheitssystem im DACH-Raum",
+   "fr": "Système de santé dans la région DACH",
+   "exam": "/daf/kurs_b1/units/unit04_gesundheitssystem-dach_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit05_digitale-kommunikation/",
+   "en": "Digital communication: chat, email, forum",
+   "de": "Digitale Kommunikation: Chat, E-Mail, Forum",
+   "fr": "Communication numérique: chat, e-mail, forum",
+   "exam": "/daf/kurs_b1/units/unit05_digitale-kommunikation_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit06_umwelt-und-mobilitaet/",
+   "en": "Environment and mobility",
+   "de": "Umwelt und Mobilität",
+   "fr": "Environnement et mobilité",
+   "exam": "/daf/kurs_b1/units/unit06_umwelt-und-mobilitaet_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit07_interkulturelle-begegnung/",
+   "en": "Intercultural encounter: misunderstandings and solutions",
+   "de": "Interkulturelle Begegnung: Missverständnisse und Lösungen",
+   "fr": "Rencontre interculturelle : malentendus et solutions",
+   "exam": "/daf/kurs_b1/units/unit07_interkulturelle-begegnung_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit08_stadt-und-land/",
+   "en": "City and country",
+   "de": "Stadt und Land",
+   "fr": "Ville et pays",
+   "exam": "/daf/kurs_b1/units/unit08_stadt-und-land_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit09_konsum-und-verbraucherschutz/",
+   "en": "Consumer protection and consumption",
+   "de": "Konsum und Verbraucherschutz",
+   "fr": "Protection des consommateurs et consommation",
+   "exam": "/daf/kurs_b1/units/unit09_konsum-und-verbraucherschutz_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit10_politik-und-teilhabe/",
+   "en": "Politics and participation",
+   "de": "Politik und Teilhabe",
+   "fr": "Politique et participation",
+   "exam": "/daf/kurs_b1/units/unit10_politik-und-teilhabe_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit11_persoenliche-beziehungen/",
+   "en": "Personal Relationships and Conflicts",
+   "de": "Persönliche Beziehungen und Konflikte",
+   "fr": "Relations personnelles et conflits",
+   "exam": "/daf/kurs_b1/units/unit11_persoenliche-beziehungen_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b1/units/unit12_zukunftsvisionen/",
+   "en": "Visions of the future: What will be different in 2040?",
+   "de": "Zukunftsvisionen: Was wird 2040 anders sein?",
+   "fr": "Visions de l'avenir : Qu'est-ce qui sera différent en 2040?",
+   "exam": "/daf/kurs_b1/units/unit12_zukunftsvisionen_exam/"
+  }
+ ],
+ "kurs-b2": [
+  {
+   "unit": "/daf/kurs_b2/units/unit01_medienlandschaft-heute/",
+   "en": "Media landscape today",
+   "de": "Medienlandschaft heute",
+   "fr": "Paysage médiatique aujourd'hui",
+   "exam": "/daf/kurs_b2/units/unit01_medienlandschaft-heute_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit02_wissenschaft-kommunizieren/",
+   "en": "Communicating science",
+   "de": "Wissenschaft kommunizieren",
+   "fr": "Communiquer la science",
+   "exam": "/daf/kurs_b2/units/unit02_wissenschaft-kommunizieren_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit03_gesellschaftliche-debatten/",
+   "en": "Social Debates: Intergenerational Justice",
+   "de": "Gesellschaftliche Debatten: Generationengerechtigkeit",
+   "fr": "Débats sociaux : Justice intergénérationnelle",
+   "exam": "/daf/kurs_b2/units/unit03_gesellschaftliche-debatten_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit04_arbeitswelt-im-wandel/",
+   "en": "Working world in transition: AI and profession",
+   "de": "Arbeitswelt im Wandel: KI und Beruf",
+   "fr": "Le monde du travail en transition: AI et profession",
+   "exam": "/daf/kurs_b2/units/unit04_arbeitswelt-im-wandel_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit05_kunst-und-kultur/",
+   "en": "Art and Culture: Discussing Exhibition",
+   "de": "Kunst und Kultur: Ausstellung besprechen",
+   "fr": "Art et culture: Exposition de discussion",
+   "exam": "/daf/kurs_b2/units/unit05_kunst-und-kultur_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit06_migrationsdiskurs/",
+   "en": "Migration discourse and belonging",
+   "de": "Migrationsdiskurs und Zugehörigkeit",
+   "fr": "Discours et appartenance aux migrants",
+   "exam": "/daf/kurs_b2/units/unit06_migrationsdiskurs_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit07_gesundheitspolitik/",
+   "en": "Health policy: nursing emergency and solidarity",
+   "de": "Gesundheitspolitik: Pflegenotstand und Solidarität",
+   "fr": "Politique de santé : urgence et solidarité en soins infirmiers",
+   "exam": "/daf/kurs_b2/units/unit07_gesundheitspolitik_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit08_umweltpolitik/",
+   "en": "Environmental policy: CO2 price and distribution issues",
+   "de": "Umweltpolitik: CO₂-Preis und Verteilungsfragen",
+   "fr": "Politique environnementale: questions relatives aux prix et à la distribution du CO2",
+   "exam": "/daf/kurs_b2/units/unit08_umweltpolitik_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit09_bildungsdebatten/",
+   "en": "Educational Debates: Performance Pressure and Equal Opportunities",
+   "de": "Bildungsdebatten: Leistungsdruck und Chancengleichheit",
+   "fr": "Débats éducatifs : Pressions sur les performances et égalité des chances",
+   "exam": "/daf/kurs_b2/units/unit09_bildungsdebatten_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit10_ethik-digitaler-technologien/",
+   "en": "Ethics of digital technologies",
+   "de": "Ethik digitaler Technologien",
+   "fr": "Éthique des technologies numériques",
+   "exam": "/daf/kurs_b2/units/unit10_ethik-digitaler-technologien_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit11_oekonomie-fuer-laien/",
+   "en": "Economy for Laymen: Inflation and Monetary Value",
+   "de": "Ökonomie für Laien: Inflation und Geldwert",
+   "fr": "Économie des laïcs : inflation et valeur monétaire",
+   "exam": "/daf/kurs_b2/units/unit11_oekonomie-fuer-laien_exam/"
+  },
+  {
+   "unit": "/daf/kurs_b2/units/unit12_literarische-perspektiven/",
+   "en": "Literary Perspectives: Narrative Voices of the Present",
+   "de": "Literarische Perspektiven: Erzählstimmen der Gegenwart",
+   "fr": "Perspectives littéraires : Voix narratives du présent",
+   "exam": "/daf/kurs_b2/units/unit12_literarische-perspektiven_exam/"
+  }
+ ],
+ "kurs-c1": [
+  {
+   "unit": "/daf/kurs_c1/units/unit01_literarisches-argumentieren/",
+   "en": "Literary Argumenting: What Can a Text Prove?",
+   "de": "Literarisches Argumentieren: Was kann ein Text beweisen?",
+   "fr": "Argumentation littéraire : Que peut prouver un texte?",
+   "exam": "/daf/kurs_c1/units/unit01_literarisches-argumentieren_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit02_politische-diskursanalyse/",
+   "en": "Political discourse analysis",
+   "de": "Politische Diskursanalyse",
+   "fr": "Analyse du discours politique",
+   "exam": "/daf/kurs_c1/units/unit02_politische-diskursanalyse_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit03_wissenschaftstheorie/",
+   "en": "Theory of Science: What is Knowledge?",
+   "de": "Wissenschaftstheorie: Was ist Erkenntnis?",
+   "fr": "Théorie de la science: Qu'est-ce que la connaissance?",
+   "exam": "/daf/kurs_c1/units/unit03_wissenschaftstheorie_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit04_aesthetik-und-urteil/",
+   "en": "Aesthetics and Judgment",
+   "de": "Ästhetik und Urteil",
+   "fr": "Esthétique et jugement",
+   "exam": "/daf/kurs_c1/units/unit04_aesthetik-und-urteil_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit05_identitaet-und-sprache/",
+   "en": "Identity and Language: Multilingualism as a Resource",
+   "de": "Identität und Sprache: Mehrsprachigkeit als Ressource",
+   "fr": "Identité et langue : le multilinguisme comme ressource",
+   "exam": "/daf/kurs_c1/units/unit05_identitaet-und-sprache_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit06_postkoloniale-perspektiven/",
+   "en": "Postcolonial Perspectives in the German-speaking World",
+   "de": "Postkoloniale Perspektiven im deutschsprachigen Raum",
+   "fr": "Perspectives postcoloniales dans le monde germanophone",
+   "exam": "/daf/kurs_c1/units/unit06_postkoloniale-perspektiven_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit07_historiografie/",
+   "en": "Historiography: Who owns the narrative?",
+   "de": "Historiografie: Wem gehört das Narrativ?",
+   "fr": "Historiographie : Qui possède le récit?",
+   "exam": "/daf/kurs_c1/units/unit07_historiografie_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit08_philosophie-fuer-informierte-laien/",
+   "en": "Philosophy for informed laymen",
+   "de": "Philosophie für informierte Laien",
+   "fr": "Philosophie pour les laïcs informés",
+   "exam": "/daf/kurs_c1/units/unit08_philosophie-fuer-informierte-laien_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit09_fachsprachen-wirtschaft-medizin-recht/",
+   "en": "Technical languages: Economics, Medicine, Law in Comparison",
+   "de": "Fachsprachen: Wirtschaft, Medizin, Recht im Vergleich",
+   "fr": "Langues techniques: économie, médecine, droit en comparaison",
+   "exam": "/daf/kurs_c1/units/unit09_fachsprachen-wirtschaft-medizin-recht_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit10_stilistik-und-rhetorik/",
+   "en": "Stylistics and Rhetoric",
+   "de": "Stilistik und Rhetorik",
+   "fr": "Stylistique et rhumatisme",
+   "exam": "/daf/kurs_c1/units/unit10_stilistik-und-rhetorik_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit11_literarische-moderne/",
+   "en": "Literary Modernism: Kafka, Mann, Musil — and why read them today?",
+   "de": "Literarische Moderne: Kafka, Mann, Musil — und warum sie heute lesen?",
+   "fr": "Modernisme littéraire: Kafka, Mann, Musil — et pourquoi les lire aujourd'hui?",
+   "exam": "/daf/kurs_c1/units/unit11_literarische-moderne_exam/"
+  },
+  {
+   "unit": "/daf/kurs_c1/units/unit12_gegenwartsliteratur/",
+   "en": "Contemporary Literature: Voices of the Last Ten Years",
+   "de": "Gegenwartsliteratur: Stimmen der letzten zehn Jahre",
+   "fr": "Littérature contemporaine : Voix des dix dernières années",
+   "exam": "/daf/kurs_c1/units/unit12_gegenwartsliteratur_exam/"
+  }
+ ],
+ "track-gm-kl05": [
+  {
+   "unit": "/daf/track_gm_kl05/units/unit01_der-freie-platz/",
+   "en": "The free space",
+   "de": "Der freie Platz",
+   "fr": "L'espace libre",
+   "exam": "/daf/track_gm_kl05/units/unit01_der-freie-platz_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit02_der-rote-ranzen/",
+   "en": "The Red Bedroom",
+   "de": "Der rote Ranzen",
+   "fr": "La chambre rouge",
+   "exam": "/daf/track_gm_kl05/units/unit02_der-rote-ranzen_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit03_zwei-hefte/",
+   "en": "Two booklets",
+   "de": "Zwei Hefte",
+   "fr": "Deux brochures",
+   "exam": "/daf/track_gm_kl05/units/unit03_zwei-hefte_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit04_der-erste-bus/",
+   "en": "The first bus",
+   "de": "Der erste Bus",
+   "fr": "Le premier bus",
+   "exam": "/daf/track_gm_kl05/units/unit04_der-erste-bus_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit05_fruehstueck-zu-zweit/",
+   "en": "Breakfast for two",
+   "de": "Frühstück zu zweit",
+   "fr": "Petit déjeuner pour deux",
+   "exam": "/daf/track_gm_kl05/units/unit05_fruehstueck-zu-zweit_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit06_pias-katze/",
+   "en": "Pias cat",
+   "de": "Pias Katze",
+   "fr": "Chat pias",
+   "exam": "/daf/track_gm_kl05/units/unit06_pias-katze_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit07_regen-am-tor/",
+   "en": "Rain at the gate",
+   "de": "Regen am Tor",
+   "fr": "Pluie à la porte",
+   "exam": "/daf/track_gm_kl05/units/unit07_regen-am-tor_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit08_eine-runde-zu-dritt/",
+   "en": "One round to three",
+   "de": "Eine Runde zu dritt",
+   "fr": "Un tour à trois",
+   "exam": "/daf/track_gm_kl05/units/unit08_eine-runde-zu-dritt_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit09_einladung-im-mai/",
+   "en": "Invitation in May",
+   "de": "Einladung im Mai",
+   "fr": "Invitation en mai",
+   "exam": "/daf/track_gm_kl05/units/unit09_einladung-im-mai_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit10_der-warme-pulli/",
+   "en": "The warm sweater",
+   "de": "Der warme Pulli",
+   "fr": "Le pull chaud",
+   "exam": "/daf/track_gm_kl05/units/unit10_der-warme-pulli_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit11_die-letzte-schere/",
+   "en": "The last scissors",
+   "de": "Die letzte Schere",
+   "fr": "Les derniers ciseaux",
+   "exam": "/daf/track_gm_kl05/units/unit11_die-letzte-schere_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl05/units/unit12_buehne-frei/",
+   "en": "Stage free",
+   "de": "Bühne frei",
+   "fr": "Étape libre",
+   "exam": "/daf/track_gm_kl05/units/unit12_buehne-frei_exam/"
+  }
+ ],
+ "track-gm-kl06": [
+  {
+   "unit": "/daf/track_gm_kl06/units/unit01_rechts-am-brunnen/",
+   "en": "To the right of the fountain",
+   "de": "Rechts am Brunnen",
+   "fr": "A droite de la fontaine",
+   "exam": "/daf/track_gm_kl06/units/unit01_rechts-am-brunnen_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit02_obst-fuer-vier/",
+   "en": "Fruit for four",
+   "de": "Obst für vier",
+   "fr": "Fruits pour quatre",
+   "exam": "/daf/track_gm_kl06/units/unit02_obst-fuer-vier_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit03_das-regal-ist-leer/",
+   "en": "The shelf is empty",
+   "de": "Das Regal ist leer",
+   "fr": "L'étagère est vide",
+   "exam": "/daf/track_gm_kl06/units/unit03_das-regal-ist-leer_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit04_ein-bett-fuer-den-gast/",
+   "en": "A bed for the guest",
+   "de": "Ein Bett für den Gast",
+   "fr": "Un lit pour l'invité",
+   "exam": "/daf/track_gm_kl06/units/unit04_ein-bett-fuer-den-gast_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit05_morgens-im-bad/",
+   "en": "Morning in the Bathroom",
+   "de": "Morgens im Bad",
+   "fr": "Matinée dans la salle de bain",
+   "exam": "/daf/track_gm_kl06/units/unit05_morgens-im-bad_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit06_der-freie-dienstag/",
+   "en": "Free Tuesday",
+   "de": "Der freie Dienstag",
+   "fr": "Mardi gratuit",
+   "exam": "/daf/track_gm_kl06/units/unit06_der-freie-dienstag_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit07_gleis-vier/",
+   "en": "Track 4",
+   "de": "Gleis vier",
+   "fr": "Voie 4",
+   "exam": "/daf/track_gm_kl06/units/unit07_gleis-vier_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit08_die-blaue-tuer/",
+   "en": "The Blue Door",
+   "de": "Die blaue Tür",
+   "fr": "La porte bleue",
+   "exam": "/daf/track_gm_kl06/units/unit08_die-blaue-tuer_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit09_wohin-mit-der-dose/",
+   "en": "Where to go with the can",
+   "de": "Wohin mit der Dose",
+   "fr": "Où aller avec la boîte",
+   "exam": "/daf/track_gm_kl06/units/unit09_wohin-mit-der-dose_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit10_ein-platz-im-verein/",
+   "en": "A place in the club",
+   "de": "Ein Platz im Verein",
+   "fr": "Une place dans le club",
+   "exam": "/daf/track_gm_kl06/units/unit10_ein-platz-im-verein_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit11_der-hof-wird-bunt/",
+   "en": "The court is colorful",
+   "de": "Der Hof wird bunt",
+   "fr": "La cour est colorée",
+   "exam": "/daf/track_gm_kl06/units/unit11_der-hof-wird-bunt_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl06/units/unit12_gestern-im-park/",
+   "en": "Yesterday in the park",
+   "de": "Gestern im Park",
+   "fr": "Hier dans le parc",
+   "exam": "/daf/track_gm_kl06/units/unit12_gestern-im-park_exam/"
+  }
+ ],
+ "track-gm-kl07": [
+  {
+   "unit": "/daf/track_gm_kl07/units/unit01_ein-koffer-fuer-zwei/",
+   "en": "A suitcase for two",
+   "de": "Ein Koffer für zwei",
+   "fr": "Une valise pour deux",
+   "exam": "/daf/track_gm_kl07/units/unit01_ein-koffer-fuer-zwei_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit02_die-verschwundene-insel/",
+   "en": "The Lost Island",
+   "de": "Die verschwundene Insel",
+   "fr": "L'île perdue",
+   "exam": "/daf/track_gm_kl07/units/unit02_die-verschwundene-insel_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit03_zeltplatz-am-hang/",
+   "en": "Tent place on the slope",
+   "de": "Zeltplatz am Hang",
+   "fr": "Tente sur la pente",
+   "exam": "/daf/track_gm_kl07/units/unit03_zeltplatz-am-hang_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit04_die-erste-nudelsuppe/",
+   "en": "The first noodle soup",
+   "de": "Die erste Nudelsuppe",
+   "fr": "La première soupe de nouilles",
+   "exam": "/daf/track_gm_kl07/units/unit04_die-erste-nudelsuppe_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit05_kein-ton-am-see/",
+   "en": "No sound at the lake",
+   "de": "Kein Ton am See",
+   "fr": "Pas de bruit au lac",
+   "exam": "/daf/track_gm_kl07/units/unit05_kein-ton-am-see_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit06_herbstfarben-sammeln/",
+   "en": "Collecting autumn colors",
+   "de": "Herbstfarben sammeln",
+   "fr": "Collecte des couleurs d'automne",
+   "exam": "/daf/track_gm_kl07/units/unit06_herbstfarben-sammeln_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit07_hilfe-mit-dem-rad/",
+   "en": "Help with the Wheel",
+   "de": "Hilfe mit dem Rad",
+   "fr": "Aide avec la roue",
+   "exam": "/daf/track_gm_kl07/units/unit07_hilfe-mit-dem-rad_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit08_umsteigen-in-basel/",
+   "en": "Switching in Basel",
+   "de": "Umsteigen in Basel",
+   "fr": "Changement de poste à Bâle",
+   "exam": "/daf/track_gm_kl07/units/unit08_umsteigen-in-basel_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit09_falscher-treffpunkt/",
+   "en": "Wrong meeting point",
+   "de": "Falscher Treffpunkt",
+   "fr": "Mauvais point de rencontre",
+   "exam": "/daf/track_gm_kl07/units/unit09_falscher-treffpunkt_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit10_der-letzte-ferientag/",
+   "en": "The Last Day of the Holiday",
+   "de": "Der letzte Ferientag",
+   "fr": "Le dernier jour des Fêtes",
+   "exam": "/daf/track_gm_kl07/units/unit10_der-letzte-ferientag_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit11_bilder-vom-gipfel/",
+   "en": "Pictures of the summit",
+   "de": "Bilder vom Gipfel",
+   "fr": "Photos du sommet",
+   "exam": "/daf/track_gm_kl07/units/unit11_bilder-vom-gipfel_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl07/units/unit12_unsere-reisewand/",
+   "en": "Our travelling wall",
+   "de": "Unsere Reisewand",
+   "fr": "Notre mur de voyage",
+   "exam": "/daf/track_gm_kl07/units/unit12_unsere-reisewand_exam/"
+  }
+ ],
+ "track-gm-kl08": [
+  {
+   "unit": "/daf/track_gm_kl08/units/unit01_die-bewegliche-klasse/",
+   "en": "The movable class",
+   "de": "Die bewegliche Klasse",
+   "fr": "La classe mobile",
+   "exam": "/daf/track_gm_kl08/units/unit01_die-bewegliche-klasse_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit02_eine-faire-redezeit/",
+   "en": "A fair speaking time",
+   "de": "Eine faire Redezeit",
+   "fr": "Un temps de parole équitable",
+   "exam": "/daf/track_gm_kl08/units/unit02_eine-faire-redezeit_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit03_was-mir-mut-macht/",
+   "en": "What gives me courage",
+   "de": "Was mir Mut macht",
+   "fr": "Ce qui me donne du courage",
+   "exam": "/daf/track_gm_kl08/units/unit03_was-mir-mut-macht_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit04_musik-in-der-pause/",
+   "en": "Music at the break",
+   "de": "Musik in der Pause",
+   "fr": "Musique à la pause",
+   "exam": "/daf/track_gm_kl08/units/unit04_musik-in-der-pause_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit05_ein-name-fuer-unser-blatt/",
+   "en": "A name for our leaf",
+   "de": "Ein Name für unser Blatt",
+   "fr": "Un nom pour notre feuille",
+   "exam": "/daf/track_gm_kl08/units/unit05_ein-name-fuer-unser-blatt_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit06_der-leise-podcast/",
+   "en": "The quiet podcast",
+   "de": "Der leise Podcast",
+   "fr": "Le podcast tranquille",
+   "exam": "/daf/track_gm_kl08/units/unit06_der-leise-podcast_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit07_besuch-im-schulgarten/",
+   "en": "Visit to the school garden",
+   "de": "Besuch im Schulgarten",
+   "fr": "Visite du jardin de l'école",
+   "exam": "/daf/track_gm_kl08/units/unit07_besuch-im-schulgarten_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit08_die-werkstatt-oeffnet/",
+   "en": "The workshop opens",
+   "de": "Die Werkstatt öffnet",
+   "fr": "L'atelier ouvre",
+   "exam": "/daf/track_gm_kl08/units/unit08_die-werkstatt-oeffnet_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit09_der-verkauf-am-freitag/",
+   "en": "The sale on Friday",
+   "de": "Der Verkauf am Freitag",
+   "fr": "La vente le vendredi",
+   "exam": "/daf/track_gm_kl08/units/unit09_der-verkauf-am-freitag_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit10_ein-vortrag-mit-bild/",
+   "en": "A lecture with picture",
+   "de": "Ein Vortrag mit Bild",
+   "fr": "Une conférence avec photo",
+   "exam": "/daf/track_gm_kl08/units/unit10_ein-vortrag-mit-bild_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit11_ein-abend-ohne-strom/",
+   "en": "An evening without electricity",
+   "de": "Ein Abend ohne Strom",
+   "fr": "Une soirée sans électricité",
+   "exam": "/daf/track_gm_kl08/units/unit11_ein-abend-ohne-strom_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl08/units/unit12_unsere-projektmappe/",
+   "en": "Our project folder",
+   "de": "Unsere Projektmappe",
+   "fr": "Notre dossier de projet",
+   "exam": "/daf/track_gm_kl08/units/unit12_unsere-projektmappe_exam/"
+  }
+ ],
+ "track-gm-kl09": [
+  {
+   "unit": "/daf/track_gm_kl09/units/unit01_zwei-wege-ins-praktikum/",
+   "en": "Two ways to internship",
+   "de": "Zwei Wege ins Praktikum",
+   "fr": "Deux façons de faire un stage",
+   "exam": "/daf/track_gm_kl09/units/unit01_zwei-wege-ins-praktikum_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit02_die-kleine-anzeige/",
+   "en": "The small advertisement",
+   "de": "Die kleine Anzeige",
+   "fr": "La petite publicité",
+   "exam": "/daf/track_gm_kl09/units/unit02_die-kleine-anzeige_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit03_eine-bewerbung-ohne-foto/",
+   "en": "Application without a photo",
+   "de": "Eine Bewerbung ohne Foto",
+   "fr": "Demande sans photo",
+   "exam": "/daf/track_gm_kl09/units/unit03_eine-bewerbung-ohne-foto_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit04_acht-minuten-zeit/",
+   "en": "Eight minutes time",
+   "de": "Acht Minuten Zeit",
+   "fr": "Huit minutes",
+   "exam": "/daf/track_gm_kl09/units/unit04_acht-minuten-zeit_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit05_puenktlich-mit-gepaeck/",
+   "en": "Timely with luggage",
+   "de": "Pünktlich mit Gepäck",
+   "fr": "En temps voulu avec les bagages",
+   "exam": "/daf/track_gm_kl09/units/unit05_puenktlich-mit-gepaeck_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit06_drei-farben-im-lager/",
+   "en": "Three Colors in the Camp",
+   "de": "Drei Farben im Lager",
+   "fr": "Trois couleurs dans le camp",
+   "exam": "/daf/track_gm_kl09/units/unit06_drei-farben-im-lager_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit07_ein-auftrag-zu-viel/",
+   "en": "One order too many",
+   "de": "Ein Auftrag zu viel",
+   "fr": "Un ordre trop grand",
+   "exam": "/daf/track_gm_kl09/units/unit07_ein-auftrag-zu-viel_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit08_die-doppelte-zeile/",
+   "en": "The double line",
+   "de": "Die doppelte Zeile",
+   "fr": "La double ligne",
+   "exam": "/daf/track_gm_kl09/units/unit08_die-doppelte-zeile_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit09_ein-termin-verschiebt-sich/",
+   "en": "A date is postponed",
+   "de": "Ein Termin verschiebt sich",
+   "fr": "Une date est reportée",
+   "exam": "/daf/track_gm_kl09/units/unit09_ein-termin-verschiebt-sich_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit10_was-im-bericht-fehlt/",
+   "en": "What is missing from the report",
+   "de": "Was im Bericht fehlt",
+   "fr": "Ce qui manque dans le rapport",
+   "exam": "/daf/track_gm_kl09/units/unit10_was-im-bericht-fehlt_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit11_die-rueckmeldung/",
+   "en": "The feedback",
+   "de": "Die Rückmeldung",
+   "fr": "Les réactions",
+   "exam": "/daf/track_gm_kl09/units/unit11_die-rueckmeldung_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl09/units/unit12_nach-der-werkstatt/",
+   "en": "After the workshop",
+   "de": "Nach der Werkstatt",
+   "fr": "Après l'atelier",
+   "exam": "/daf/track_gm_kl09/units/unit12_nach-der-werkstatt_exam/"
+  }
+ ],
+ "track-gm-kl10": [
+  {
+   "unit": "/daf/track_gm_kl10/units/unit01_ein-rat-ohne-gaeste/",
+   "en": "Advice without guests",
+   "de": "Ein Rat ohne Gäste",
+   "fr": "Conseils sans invités",
+   "exam": "/daf/track_gm_kl10/units/unit01_ein-rat-ohne-gaeste_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit02_zwei-zahlen-fuer-einen-platz/",
+   "en": "Two numbers for one place",
+   "de": "Zwei Zahlen für einen Platz",
+   "fr": "Deux numéros pour un seul endroit",
+   "exam": "/daf/track_gm_kl10/units/unit02_zwei-zahlen-fuer-einen-platz_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit03_der-weg-zur-halle/",
+   "en": "The Road to the Hall",
+   "de": "Der Weg zur Halle",
+   "fr": "La route vers la salle",
+   "exam": "/daf/track_gm_kl10/units/unit03_der-weg-zur-halle_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit04_der-leere-wahlzettel/",
+   "en": "The empty ballot",
+   "de": "Der leere Wahlzettel",
+   "fr": "Le scrutin vide",
+   "exam": "/daf/track_gm_kl10/units/unit04_der-leere-wahlzettel_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit05_gemeinsam-im-garten/",
+   "en": "Together in the garden",
+   "de": "Gemeinsam im Garten",
+   "fr": "Ensemble dans le jardin",
+   "exam": "/daf/track_gm_kl10/units/unit05_gemeinsam-im-garten_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit06_ein-guenstiger-korb/",
+   "en": "A favorable basket",
+   "de": "Ein günstiger Korb",
+   "fr": "Un panier favorable",
+   "exam": "/daf/track_gm_kl10/units/unit06_ein-guenstiger-korb_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit07_das-alte-bild/",
+   "en": "The old picture",
+   "de": "Das alte Bild",
+   "fr": "L'ancienne image",
+   "exam": "/daf/track_gm_kl10/units/unit07_das-alte-bild_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit08_ein-raum-fuer-zwei-gruppen/",
+   "en": "A room for two groups",
+   "de": "Ein Raum für zwei Gruppen",
+   "fr": "Une salle pour deux groupes",
+   "exam": "/daf/track_gm_kl10/units/unit08_ein-raum-fuer-zwei-gruppen_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit09_eine-bank-vor-der-schule/",
+   "en": "A bank before school",
+   "de": "Eine Bank vor der Schule",
+   "fr": "Une banque avant l'école",
+   "exam": "/daf/track_gm_kl10/units/unit09_eine-bank-vor-der-schule_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit10_ein-spaeterer-start/",
+   "en": "A later start",
+   "de": "Ein späterer Start",
+   "fr": "Un début ultérieur",
+   "exam": "/daf/track_gm_kl10/units/unit10_ein-spaeterer-start_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit11_der-text-unter-zeitdruck/",
+   "en": "The text under time pressure",
+   "de": "Der Text unter Zeitdruck",
+   "fr": "Texte sous pression temporelle",
+   "exam": "/daf/track_gm_kl10/units/unit11_der-text-unter-zeitdruck_exam/"
+  },
+  {
+   "unit": "/daf/track_gm_kl10/units/unit12_ein-brief-an-den-naechsten-jahrgang/",
+   "en": "A letter to the next year",
+   "de": "Ein Brief an den nächsten Jahrgang",
+   "fr": "Une lettre à l'année suivante",
+   "exam": "/daf/track_gm_kl10/units/unit12_ein-brief-an-den-naechsten-jahrgang_exam/"
+  }
+ ],
+ "track-e-kl05": [
+  {
+   "unit": "/daf/track_e_kl05/units/unit01_ein-gruss-aus-der-ferne/",
+   "en": "A greeting from a distance",
+   "de": "Ein Gruß aus der Ferne",
+   "fr": "Un salut à distance",
+   "exam": "/daf/track_e_kl05/units/unit01_ein-gruss-aus-der-ferne_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit02_wer-gehoert-dazu/",
+   "en": "Who is in it?",
+   "de": "Wer gehört dazu",
+   "fr": "Qui est dedans?",
+   "exam": "/daf/track_e_kl05/units/unit02_wer-gehoert-dazu_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit03_meine-beiden-orte/",
+   "en": "My two places",
+   "de": "Meine beiden Orte",
+   "fr": "Mes deux places",
+   "exam": "/daf/track_e_kl05/units/unit03_meine-beiden-orte_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit04_im-spiegel/",
+   "en": "In the mirror",
+   "de": "Im Spiegel",
+   "fr": "Dans le miroir",
+   "exam": "/daf/track_e_kl05/units/unit04_im-spiegel_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit05_drei-farben/",
+   "en": "Three colours",
+   "de": "Drei Farben",
+   "fr": "Trois couleurs",
+   "exam": "/daf/track_e_kl05/units/unit05_drei-farben_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit06_ein-vogel-zu-gast/",
+   "en": "A bird as a guest",
+   "de": "Ein Vogel zu Gast",
+   "fr": "Un oiseau en tant qu'invité",
+   "exam": "/daf/track_e_kl05/units/unit06_ein-vogel-zu-gast_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit07_beim-abendessen/",
+   "en": "At dinner",
+   "de": "Beim Abendessen",
+   "fr": "Au dîner",
+   "exam": "/daf/track_e_kl05/units/unit07_beim-abendessen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit08_mein-buch-fuer-die-pause/",
+   "en": "My book for the break",
+   "de": "Mein Buch für die Pause",
+   "fr": "Mon livre pour la pause",
+   "exam": "/daf/track_e_kl05/units/unit08_mein-buch-fuer-die-pause_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit09_die-erste-melodie/",
+   "en": "The First Melody",
+   "de": "Die erste Melodie",
+   "fr": "La première mélodie",
+   "exam": "/daf/track_e_kl05/units/unit09_die-erste-melodie_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit10_die-tasche-aus-stoff/",
+   "en": "The bag made of fabric",
+   "de": "Die Tasche aus Stoff",
+   "fr": "Le sac en tissu",
+   "exam": "/daf/track_e_kl05/units/unit10_die-tasche-aus-stoff_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit11_der-helle-punkt/",
+   "en": "The bright point",
+   "de": "Der helle Punkt",
+   "fr": "Le point lumineux",
+   "exam": "/daf/track_e_kl05/units/unit11_der-helle-punkt_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl05/units/unit12_die-wortkiste/",
+   "en": "The word box",
+   "de": "Die Wortkiste",
+   "fr": "La boîte de mots",
+   "exam": "/daf/track_e_kl05/units/unit12_die-wortkiste_exam/"
+  }
+ ],
+ "track-e-kl06": [
+  {
+   "unit": "/daf/track_e_kl06/units/unit01_das-haus-mit-zwei-nummern/",
+   "en": "The House with Two Numbers",
+   "de": "Das Haus mit zwei Nummern",
+   "fr": "La maison avec deux nombres",
+   "exam": "/daf/track_e_kl06/units/unit01_das-haus-mit-zwei-nummern_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit02_ein-schluessel-auf-reisen/",
+   "en": "A key to traveling",
+   "de": "Ein Schlüssel auf Reisen",
+   "fr": "Une clé pour voyager",
+   "exam": "/daf/track_e_kl06/units/unit02_ein-schluessel-auf-reisen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit03_tee-im-hinterhof/",
+   "en": "Tea in the Backyard",
+   "de": "Tee im Hinterhof",
+   "fr": "Thé dans le jardin",
+   "exam": "/daf/track_e_kl06/units/unit03_tee-im-hinterhof_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit04_das-erste-mal-in-der-stadt/",
+   "en": "First time in town",
+   "de": "Das erste Mal in der Stadt",
+   "fr": "Première fois en ville",
+   "exam": "/daf/track_e_kl06/units/unit04_das-erste-mal-in-der-stadt_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit05_das-falsche-ticket/",
+   "en": "The Wrong Ticket",
+   "de": "Das falsche Ticket",
+   "fr": "Le mauvais ticket",
+   "exam": "/daf/track_e_kl06/units/unit05_das-falsche-ticket_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit06_eine-burg-aus-pappe/",
+   "en": "A castle of cardboard",
+   "de": "Eine Burg aus Pappe",
+   "fr": "Un château de carton",
+   "exam": "/daf/track_e_kl06/units/unit06_eine-burg-aus-pappe_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit07_hinter-dem-vorhang/",
+   "en": "Behind the curtain",
+   "de": "Hinter dem Vorhang",
+   "fr": "Derrière le rideau",
+   "exam": "/daf/track_e_kl06/units/unit07_hinter-dem-vorhang_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit08_die-baeckerei-von-frueher/",
+   "en": "The Bakery of Before",
+   "de": "Die Bäckerei von früher",
+   "fr": "La boulangerie d'avant",
+   "exam": "/daf/track_e_kl06/units/unit08_die-baeckerei-von-frueher_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit09_die-volle-gasse/",
+   "en": "The full alley",
+   "de": "Die volle Gasse",
+   "fr": "La ruelle complète",
+   "exam": "/daf/track_e_kl06/units/unit09_die-volle-gasse_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit10_eine-karte-fuer-den-austausch/",
+   "en": "A card for exchange",
+   "de": "Eine Karte für den Austausch",
+   "fr": "Une carte d'échange",
+   "exam": "/daf/track_e_kl06/units/unit10_eine-karte-fuer-den-austausch_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit11_die-offene-tuer/",
+   "en": "The Open Door",
+   "de": "Die offene Tür",
+   "fr": "La porte ouverte",
+   "exam": "/daf/track_e_kl06/units/unit11_die-offene-tuer_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl06/units/unit12_unser-stadtrennen/",
+   "en": "Our city race",
+   "de": "Unser Stadtrennen",
+   "fr": "Notre course de ville",
+   "exam": "/daf/track_e_kl06/units/unit12_unser-stadtrennen_exam/"
+  }
+ ],
+ "track-e-kl07": [
+  {
+   "unit": "/daf/track_e_kl07/units/unit01_geraeusche-sammeln/",
+   "en": "Collecting noise",
+   "de": "Geräusche sammeln",
+   "fr": "Collecte de bruit",
+   "exam": "/daf/track_e_kl07/units/unit01_geraeusche-sammeln_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit02_der-erste-leserbrief/",
+   "en": "The First Letter to the Reader",
+   "de": "Der erste Leserbrief",
+   "fr": "La première lettre au lecteur",
+   "exam": "/daf/track_e_kl07/units/unit02_der-erste-leserbrief_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit03_das-portraet-am-kiosk/",
+   "en": "The portrait at the kiosk",
+   "de": "Das Porträt am Kiosk",
+   "fr": "Le portrait au kiosque",
+   "exam": "/daf/track_e_kl07/units/unit03_das-portraet-am-kiosk_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit04_ein-leeres-bildfeld/",
+   "en": "An empty field of view",
+   "de": "Ein leeres Bildfeld",
+   "fr": "Un champ de vue vide",
+   "exam": "/daf/track_e_kl07/units/unit04_ein-leeres-bildfeld_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit05_eine-seite-fehlt/",
+   "en": "One side is missing",
+   "de": "Eine Seite fehlt",
+   "fr": "Il manque un côté",
+   "exam": "/daf/track_e_kl07/units/unit05_eine-seite-fehlt_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit06_ein-anderer-anfang/",
+   "en": "Another beginning",
+   "de": "Ein anderer Anfang",
+   "fr": "Un autre début",
+   "exam": "/daf/track_e_kl07/units/unit06_ein-anderer-anfang_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit07_ein-foto-nur-fuer-uns/",
+   "en": "A photo just for us",
+   "de": "Ein Foto nur für uns",
+   "fr": "Une photo juste pour nous",
+   "exam": "/daf/track_e_kl07/units/unit07_ein-foto-nur-fuer-uns_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit08_die-lange-nachricht/",
+   "en": "The Long News",
+   "de": "Die lange Nachricht",
+   "fr": "La longue nouvelle",
+   "exam": "/daf/track_e_kl07/units/unit08_die-lange-nachricht_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit09_das-licht-am-wasser/",
+   "en": "The Light on the Water",
+   "de": "Das Licht am Wasser",
+   "fr": "La lumière sur l'eau",
+   "exam": "/daf/track_e_kl07/units/unit09_das-licht-am-wasser_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit10_der-gemeinsame-refrain/",
+   "en": "The Common Refrain",
+   "de": "Der gemeinsame Refrain",
+   "fr": "Le Refuge commun",
+   "exam": "/daf/track_e_kl07/units/unit10_der-gemeinsame-refrain_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit11_zehn-sekunden-film/",
+   "en": "Ten seconds of film",
+   "de": "Zehn Sekunden Film",
+   "fr": "Dix secondes de film",
+   "exam": "/daf/track_e_kl07/units/unit11_zehn-sekunden-film_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl07/units/unit12_der-tag-im-rueckblick/",
+   "en": "The Day in Review",
+   "de": "Der Tag im Rückblick",
+   "fr": "La journée en revue",
+   "exam": "/daf/track_e_kl07/units/unit12_der-tag-im-rueckblick_exam/"
+  }
+ ],
+ "track-e-kl08": [
+  {
+   "unit": "/daf/track_e_kl08/units/unit01_woerter-auf-reisen/",
+   "en": "Words on Travel",
+   "de": "Wörter auf Reisen",
+   "fr": "Mots sur les voyages",
+   "exam": "/daf/track_e_kl08/units/unit01_woerter-auf-reisen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit02_die-doppelte-einladung/",
+   "en": "The double invitation",
+   "de": "Die doppelte Einladung",
+   "fr": "La double invitation",
+   "exam": "/daf/track_e_kl08/units/unit02_die-doppelte-einladung_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit03_was-schwimmt-zuerst/",
+   "en": "What Swims First",
+   "de": "Was schwimmt zuerst",
+   "fr": "Ce qui est le premier à nager",
+   "exam": "/daf/track_e_kl08/units/unit03_was-schwimmt-zuerst_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit04_das-bild-aus-dem-mikroskop/",
+   "en": "The picture from the microscope",
+   "de": "Das Bild aus dem Mikroskop",
+   "fr": "L'image du microscope",
+   "exam": "/daf/track_e_kl08/units/unit04_das-bild-aus-dem-mikroskop_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit05_ein-balken-zu-viel/",
+   "en": "One bar too many",
+   "de": "Ein Balken zu viel",
+   "fr": "Une barre trop grande",
+   "exam": "/daf/track_e_kl08/units/unit05_ein-balken-zu-viel_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit06_der-satz-ohne-anfang/",
+   "en": "The sentence without beginning",
+   "de": "Der Satz ohne Anfang",
+   "fr": "La phrase sans début",
+   "exam": "/daf/track_e_kl08/units/unit06_der-satz-ohne-anfang_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit07_die-pause-im-radio/",
+   "en": "The break on the radio",
+   "de": "Die Pause im Radio",
+   "fr": "La pause à la radio",
+   "exam": "/daf/track_e_kl08/units/unit07_die-pause-im-radio_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit08_ein-wort-fuer-zu-hause/",
+   "en": "A Word for Home",
+   "de": "Ein Wort für zu Hause",
+   "fr": "Un mot pour la maison",
+   "exam": "/daf/track_e_kl08/units/unit08_ein-wort-fuer-zu-hause_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit09_die-spur-im-text/",
+   "en": "The track in the text",
+   "de": "Die Spur im Text",
+   "fr": "La piste dans le texte",
+   "exam": "/daf/track_e_kl08/units/unit09_die-spur-im-text_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit10_kunst-zum-anfassen/",
+   "en": "Art to Touch",
+   "de": "Kunst zum Anfassen",
+   "fr": "Art au toucher",
+   "exam": "/daf/track_e_kl08/units/unit10_kunst-zum-anfassen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit11_texttausch-im-tandem/",
+   "en": "Exchange of texts in tandem",
+   "de": "Texttausch im Tandem",
+   "fr": "Échange de textes en tandem",
+   "exam": "/daf/track_e_kl08/units/unit11_texttausch-im-tandem_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl08/units/unit12_drei-minuten-fuer-das-labor/",
+   "en": "Three minutes for the laboratory",
+   "de": "Drei Minuten für das Labor",
+   "fr": "Trois minutes pour le laboratoire",
+   "exam": "/daf/track_e_kl08/units/unit12_drei-minuten-fuer-das-labor_exam/"
+  }
+ ],
+ "track-e-kl09": [
+  {
+   "unit": "/daf/track_e_kl09/units/unit01_eine-zeitung-fuer-alle/",
+   "en": "A newspaper for everyone",
+   "de": "Eine Zeitung für alle",
+   "fr": "Un journal pour tous",
+   "exam": "/daf/track_e_kl09/units/unit01_eine-zeitung-fuer-alle_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit02_der-letzte-marktstand/",
+   "en": "The Last Market Stand",
+   "de": "Der letzte Marktstand",
+   "fr": "Le dernier marché",
+   "exam": "/daf/track_e_kl09/units/unit02_der-letzte-marktstand_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit03_die-kamera-laeuft-weiter/",
+   "en": "The camera continues to run",
+   "de": "Die Kamera läuft weiter",
+   "fr": "La caméra continue de tourner",
+   "exam": "/daf/track_e_kl09/units/unit03_die-kamera-laeuft-weiter_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit04_ein-plakat-im-regen/",
+   "en": "A poster in the rain",
+   "de": "Ein Plakat im Regen",
+   "fr": "Une affiche sous la pluie",
+   "exam": "/daf/track_e_kl09/units/unit04_ein-plakat-im-regen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit05_zwei-stimmen-zur-nacht/",
+   "en": "Two Voices for the Night",
+   "de": "Zwei Stimmen zur Nacht",
+   "fr": "Deux voix pour la nuit",
+   "exam": "/daf/track_e_kl09/units/unit05_zwei-stimmen-zur-nacht_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit06_ein-kommentar-im-nachrichtenteil/",
+   "en": "A comment in the news section",
+   "de": "Ein Kommentar im Nachrichtenteil",
+   "fr": "Un commentaire dans la section Nouvelles",
+   "exam": "/daf/track_e_kl09/units/unit06_ein-kommentar-im-nachrichtenteil_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit07_vierzig-antworten/",
+   "en": "Forty answers",
+   "de": "Vierzig Antworten",
+   "fr": "Quarante réponses",
+   "exam": "/daf/track_e_kl09/units/unit07_vierzig-antworten_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit08_acht-zeilen-platz/",
+   "en": "Eight lines of space",
+   "de": "Acht Zeilen Platz",
+   "fr": "Huit lignes d'espace",
+   "exam": "/daf/track_e_kl09/units/unit08_acht-zeilen-platz_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit09_das-stumme-musikvideo/",
+   "en": "The silent music video",
+   "de": "Das stumme Musikvideo",
+   "fr": "Le vidéoclip de musique muet",
+   "exam": "/daf/track_e_kl09/units/unit09_das-stumme-musikvideo_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit10_ein-leser-meldet-sich/",
+   "en": "A reader reports",
+   "de": "Ein Leser meldet sich",
+   "fr": "Un lecteur rend compte",
+   "exam": "/daf/track_e_kl09/units/unit10_ein-leser-meldet-sich_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit11_eine-anzeige-wie-ein-bericht/",
+   "en": "An advertisement like a report",
+   "de": "Eine Anzeige wie ein Bericht",
+   "fr": "Une publicité comme un reportage",
+   "exam": "/daf/track_e_kl09/units/unit11_eine-anzeige-wie-ein-bericht_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl09/units/unit12_aufmacher-fuer-den-sommer/",
+   "en": "A summer brochure",
+   "de": "Aufmacher für den Sommer",
+   "fr": "Une brochure d'été",
+   "exam": "/daf/track_e_kl09/units/unit12_aufmacher-fuer-den-sommer_exam/"
+  }
+ ],
+ "track-e-kl10": [
+  {
+   "unit": "/daf/track_e_kl10/units/unit01_das-fremde-lesezeichen/",
+   "en": "The foreign bookmark",
+   "de": "Das fremde Lesezeichen",
+   "fr": "Le signet étranger",
+   "exam": "/daf/track_e_kl10/units/unit01_das-fremde-lesezeichen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit02_die-stadt-aus-dem-bus/",
+   "en": "The city from the bus",
+   "de": "Die Stadt aus dem Bus",
+   "fr": "La ville depuis le bus",
+   "exam": "/daf/track_e_kl10/units/unit02_die-stadt-aus-dem-bus_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit03_die-letzte-bluete/",
+   "en": "The Last Flower",
+   "de": "Die letzte Blüte",
+   "fr": "La dernière fleur",
+   "exam": "/daf/track_e_kl10/units/unit03_die-letzte-bluete_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit04_drei-enden-auf-dem-bildschirm/",
+   "en": "Three ends on the screen",
+   "de": "Drei Enden auf dem Bildschirm",
+   "fr": "Trois bouts sur l'écran",
+   "exam": "/daf/track_e_kl10/units/unit04_drei-enden-auf-dem-bildschirm_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit05_der-zweite-brief/",
+   "en": "The Second Letter",
+   "de": "Der zweite Brief",
+   "fr": "Deuxième lettre",
+   "exam": "/daf/track_e_kl10/units/unit05_der-zweite-brief_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit06_die-ausgelassene-stunde/",
+   "en": "The boring hour",
+   "de": "Die ausgelassene Stunde",
+   "fr": "L'heure ennuyeuse",
+   "exam": "/daf/track_e_kl10/units/unit06_die-ausgelassene-stunde_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit07_die-hoefliche-maske/",
+   "en": "The polite mask",
+   "de": "Die höfliche Maske",
+   "fr": "Le masque poli",
+   "exam": "/daf/track_e_kl10/units/unit07_die-hoefliche-maske_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit08_die-leere-buehne/",
+   "en": "The Empty Stage",
+   "de": "Die leere Bühne",
+   "fr": "L'étape vide",
+   "exam": "/daf/track_e_kl10/units/unit08_die-leere-buehne_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit09_korrektur-am-rand/",
+   "en": "Correction at the edge",
+   "de": "Korrektur am Rand",
+   "fr": "Correction au bord",
+   "exam": "/daf/track_e_kl10/units/unit09_korrektur-am-rand_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit10_wer-liest-hier-eigentlich/",
+   "en": "Who is actually reading here",
+   "de": "Wer liest hier eigentlich",
+   "fr": "Qui lit ici?",
+   "exam": "/daf/track_e_kl10/units/unit10_wer-liest-hier-eigentlich_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit11_zwei-buecher-am-fluss/",
+   "en": "Two Books on the River",
+   "de": "Zwei Bücher am Fluss",
+   "fr": "Deux livres sur la rivière",
+   "exam": "/daf/track_e_kl10/units/unit11_zwei-buecher-am-fluss_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl10/units/unit12_der-schluss-vor-dem-anfang/",
+   "en": "The End Before the Beginning",
+   "de": "Der Schluss vor dem Anfang",
+   "fr": "La fin avant le début",
+   "exam": "/daf/track_e_kl10/units/unit12_der-schluss-vor-dem-anfang_exam/"
+  }
+ ],
+ "track-e-kl11": [
+  {
+   "unit": "/daf/track_e_kl11/units/unit01_die-erste-prognose/",
+   "en": "The first forecast",
+   "de": "Die erste Prognose",
+   "fr": "Première prévision",
+   "exam": "/daf/track_e_kl11/units/unit01_die-erste-prognose_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit02_zwei-minuten-im-rat/",
+   "en": "Two minutes in the Council",
+   "de": "Zwei Minuten im Rat",
+   "fr": "Deux minutes au Conseil",
+   "exam": "/daf/track_e_kl11/units/unit02_zwei-minuten-im-rat_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit03_zustimmen-und-widersprechen/",
+   "en": "Agree and disagree",
+   "de": "Zustimmen und widersprechen",
+   "fr": "D'accord et en désaccord",
+   "exam": "/daf/track_e_kl11/units/unit03_zustimmen-und-widersprechen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit04_zahlen-an-der-kreuzung/",
+   "en": "Numbers at the Crossroads",
+   "de": "Zahlen an der Kreuzung",
+   "fr": "Nombres à la croisée des chemins",
+   "exam": "/daf/track_e_kl11/units/unit04_zahlen-an-der-kreuzung_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit05_die-frage-der-moderatorin/",
+   "en": "The question of the moderator",
+   "de": "Die Frage der Moderatorin",
+   "fr": "La question de l'animateur",
+   "exam": "/daf/track_e_kl11/units/unit05_die-frage-der-moderatorin_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit06_ein-wort-auf-dem-transparent/",
+   "en": "A word on the banner",
+   "de": "Ein Wort auf dem Transparent",
+   "fr": "Un mot sur la bannière",
+   "exam": "/daf/track_e_kl11/units/unit06_ein-wort-auf-dem-transparent_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit07_vom-antrag-zur-kurzfassung/",
+   "en": "From the application to the summary",
+   "de": "Vom Antrag zur Kurzfassung",
+   "fr": "De la demande au résumé",
+   "exam": "/daf/track_e_kl11/units/unit07_vom-antrag-zur-kurzfassung_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit08_die-reihenfolge-der-stimmen/",
+   "en": "The order of the votes",
+   "de": "Die Reihenfolge der Stimmen",
+   "fr": "L'ordre des votes",
+   "exam": "/daf/track_e_kl11/units/unit08_die-reihenfolge-der-stimmen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit09_fernblick-mit-windraedern/",
+   "en": "Distance view with wind turbines",
+   "de": "Fernblick mit Windrädern",
+   "fr": "Vue à distance avec éoliennes",
+   "exam": "/daf/track_e_kl11/units/unit09_fernblick-mit-windraedern_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit10_ein-gespraech-ueber-grenzen/",
+   "en": "A Conversation about Borders",
+   "de": "Ein Gespräch über Grenzen",
+   "fr": "Une conversation sur les frontières",
+   "exam": "/daf/track_e_kl11/units/unit10_ein-gespraech-ueber-grenzen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit11_eine-geste-am-pult/",
+   "en": "A gesture on the desk",
+   "de": "Eine Geste am Pult",
+   "fr": "Un geste sur le bureau",
+   "exam": "/daf/track_e_kl11/units/unit11_eine-geste-am-pult_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl11/units/unit12_das-letzte-wort/",
+   "en": "The last word",
+   "de": "Das letzte Wort",
+   "fr": "Le dernier mot",
+   "exam": "/daf/track_e_kl11/units/unit12_das-letzte-wort_exam/"
+  }
+ ],
+ "track-e-kl12": [
+  {
+   "unit": "/daf/track_e_kl12/units/unit01_das-datum-auf-der-rueckseite/",
+   "en": "The date on the back",
+   "de": "Das Datum auf der Rückseite",
+   "fr": "La date au dos",
+   "exam": "/daf/track_e_kl12/units/unit01_das-datum-auf-der-rueckseite_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit02_ein-name-auf-zwei-karten/",
+   "en": "A name on two cards",
+   "de": "Ein Name auf zwei Karten",
+   "fr": "Un nom sur deux cartes",
+   "exam": "/daf/track_e_kl12/units/unit02_ein-name-auf-zwei-karten_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit03_die-stimme-im-protokoll/",
+   "en": "The vote in the Minutes",
+   "de": "Die Stimme im Protokoll",
+   "fr": "Le vote dans le procès-verbal",
+   "exam": "/daf/track_e_kl12/units/unit03_die-stimme-im-protokoll_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit04_lesen-bei-kerzenlicht/",
+   "en": "Reading by candlelight",
+   "de": "Lesen bei Kerzenlicht",
+   "fr": "Lecture par lumière des bougies",
+   "exam": "/daf/track_e_kl12/units/unit04_lesen-bei-kerzenlicht_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit05_der-abgeschnittene-vers/",
+   "en": "The Cut-Off Verse",
+   "de": "Der abgeschnittene Vers",
+   "fr": "Le verset de coupe",
+   "exam": "/daf/track_e_kl12/units/unit05_der-abgeschnittene-vers_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit06_ein-kaefer-im-lesesaal/",
+   "en": "A bug in the reading room",
+   "de": "Ein Käfer im Lesesaal",
+   "fr": "Un bug dans la salle de lecture",
+   "exam": "/daf/track_e_kl12/units/unit06_ein-kaefer-im-lesesaal_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit07_die-beiden-ichs/",
+   "en": "The two mes",
+   "de": "Die beiden Ichs",
+   "fr": "Les deux mes",
+   "exam": "/daf/track_e_kl12/units/unit07_die-beiden-ichs_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit08_die-briefe-ohne-anrede/",
+   "en": "Letters without a Salutation",
+   "de": "Die Briefe ohne Anrede",
+   "fr": "Lettres sans salutation",
+   "exam": "/daf/track_e_kl12/units/unit08_die-briefe-ohne-anrede_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit09_die-luecke-am-denkmal/",
+   "en": "The gap in the monument",
+   "de": "Die Lücke am Denkmal",
+   "fr": "L'écart dans le monument",
+   "exam": "/daf/track_e_kl12/units/unit09_die-luecke-am-denkmal_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit10_die-kueste-im-kopf/",
+   "en": "The coast in the head",
+   "de": "Die Küste im Kopf",
+   "fr": "La côte dans la tête",
+   "exam": "/daf/track_e_kl12/units/unit10_die-kueste-im-kopf_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit11_der-rahmen-im-bild/",
+   "en": "The frame in the picture",
+   "de": "Der Rahmen im Bild",
+   "fr": "Le cadre dans l'image",
+   "exam": "/daf/track_e_kl12/units/unit11_der-rahmen-im-bild_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl12/units/unit12_was-wir-weitererzaehlen/",
+   "en": "What we're going to tell you",
+   "de": "Was wir weitererzählen",
+   "fr": "Ce qu'on va te dire",
+   "exam": "/daf/track_e_kl12/units/unit12_was-wir-weitererzaehlen_exam/"
+  }
+ ],
+ "track-e-kl13": [
+  {
+   "unit": "/daf/track_e_kl13/units/unit01_eine-these-im-lesesaal/",
+   "en": "A Thesis in the Reading Room",
+   "de": "Eine These im Lesesaal",
+   "fr": "Une thèse dans la salle de lecture",
+   "exam": "/daf/track_e_kl13/units/unit01_eine-these-im-lesesaal_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit02_wenn-fachsprache-wandert/",
+   "en": "When technical language moves",
+   "de": "Wenn Fachsprache wandert",
+   "fr": "Quand le langage technique bouge",
+   "exam": "/daf/track_e_kl13/units/unit02_wenn-fachsprache-wandert_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit03_das-schoene-experiment/",
+   "en": "The beautiful experiment",
+   "de": "Das schöne Experiment",
+   "fr": "La belle expérience",
+   "exam": "/daf/track_e_kl13/units/unit03_das-schoene-experiment_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit04_die-stimme-der-maschine/",
+   "en": "The Voice of the Machine",
+   "de": "Die Stimme der Maschine",
+   "fr": "La voix de la machine",
+   "exam": "/daf/track_e_kl13/units/unit04_die-stimme-der-maschine_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit05_der-preis-einer-stunde/",
+   "en": "The price of an hour",
+   "de": "Der Preis einer Stunde",
+   "fr": "Le prix d'une heure",
+   "exam": "/daf/track_e_kl13/units/unit05_der-preis-einer-stunde_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit06_die-karte-mit-der-mitte/",
+   "en": "The card with the center",
+   "de": "Die Karte mit der Mitte",
+   "fr": "La carte avec le centre",
+   "exam": "/daf/track_e_kl13/units/unit06_die-karte-mit-der-mitte_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit07_der-nutzen-einer-ausnahme/",
+   "en": "The Benefit of an Exception",
+   "de": "Der Nutzen einer Ausnahme",
+   "fr": "Le bénéfice d'une exception",
+   "exam": "/daf/track_e_kl13/units/unit07_der-nutzen-einer-ausnahme_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit08_die-versteckte-praemisse/",
+   "en": "The Hidden Premise",
+   "de": "Die versteckte Prämisse",
+   "fr": "Le lieu caché",
+   "exam": "/daf/track_e_kl13/units/unit08_die-versteckte-praemisse_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit09_ein-essay-in-fuenf-teilen/",
+   "en": "An essay in five parts",
+   "de": "Ein Essay in fünf Teilen",
+   "fr": "Un essai en cinq parties",
+   "exam": "/daf/track_e_kl13/units/unit09_ein-essay-in-fuenf-teilen_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit10_ein-auftrag-mit-zwei-verben/",
+   "en": "A mission with two verbs",
+   "de": "Ein Auftrag mit zwei Verben",
+   "fr": "Une mission avec deux verbes",
+   "exam": "/daf/track_e_kl13/units/unit10_ein-auftrag-mit-zwei-verben_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit11_eine-unerwartete-rueckfrage/",
+   "en": "An unexpected question",
+   "de": "Eine unerwartete Rückfrage",
+   "fr": "Une question inattendue",
+   "exam": "/daf/track_e_kl13/units/unit11_eine-unerwartete-rueckfrage_exam/"
+  },
+  {
+   "unit": "/daf/track_e_kl13/units/unit12_der-letzte-absatz/",
+   "en": "The Last Paragraph",
+   "de": "Der letzte Absatz",
+   "fr": "Le dernier paragraphe",
+   "exam": "/daf/track_e_kl13/units/unit12_der-letzte-absatz_exam/"
+  }
+ ]
+}

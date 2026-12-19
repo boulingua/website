@@ -1,0 +1,1722 @@
+{
+ "kurs-a1": [
+  {
+   "unit": "/fle/kurs_a1/units/a1-le-badge-de-farah/",
+   "en": "Farah’s badge",
+   "de": "Farahs Namensschild",
+   "fr": "Le badge de Farah",
+   "exam": "/fle/kurs_a1/units/a1-le-badge-de-farah-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-au-rayon-des-fruits/",
+   "en": "In the fruit section",
+   "de": "In der Obstabteilung",
+   "fr": "Au rayon des fruits",
+   "exam": "/fle/kurs_a1/units/a1-au-rayon-des-fruits-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-un-creneau-pour-le-cours/",
+   "en": "A time slot for the class",
+   "de": "Ein Termin für den Kurs",
+   "fr": "Un créneau pour le cours",
+   "exam": "/fle/kurs_a1/units/a1-un-creneau-pour-le-cours-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-la-cle-avec-le-ruban/",
+   "en": "The key with the ribbon",
+   "de": "Der Schlüssel mit dem Band",
+   "fr": "La clé avec le ruban",
+   "exam": "/fle/kurs_a1/units/a1-la-cle-avec-le-ruban-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-deux-places-au-guichet/",
+   "en": "Two tickets at the box office",
+   "de": "Zwei Karten an der Kasse",
+   "fr": "Deux places au guichet",
+   "exam": "/fle/kurs_a1/units/a1-deux-places-au-guichet-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-le-train-de-midi/",
+   "en": "The midday train",
+   "de": "Der Mittagszug",
+   "fr": "Le train de midi",
+   "exam": "/fle/kurs_a1/units/a1-le-train-de-midi-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-la-soupe-du-jardin/",
+   "en": "Soup from the garden",
+   "de": "Suppe aus dem Garten",
+   "fr": "La soupe du jardin",
+   "exam": "/fle/kurs_a1/units/a1-la-soupe-du-jardin-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-le-pull-a-echanger/",
+   "en": "Exchanging a jumper",
+   "de": "Einen Pullover umtauschen",
+   "fr": "Le pull à échanger",
+   "exam": "/fle/kurs_a1/units/a1-le-pull-a-echanger-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-un-appel-en-absence/",
+   "en": "A missed call",
+   "de": "Ein verpasster Anruf",
+   "fr": "Un appel en absence",
+   "exam": "/fle/kurs_a1/units/a1-un-appel-en-absence-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-une-partie-apres-le-travail/",
+   "en": "A game after work",
+   "de": "Ein Spiel nach Feierabend",
+   "fr": "Une partie après le travail",
+   "exam": "/fle/kurs_a1/units/a1-une-partie-apres-le-travail-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-un-week-end-a-la-mer/",
+   "en": "A weekend by the sea",
+   "de": "Ein Wochenende am Meer",
+   "fr": "Un week-end à la mer",
+   "exam": "/fle/kurs_a1/units/a1-un-week-end-a-la-mer-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a1/units/a1-un-diner-dans-la-cour/",
+   "en": "Dinner in the courtyard",
+   "de": "Abendessen im Hof",
+   "fr": "Un dîner dans la cour",
+   "exam": "/fle/kurs_a1/units/a1-un-diner-dans-la-cour-exam/"
+  }
+ ],
+ "kurs-a2": [
+  {
+   "unit": "/fle/kurs_a2/units/a2-une-correspondance-a-bale/",
+   "en": "Changing trams in Basel",
+   "de": "Umsteigen in Basel",
+   "fr": "Une correspondance à Bâle",
+   "exam": "/fle/kurs_a2/units/a2-une-correspondance-a-bale-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-le-carnet-de-voyage/",
+   "en": "The travel journal",
+   "de": "Das Reisetagebuch",
+   "fr": "Le carnet de voyage",
+   "exam": "/fle/kurs_a2/units/a2-le-carnet-de-voyage-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-le-ticket-en-double/",
+   "en": "The duplicate ticket",
+   "de": "Das doppelte Ticket",
+   "fr": "Le ticket en double",
+   "exam": "/fle/kurs_a2/units/a2-le-ticket-en-double-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-ou-deposer-la-lampe/",
+   "en": "Where to drop off the lamp",
+   "de": "Wohin mit der Lampe?",
+   "fr": "Où déposer la lampe",
+   "exam": "/fle/kurs_a2/units/a2-ou-deposer-la-lampe-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-les-gants-de-dimanche/",
+   "en": "The gloves I left behind on Sunday",
+   "de": "Die am Sonntag vergessenen Handschuhe",
+   "fr": "Les gants de dimanche",
+   "exam": "/fle/kurs_a2/units/a2-les-gants-de-dimanche-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-une-etagere-a-porter/",
+   "en": "Carrying a shelving unit",
+   "de": "Ein Regal tragen",
+   "fr": "Une étagère à porter",
+   "exam": "/fle/kurs_a2/units/a2-une-etagere-a-porter-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-lannonce-du-cinema/",
+   "en": "The cinema announcement",
+   "de": "Die Ankündigung des Kinos",
+   "fr": "L’annonce du cinéma",
+   "exam": "/fle/kurs_a2/units/a2-lannonce-du-cinema-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-un-velo-a-partager/",
+   "en": "Sharing a bicycle",
+   "de": "Ein Fahrrad gemeinsam nutzen",
+   "fr": "Un vélo à partager",
+   "exam": "/fle/kurs_a2/units/a2-un-velo-a-partager-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-une-photo-au-dos-bleu/",
+   "en": "A photo with a blue back",
+   "de": "Ein Foto mit blauer Rückseite",
+   "fr": "Une photo au dos bleu",
+   "exam": "/fle/kurs_a2/units/a2-une-photo-au-dos-bleu-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-le-rendez-vous-a-distance/",
+   "en": "Meeting remotely",
+   "de": "Ein Treffen aus der Ferne",
+   "fr": "Le rendez-vous à distance",
+   "exam": "/fle/kurs_a2/units/a2-le-rendez-vous-a-distance-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-le-rendez-vous-au-pont/",
+   "en": "Meeting at the bridge",
+   "de": "Treffpunkt an der Brücke",
+   "fr": "Le rendez-vous au pont",
+   "exam": "/fle/kurs_a2/units/a2-le-rendez-vous-au-pont-exam/"
+  },
+  {
+   "unit": "/fle/kurs_a2/units/a2-un-ete-au-bord-du-canal/",
+   "en": "A summer by the canal",
+   "de": "Ein Sommer am Kanal",
+   "fr": "Un été au bord du canal",
+   "exam": "/fle/kurs_a2/units/a2-un-ete-au-bord-du-canal-exam/"
+  }
+ ],
+ "kurs-b1": [
+  {
+   "unit": "/fle/kurs_b1/units/b1-le-premier-bus-du-matin/",
+   "en": "The first bus of the morning",
+   "de": "Der erste Bus am Morgen",
+   "fr": "Le premier bus du matin",
+   "exam": "/fle/kurs_b1/units/b1-le-premier-bus-du-matin-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-une-journee-pour-choisir/",
+   "en": "A day to make a choice",
+   "de": "Ein Tag für die Entscheidung",
+   "fr": "Une journée pour choisir",
+   "exam": "/fle/kurs_b1/units/b1-une-journee-pour-choisir-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-des-semis-sur-le-balcon/",
+   "en": "Growing seedlings on the balcony",
+   "de": "Setzlinge auf dem Balkon",
+   "fr": "Des semis sur le balcon",
+   "exam": "/fle/kurs_b1/units/b1-des-semis-sur-le-balcon-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-la-voix-du-quartier/",
+   "en": "The voice of the neighbourhood",
+   "de": "Die Stimme des Viertels",
+   "fr": "La voix du quartier",
+   "exam": "/fle/kurs_b1/units/b1-la-voix-du-quartier-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-reparer-ou-remplacer/",
+   "en": "Repair or replace?",
+   "de": "Reparieren oder ersetzen?",
+   "fr": "Réparer ou remplacer",
+   "exam": "/fle/kurs_b1/units/b1-reparer-ou-remplacer-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-un-message-trop-bref/",
+   "en": "A message that is too short",
+   "de": "Eine zu kurze Nachricht",
+   "fr": "Un message trop bref",
+   "exam": "/fle/kurs_b1/units/b1-un-message-trop-bref-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-une-visite-a-plusieurs-voix/",
+   "en": "A tour told in several voices",
+   "de": "Eine Führung aus mehreren Perspektiven",
+   "fr": "Une visite à plusieurs voix",
+   "exam": "/fle/kurs_b1/units/b1-une-visite-a-plusieurs-voix-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-le-stage-du-samedi/",
+   "en": "A Saturday work placement",
+   "de": "Ein Praktikum am Samstag",
+   "fr": "Le stage du samedi",
+   "exam": "/fle/kurs_b1/units/b1-le-stage-du-samedi-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-la-derniere-page-manque/",
+   "en": "The last page is missing",
+   "de": "Die letzte Seite fehlt",
+   "fr": "La dernière page manque",
+   "exam": "/fle/kurs_b1/units/b1-la-derniere-page-manque-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-partager-la-place-centrale/",
+   "en": "Sharing the town square",
+   "de": "Den zentralen Platz gemeinsam nutzen",
+   "fr": "Partager la place centrale",
+   "exam": "/fle/kurs_b1/units/b1-partager-la-place-centrale-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-devant-la-camera-du-club/",
+   "en": "In front of the club’s camera",
+   "de": "Vor der Kamera des Vereins",
+   "fr": "Devant la caméra du club",
+   "exam": "/fle/kurs_b1/units/b1-devant-la-camera-du-club-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b1/units/b1-un-projet-a-defendre/",
+   "en": "Making the case for a project",
+   "de": "Ein Projekt überzeugend vorstellen",
+   "fr": "Un projet à défendre",
+   "exam": "/fle/kurs_b1/units/b1-un-projet-a-defendre-exam/"
+  }
+ ],
+ "kurs-b2": [
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-titre-qui-depasse-les-chiffres/",
+   "en": "A headline that goes beyond the figures",
+   "de": "Eine Schlagzeile, die mehr behauptet, als die Zahlen zeigen",
+   "fr": "Le titre qui dépasse les chiffres",
+   "exam": "/fle/kurs_b2/units/b2-le-titre-qui-depasse-les-chiffres-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-une-cour-pour-quels-usages/",
+   "en": "How should the courtyard be used?",
+   "de": "Wofür soll der Hof genutzt werden?",
+   "fr": "Une cour pour quels usages",
+   "exam": "/fle/kurs_b2/units/b2-une-cour-pour-quels-usages-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-comparer-deux-enquetes/",
+   "en": "Comparing two surveys",
+   "de": "Zwei Umfragen vergleichen",
+   "fr": "Comparer deux enquêtes",
+   "exam": "/fle/kurs_b2/units/b2-comparer-deux-enquetes-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-bureau-entre-deux-ecrans/",
+   "en": "Working between two screens",
+   "de": "Arbeiten zwischen zwei Bildschirmen",
+   "fr": "Le bureau entre deux écrans",
+   "exam": "/fle/kurs_b2/units/b2-le-bureau-entre-deux-ecrans-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-les-slogans-de-la-rive/",
+   "en": "Slogans on the riverbank",
+   "de": "Parolen am Flussufer",
+   "fr": "Les slogans de la rive",
+   "exam": "/fle/kurs_b2/units/b2-les-slogans-de-la-rive-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-un-graphique-sans-saison/",
+   "en": "A chart that ignores the seasons",
+   "de": "Ein Diagramm ohne Berücksichtigung der Jahreszeiten",
+   "fr": "Un graphique sans saison",
+   "exam": "/fle/kurs_b2/units/b2-un-graphique-sans-saison-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-sous-titre-trop-poli/",
+   "en": "A subtitle that is too polite",
+   "de": "Ein zu höflicher Untertitel",
+   "fr": "Le sous-titre trop poli",
+   "exam": "/fle/kurs_b2/units/b2-le-sous-titre-trop-poli-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-stage-qui-a-pese/",
+   "en": "A work placement that made an impression",
+   "de": "Ein prägendes Praktikum",
+   "fr": "Le stage qui a pesé",
+   "exam": "/fle/kurs_b2/units/b2-le-stage-qui-a-pese-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-casier-a-telephones/",
+   "en": "The phone locker",
+   "de": "Das Handyfach",
+   "fr": "Le casier à téléphones",
+   "exam": "/fle/kurs_b2/units/b2-le-casier-a-telephones-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-qui-gagne-du-temps/",
+   "en": "Who saves time?",
+   "de": "Wer spart Zeit?",
+   "fr": "Qui gagne du temps",
+   "exam": "/fle/kurs_b2/units/b2-qui-gagne-du-temps-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-le-cartel-de-la-sculpture/",
+   "en": "The museum label for a sculpture",
+   "de": "Der Begleittext zur Skulptur",
+   "fr": "Le cartel de la sculpture",
+   "exam": "/fle/kurs_b2/units/b2-le-cartel-de-la-sculpture-exam/"
+  },
+  {
+   "unit": "/fle/kurs_b2/units/b2-la-seance-ouverte/",
+   "en": "A meeting open to the public",
+   "de": "Eine öffentliche Sitzung",
+   "fr": "La séance ouverte",
+   "exam": "/fle/kurs_b2/units/b2-la-seance-ouverte-exam/"
+  }
+ ],
+ "kurs-c1": [
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-carte-et-le-blanc/",
+   "en": "The blank space on the map",
+   "de": "Die Lücke auf der Landkarte",
+   "fr": "La carte et le blanc",
+   "exam": "/fle/kurs_c1/units/c1-la-carte-et-le-blanc-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-a-qui-appartient-le-souvenir/",
+   "en": "Whose memory is it?",
+   "de": "Wem gehört die Erinnerung?",
+   "fr": "À qui appartient le souvenir",
+   "exam": "/fle/kurs_c1/units/c1-a-qui-appartient-le-souvenir-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-promesse-du-guichet-unique/",
+   "en": "The promise of a single point of contact",
+   "de": "Das Versprechen einer zentralen Anlaufstelle",
+   "fr": "La promesse du guichet unique",
+   "exam": "/fle/kurs_c1/units/c1-la-promesse-du-guichet-unique-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-expliquer-sans-figer-le-modele/",
+   "en": "Explaining a model without making it seem fixed",
+   "de": "Ein Modell erklären, ohne es als unveränderlich darzustellen",
+   "fr": "Expliquer sans figer le modèle",
+   "exam": "/fle/kurs_c1/units/c1-expliquer-sans-figer-le-modele-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-citation-en-premiere-page/",
+   "en": "The front-page quotation",
+   "de": "Das Zitat auf der Titelseite",
+   "fr": "La citation en première page",
+   "exam": "/fle/kurs_c1/units/c1-la-citation-en-premiere-page-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-rendre-visible-le-traducteur/",
+   "en": "Making the translator visible",
+   "de": "Die Arbeit des Übersetzers sichtbar machen",
+   "fr": "Rendre visible le traducteur",
+   "exam": "/fle/kurs_c1/units/c1-rendre-visible-le-traducteur-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-tonne-introuvable/",
+   "en": "The missing tonne of emissions",
+   "de": "Die verschwundene Tonne Emissionen",
+   "fr": "La tonne introuvable",
+   "exam": "/fle/kurs_c1/units/c1-la-tonne-introuvable-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-deux-temoins-et-une-horloge/",
+   "en": "Two witnesses and a clock",
+   "de": "Zwei Zeugen und eine Uhr",
+   "fr": "Deux témoins et une horloge",
+   "exam": "/fle/kurs_c1/units/c1-deux-temoins-et-une-horloge-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-ponctuation-des-jardins/",
+   "en": "Punctuation in a garden poem",
+   "de": "Satzzeichen in einem Gartengedicht",
+   "fr": "La ponctuation des jardins",
+   "exam": "/fle/kurs_c1/units/c1-la-ponctuation-des-jardins-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-lautomate-et-lexception/",
+   "en": "An automated system and an exception",
+   "de": "Ein Automat und ein Ausnahmefall",
+   "fr": "L’automate et l’exception",
+   "exam": "/fle/kurs_c1/units/c1-lautomate-et-lexception-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-la-rue-en-deux-recits/",
+   "en": "One street, two stories",
+   "de": "Eine Straße, zwei Geschichten",
+   "fr": "La rue en deux récits",
+   "exam": "/fle/kurs_c1/units/c1-la-rue-en-deux-recits-exam/"
+  },
+  {
+   "unit": "/fle/kurs_c1/units/c1-peut-on-deleguer-le-doute/",
+   "en": "Can we ask others to do our doubting for us?",
+   "de": "Kann man das Zweifeln delegieren?",
+   "fr": "Peut-on déléguer le doute",
+   "exam": "/fle/kurs_c1/units/c1-peut-on-deleguer-le-doute-exam/"
+  }
+ ],
+ "track-gm-kl05": [
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-un-bonjour-en-mouvement/",
+   "en": "Saying hello with a gesture",
+   "de": "Mit einer Geste grüßen",
+   "fr": "Un bonjour en mouvement",
+   "exam": "/fle/track_gm_kl05/units/gm5-un-bonjour-en-mouvement-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-le-cartable-a-pois/",
+   "en": "The polka-dot schoolbag",
+   "de": "Der gepunktete Schulranzen",
+   "fr": "Le cartable à pois",
+   "exam": "/fle/track_gm_kl05/units/gm5-le-cartable-a-pois-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-mon-voisin-de-table/",
+   "en": "The person sitting next to me",
+   "de": "Mein Sitznachbar",
+   "fr": "Mon voisin de table",
+   "exam": "/fle/track_gm_kl05/units/gm5-mon-voisin-de-table-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-minou-sous-la-chaise/",
+   "en": "Minou under the chair",
+   "de": "Minou unter dem Stuhl",
+   "fr": "Minou sous la chaise",
+   "exam": "/fle/track_gm_kl05/units/gm5-minou-sous-la-chaise-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-a-chacun-son-gouter/",
+   "en": "A snack for everyone",
+   "de": "Für jeden ein eigener Imbiss",
+   "fr": "À chacun son goûter",
+   "exam": "/fle/track_gm_kl05/units/gm5-a-chacun-son-gouter-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-les-bougies-de-malo/",
+   "en": "Malo’s candles",
+   "de": "Malos Kerzen",
+   "fr": "Les bougies de Malo",
+   "exam": "/fle/track_gm_kl05/units/gm5-les-bougies-de-malo-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-la-pluie-a-la-recre/",
+   "en": "Rain at break time",
+   "de": "Regen in der Pause",
+   "fr": "La pluie à la récré",
+   "exam": "/fle/track_gm_kl05/units/gm5-la-pluie-a-la-recre-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-la-chambre-a-partager/",
+   "en": "Sharing a room",
+   "de": "Ein Zimmer teilen",
+   "fr": "La chambre à partager",
+   "exam": "/fle/track_gm_kl05/units/gm5-la-chambre-a-partager-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-un-jeu-a-deux/",
+   "en": "A game for two",
+   "de": "Ein Spiel für zwei",
+   "fr": "Un jeu à deux",
+   "exam": "/fle/track_gm_kl05/units/gm5-un-jeu-a-deux-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-le-tresor-du-preau/",
+   "en": "The treasure in the covered playground",
+   "de": "Der Schatz unter dem Pausendach",
+   "fr": "Le trésor du préau",
+   "exam": "/fle/track_gm_kl05/units/gm5-le-tresor-du-preau-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-la-plante-de-la-classe/",
+   "en": "Our classroom plant",
+   "de": "Unsere Klassenpflanze",
+   "fr": "La plante de la classe",
+   "exam": "/fle/track_gm_kl05/units/gm5-la-plante-de-la-classe-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl05/units/gm5-le-petit-spectacle/",
+   "en": "A small performance",
+   "de": "Die kleine Aufführung",
+   "fr": "Le petit spectacle",
+   "exam": "/fle/track_gm_kl05/units/gm5-le-petit-spectacle-exam/"
+  }
+ ],
+ "track-gm-kl06": [
+  {
+   "unit": "/fle/track_gm_kl06/units/salutations-et-prenoms/",
+   "en": "Greetings and first names",
+   "de": "Begrüßungen und Vornamen",
+   "fr": "Salutations et prénoms",
+   "exam": "/fle/track_gm_kl06/units/salutations-et-prenoms-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/ma-famille/",
+   "en": "My family",
+   "de": "Meine Familie",
+   "fr": "Ma famille",
+   "exam": "/fle/track_gm_kl06/units/ma-famille-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/mon-ecole/",
+   "en": "My school",
+   "de": "Meine Schule",
+   "fr": "Mon école",
+   "exam": "/fle/track_gm_kl06/units/mon-ecole-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/ma-journee/",
+   "en": "My day",
+   "de": "Mein Tagesablauf",
+   "fr": "Ma journée",
+   "exam": "/fle/track_gm_kl06/units/ma-journee-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/j-aime-je-n-aime-pas/",
+   "en": "What I like and dislike",
+   "de": "Was ich mag und was ich nicht mag",
+   "fr": "J'aime, je n'aime pas",
+   "exam": "/fle/track_gm_kl06/units/j-aime-je-n-aime-pas-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/au-marche/",
+   "en": "At the market",
+   "de": "Auf dem Markt",
+   "fr": "Au marché",
+   "exam": "/fle/track_gm_kl06/units/au-marche-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/le-temps-et-l-heure/",
+   "en": "Time and telling the time",
+   "de": "Zeit und Uhrzeit",
+   "fr": "Le temps et l'heure",
+   "exam": "/fle/track_gm_kl06/units/le-temps-et-l-heure-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/la-meteo-et-les-saisons/",
+   "en": "The weather and the seasons",
+   "de": "Das Wetter und die Jahreszeiten",
+   "fr": "La météo et les saisons",
+   "exam": "/fle/track_gm_kl06/units/la-meteo-et-les-saisons-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/ma-chambre/",
+   "en": "My room and my home",
+   "de": "Mein Zimmer und mein Zuhause",
+   "fr": "Ma chambre, ma maison",
+   "exam": "/fle/track_gm_kl06/units/ma-chambre-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/mes-loisirs/",
+   "en": "My hobbies",
+   "de": "Meine Hobbys",
+   "fr": "Mes loisirs",
+   "exam": "/fle/track_gm_kl06/units/mes-loisirs-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/voyage-en-france/",
+   "en": "First impressions of a trip to France",
+   "de": "Erste Eindrücke einer Frankreichreise",
+   "fr": "Voyage en France — premières impressions",
+   "exam": "/fle/track_gm_kl06/units/voyage-en-france-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl06/units/bilan-portrait-de-classe/",
+   "en": "A class portrait in review",
+   "de": "Rückblick auf unser Klassenporträt",
+   "fr": "Bilan : portrait de classe",
+   "exam": "/fle/track_gm_kl06/units/bilan-portrait-de-classe-exam/"
+  }
+ ],
+ "track-gm-kl07": [
+  {
+   "unit": "/fle/track_gm_kl07/units/ma-rentree/",
+   "en": "My first day back at school",
+   "de": "Mein erster Schultag nach den Ferien",
+   "fr": "Ma rentrée",
+   "exam": "/fle/track_gm_kl07/units/ma-rentree-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/raconter-le-week-end/",
+   "en": "Talking about the weekend (passé composé)",
+   "de": "Vom Wochenende erzählen (Passé composé)",
+   "fr": "Raconter le week-end (passé composé)",
+   "exam": "/fle/track_gm_kl07/units/raconter-le-week-end-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/mon-quartier/",
+   "en": "My neighbourhood",
+   "de": "Mein Viertel",
+   "fr": "Mon quartier",
+   "exam": "/fle/track_gm_kl07/units/mon-quartier-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/les-repas/",
+   "en": "Meals",
+   "de": "Mahlzeiten",
+   "fr": "Les repas",
+   "exam": "/fle/track_gm_kl07/units/les-repas-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/amis-et-conflits/",
+   "en": "Friends and conflicts",
+   "de": "Freundschaft und Konflikte",
+   "fr": "Amis et conflits",
+   "exam": "/fle/track_gm_kl07/units/amis-et-conflits-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/les-transports/",
+   "en": "Getting around",
+   "de": "Verkehrsmittel",
+   "fr": "Les transports",
+   "exam": "/fle/track_gm_kl07/units/les-transports-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/vacances-en-famille/",
+   "en": "A family holiday",
+   "de": "Familienurlaub",
+   "fr": "Vacances en famille",
+   "exam": "/fle/track_gm_kl07/units/vacances-en-famille-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/le-quebec/",
+   "en": "Quebec",
+   "de": "Québec",
+   "fr": "Le Québec",
+   "exam": "/fle/track_gm_kl07/units/le-quebec-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/fete-d-anniversaire/",
+   "en": "A birthday party",
+   "de": "Eine Geburtstagsfeier",
+   "fr": "Fête d'anniversaire",
+   "exam": "/fle/track_gm_kl07/units/fete-d-anniversaire-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/musique-et-clips/",
+   "en": "Music and music videos",
+   "de": "Musik und Musikvideos",
+   "fr": "Musique et clips",
+   "exam": "/fle/track_gm_kl07/units/musique-et-clips-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/mediation-de-base/",
+   "en": "The basics of language mediation",
+   "de": "Grundlagen der Sprachmittlung",
+   "fr": "Médiation de base",
+   "exam": "/fle/track_gm_kl07/units/mediation-de-base-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl07/units/bilan-portrait-d-une-annee/",
+   "en": "A year in review",
+   "de": "Ein Jahr im Rückblick",
+   "fr": "Bilan : portrait d'une année",
+   "exam": "/fle/track_gm_kl07/units/bilan-portrait-d-une-annee-exam/"
+  }
+ ],
+ "track-gm-kl08": [
+  {
+   "unit": "/fle/track_gm_kl08/units/correspondance-avec-montreal/",
+   "en": "Exchanging letters with Montreal",
+   "de": "Briefwechsel mit Montréal",
+   "fr": "Correspondance avec Montréal",
+   "exam": "/fle/track_gm_kl08/units/correspondance-avec-montreal-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/mes-medias-preferes/",
+   "en": "My favourite media",
+   "de": "Meine Lieblingsmedien",
+   "fr": "Mes médias préférés",
+   "exam": "/fle/track_gm_kl08/units/mes-medias-preferes-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/autour-de-la-planete-francophone/",
+   "en": "Around the French-speaking world",
+   "de": "Unterwegs in der französischsprachigen Welt",
+   "fr": "Autour de la planète francophone",
+   "exam": "/fle/track_gm_kl08/units/autour-de-la-planete-francophone-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/futurs-projets/",
+   "en": "Future plans (futur simple)",
+   "de": "Zukunftspläne (Futur simple)",
+   "fr": "Futurs projets (futur simple)",
+   "exam": "/fle/track_gm_kl08/units/futurs-projets-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/sprachmittlung-de-fr-resume/",
+   "en": "Summarising a German text in French",
+   "de": "Einen deutschen Text auf Französisch zusammenfassen",
+   "fr": "Médiation linguistique DE → résumé FR",
+   "exam": "/fle/track_gm_kl08/units/sprachmittlung-de-fr-resume-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/musiques-du-maghreb/",
+   "en": "Music from the Maghreb",
+   "de": "Musik aus dem Maghreb",
+   "fr": "Musiques du Maghreb",
+   "exam": "/fle/track_gm_kl08/units/musiques-du-maghreb-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/sport-et-equipe/",
+   "en": "Sport and team spirit",
+   "de": "Sport und Teamgeist",
+   "fr": "Sport et esprit d'équipe",
+   "exam": "/fle/track_gm_kl08/units/sport-et-equipe-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/un-allemand-a-paris/",
+   "en": "A German in Paris",
+   "de": "Als Deutsche oder Deutscher in Paris",
+   "fr": "Un·e Allemand·e à Paris",
+   "exam": "/fle/track_gm_kl08/units/un-allemand-a-paris-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/stereotypes-et-prejuges/",
+   "en": "Stereotypes and prejudice",
+   "de": "Stereotype und Vorurteile",
+   "fr": "Stéréotypes et préjugés",
+   "exam": "/fle/track_gm_kl08/units/stereotypes-et-prejuges-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/cinema-quebecois/",
+   "en": "Cinema in Quebec",
+   "de": "Kino in Québec",
+   "fr": "Cinéma québécois",
+   "exam": "/fle/track_gm_kl08/units/cinema-quebecois-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/un-projet-solidaire/",
+   "en": "A project to help others",
+   "de": "Ein Hilfsprojekt",
+   "fr": "Un projet solidaire",
+   "exam": "/fle/track_gm_kl08/units/un-projet-solidaire-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl08/units/bilan-portrait-d-une-rencontre/",
+   "en": "Review of a memorable encounter",
+   "de": "Rückblick auf eine Begegnung",
+   "fr": "Bilan : portrait d'une rencontre",
+   "exam": "/fle/track_gm_kl08/units/bilan-portrait-d-une-rencontre-exam/"
+  }
+ ],
+ "track-gm-kl09": [
+  {
+   "unit": "/fle/track_gm_kl09/units/le-monde-du-travail/",
+   "en": "The world of work (work placement)",
+   "de": "Die Arbeitswelt (Praktikum)",
+   "fr": "Le monde du travail (Praktikum)",
+   "exam": "/fle/track_gm_kl09/units/le-monde-du-travail-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/lettre-de-motivation/",
+   "en": "A cover letter",
+   "de": "Ein Bewerbungsschreiben",
+   "fr": "Lettre de motivation",
+   "exam": "/fle/track_gm_kl09/units/lettre-de-motivation-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/ecologie-au-quotidien/",
+   "en": "Everyday choices for the environment",
+   "de": "Umweltschutz im Alltag",
+   "fr": "Écologie au quotidien",
+   "exam": "/fle/track_gm_kl09/units/ecologie-au-quotidien-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/argumenter-pour-contre/",
+   "en": "Arguing for and against",
+   "de": "Argumente dafür und dagegen",
+   "fr": "Argumenter pour / contre",
+   "exam": "/fle/track_gm_kl09/units/argumenter-pour-contre-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/vivre-en-tunisie/",
+   "en": "Living in Tunisia",
+   "de": "Leben in Tunesien",
+   "fr": "Vivre en Tunisie",
+   "exam": "/fle/track_gm_kl09/units/vivre-en-tunisie-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/podcasts-en-francais/",
+   "en": "Podcasts in French",
+   "de": "Podcasts auf Französisch",
+   "fr": "Podcasts en français",
+   "exam": "/fle/track_gm_kl09/units/podcasts-en-francais-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/harcelement-et-respect/",
+   "en": "Bullying and respect at school",
+   "de": "Mobbing und Respekt in der Schule",
+   "fr": "Harcèlement et respect (au collège)",
+   "exam": "/fle/track_gm_kl09/units/harcelement-et-respect-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/differences-culturelles/",
+   "en": "Cultural differences between France and Germany",
+   "de": "Kulturelle Unterschiede zwischen Frankreich und Deutschland",
+   "fr": "Différences culturelles franco-allemandes",
+   "exam": "/fle/track_gm_kl09/units/differences-culturelles-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/internet-et-vie-privee/",
+   "en": "The internet and privacy",
+   "de": "Internet und Privatsphäre",
+   "fr": "Internet et vie privée",
+   "exam": "/fle/track_gm_kl09/units/internet-et-vie-privee-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/consommation-responsable/",
+   "en": "Responsible consumption",
+   "de": "Verantwortungsvoll konsumieren",
+   "fr": "Consommation responsable",
+   "exam": "/fle/track_gm_kl09/units/consommation-responsable-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/francais-au-travail/",
+   "en": "French at work and a little jargon",
+   "de": "Französisch im Berufsleben und etwas Fachjargon",
+   "fr": "Français au travail (un peu de jargon)",
+   "exam": "/fle/track_gm_kl09/units/francais-au-travail-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl09/units/preparation-mittlere-reife/",
+   "en": "Revising for the intermediate school-leaving exam",
+   "de": "Wiederholung für den mittleren Schulabschluss",
+   "fr": "Préparation diplôme intermédiaire (révisions)",
+   "exam": "/fle/track_gm_kl09/units/preparation-mittlere-reife-exam/"
+  }
+ ],
+ "track-gm-kl10": [
+  {
+   "unit": "/fle/track_gm_kl10/units/transition-formation-emploi/",
+   "en": "Moving from training into work",
+   "de": "Von der Ausbildung ins Berufsleben",
+   "fr": "Transition formation / emploi",
+   "exam": "/fle/track_gm_kl10/units/transition-formation-emploi-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/presse-francaise/",
+   "en": "French newspapers in everyday life",
+   "de": "Französische Zeitungen im Alltag",
+   "fr": "La presse française au quotidien",
+   "exam": "/fle/track_gm_kl10/units/presse-francaise-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/vie-democratique/",
+   "en": "Democracy in France",
+   "de": "Demokratie in Frankreich",
+   "fr": "Vie démocratique en France",
+   "exam": "/fle/track_gm_kl10/units/vie-democratique-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/francophonie-aujourd-hui/",
+   "en": "The French-speaking world today",
+   "de": "Die Frankophonie heute",
+   "fr": "Francophonie aujourd'hui",
+   "exam": "/fle/track_gm_kl10/units/francophonie-aujourd-hui-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/raconter-une-histoire-vraie/",
+   "en": "Telling a true story",
+   "de": "Eine wahre Geschichte erzählen",
+   "fr": "Raconter une histoire vraie",
+   "exam": "/fle/track_gm_kl10/units/raconter-une-histoire-vraie-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/mediation-avancee/",
+   "en": "Advanced German–French language mediation",
+   "de": "Sprachmittlung Deutsch–Französisch für Fortgeschrittene",
+   "fr": "Médiation avancée DE↔FR",
+   "exam": "/fle/track_gm_kl10/units/mediation-avancee-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/engagement-citoyen/",
+   "en": "Young people and civic engagement",
+   "de": "Wie sich Jugendliche gesellschaftlich engagieren",
+   "fr": "Engagement citoyen des jeunes",
+   "exam": "/fle/track_gm_kl10/units/engagement-citoyen-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/reseaux-sociaux/",
+   "en": "Social media and identity",
+   "de": "Soziale Medien und Identität",
+   "fr": "Réseaux sociaux et identité",
+   "exam": "/fle/track_gm_kl10/units/reseaux-sociaux-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/litterature-de-jeunesse/",
+   "en": "French literature for young readers",
+   "de": "Französische Jugendliteratur",
+   "fr": "Littérature de jeunesse FR",
+   "exam": "/fle/track_gm_kl10/units/litterature-de-jeunesse-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/mobilite-erasmus-jeune/",
+   "en": "Youth exchanges with Erasmus",
+   "de": "Jugendaustausch mit Erasmus",
+   "fr": "Mobilité (Erasmus jeune)",
+   "exam": "/fle/track_gm_kl10/units/mobilite-erasmus-jeune-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/preparer-un-discours/",
+   "en": "Preparing a speech",
+   "de": "Eine Rede vorbereiten",
+   "fr": "Préparer un discours",
+   "exam": "/fle/track_gm_kl10/units/preparer-un-discours-exam/"
+  },
+  {
+   "unit": "/fle/track_gm_kl10/units/bilan-fin-de-mittlere-reife/",
+   "en": "Review after the intermediate school-leaving exam",
+   "de": "Rückblick zum mittleren Schulabschluss",
+   "fr": "Bilan : fin de la diplôme intermédiaire",
+   "exam": "/fle/track_gm_kl10/units/bilan-fin-de-mittlere-reife-exam/"
+  }
+ ],
+ "track-e-kl05": [
+  {
+   "unit": "/fle/track_e_kl05/units/e5-le-mot-de-bienvenue/",
+   "en": "A welcome message",
+   "de": "Ein Willkommensgruß",
+   "fr": "Le mot de bienvenue",
+   "exam": "/fle/track_e_kl05/units/e5-le-mot-de-bienvenue-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-les-langues-du-globe/",
+   "en": "Languages around the world",
+   "de": "Die Sprachen der Welt",
+   "fr": "Les langues du globe",
+   "exam": "/fle/track_e_kl05/units/e5-les-langues-du-globe-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-la-photo-mysterieuse/",
+   "en": "The mysterious photo",
+   "de": "Das geheimnisvolle Foto",
+   "fr": "La photo mystérieuse",
+   "exam": "/fle/track_e_kl05/units/e5-la-photo-mysterieuse-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-avant-de-partir/",
+   "en": "Before you leave",
+   "de": "Vor der Abreise",
+   "fr": "Avant de partir",
+   "exam": "/fle/track_e_kl05/units/e5-avant-de-partir-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-les-maisons-jumelles/",
+   "en": "The twin houses",
+   "de": "Die Zwillingshäuser",
+   "fr": "Les maisons jumelles",
+   "exam": "/fle/track_e_kl05/units/e5-les-maisons-jumelles-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-le-menu-des-aventuriers/",
+   "en": "The adventurers’ menu",
+   "de": "Die Speisekarte der Abenteurer",
+   "fr": "Le menu des aventuriers",
+   "exam": "/fle/track_e_kl05/units/e5-le-menu-des-aventuriers-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-le-billet-de-lamitie/",
+   "en": "A note for a friend",
+   "de": "Ein Zettel für eine Freundin",
+   "fr": "Le billet de l’amitié",
+   "exam": "/fle/track_e_kl05/units/e5-le-billet-de-lamitie-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-en-haut-du-bus/",
+   "en": "Upstairs on the bus",
+   "de": "Oben im Doppeldeckerbus",
+   "fr": "En haut du bus",
+   "exam": "/fle/track_e_kl05/units/e5-en-haut-du-bus-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-une-nuit-sous-la-tente/",
+   "en": "A night in a tent",
+   "de": "Eine Nacht im Zelt",
+   "fr": "Une nuit sous la tente",
+   "exam": "/fle/track_e_kl05/units/e5-une-nuit-sous-la-tente-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-une-piste-sonore/",
+   "en": "A sound recording",
+   "de": "Eine Tonaufnahme",
+   "fr": "Une piste sonore",
+   "exam": "/fle/track_e_kl05/units/e5-une-piste-sonore-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-la-piece-sans-paroles/",
+   "en": "A play without words",
+   "de": "Ein Theaterstück ohne Worte",
+   "fr": "La pièce sans paroles",
+   "exam": "/fle/track_e_kl05/units/e5-la-piece-sans-paroles-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl05/units/e5-la-une-des-explorateurs/",
+   "en": "The explorers’ front page",
+   "de": "Die Titelseite der Entdecker",
+   "fr": "La une des explorateurs",
+   "exam": "/fle/track_e_kl05/units/e5-la-une-des-explorateurs-exam/"
+  }
+ ],
+ "track-e-kl06": [
+  {
+   "unit": "/fle/track_e_kl06/units/salutations-et-prenoms-e/",
+   "en": "Greetings and first names",
+   "de": "Begrüßungen und Vornamen",
+   "fr": "Salutations et prénoms",
+   "exam": "/fle/track_e_kl06/units/salutations-et-prenoms-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/ma-famille-e/",
+   "en": "My family",
+   "de": "Meine Familie",
+   "fr": "Ma famille",
+   "exam": "/fle/track_e_kl06/units/ma-famille-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/mon-college-e/",
+   "en": "My secondary school",
+   "de": "Meine weiterführende Schule",
+   "fr": "Mon collège",
+   "exam": "/fle/track_e_kl06/units/mon-college-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/ma-journee-e/",
+   "en": "My day",
+   "de": "Mein Tagesablauf",
+   "fr": "Ma journée",
+   "exam": "/fle/track_e_kl06/units/ma-journee-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/gouts-et-couleurs/",
+   "en": "Tastes and colours",
+   "de": "Vorlieben und Farben",
+   "fr": "Goûts et couleurs",
+   "exam": "/fle/track_e_kl06/units/gouts-et-couleurs-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/au-marche-e/",
+   "en": "At the market",
+   "de": "Auf dem Markt",
+   "fr": "Au marché",
+   "exam": "/fle/track_e_kl06/units/au-marche-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/le-temps-et-l-heure-e/",
+   "en": "Time and telling the time",
+   "de": "Zeit und Uhrzeit",
+   "fr": "Le temps et l'heure",
+   "exam": "/fle/track_e_kl06/units/le-temps-et-l-heure-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/premiere-poesie/",
+   "en": "An introduction to poetry with Prévert",
+   "de": "Einstieg in die Lyrik mit Prévert",
+   "fr": "Première poésie : Prévert simple",
+   "exam": "/fle/track_e_kl06/units/premiere-poesie-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/ma-chambre-e/",
+   "en": "My room and my home",
+   "de": "Mein Zimmer und mein Zuhause",
+   "fr": "Ma chambre, ma maison",
+   "exam": "/fle/track_e_kl06/units/ma-chambre-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/mes-loisirs-e/",
+   "en": "My hobbies",
+   "de": "Meine Hobbys",
+   "fr": "Mes loisirs",
+   "exam": "/fle/track_e_kl06/units/mes-loisirs-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/voyage-decouverte/",
+   "en": "Discovering Strasbourg",
+   "de": "Straßburg entdecken",
+   "fr": "Voyage de découverte (Strasbourg)",
+   "exam": "/fle/track_e_kl06/units/voyage-decouverte-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl06/units/bilan-portrait-e/",
+   "en": "Looking back at my self-portrait",
+   "de": "Rückblick auf mein Selbstporträt",
+   "fr": "Bilan : mon portrait",
+   "exam": "/fle/track_e_kl06/units/bilan-portrait-e-exam/"
+  }
+ ],
+ "track-e-kl07": [
+  {
+   "unit": "/fle/track_e_kl07/units/la-rentree-e/",
+   "en": "Back to school",
+   "de": "Schulanfang",
+   "fr": "La rentrée",
+   "exam": "/fle/track_e_kl07/units/la-rentree-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/raconter-une-anecdote/",
+   "en": "Telling an anecdote",
+   "de": "Eine Anekdote erzählen",
+   "fr": "Raconter une anecdote",
+   "exam": "/fle/track_e_kl07/units/raconter-une-anecdote-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/mon-quartier-e/",
+   "en": "My neighbourhood",
+   "de": "Mein Viertel",
+   "fr": "Mon quartier",
+   "exam": "/fle/track_e_kl07/units/mon-quartier-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/repas-en-famille-e/",
+   "en": "A family meal",
+   "de": "Ein Essen mit der Familie",
+   "fr": "Repas en famille",
+   "exam": "/fle/track_e_kl07/units/repas-en-famille-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/amis-et-conflits-e/",
+   "en": "Friends and conflicts",
+   "de": "Freundschaft und Konflikte",
+   "fr": "Amis et conflits",
+   "exam": "/fle/track_e_kl07/units/amis-et-conflits-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/transports-et-mobilite/",
+   "en": "Transport and mobility",
+   "de": "Verkehr und Mobilität",
+   "fr": "Transports et mobilité",
+   "exam": "/fle/track_e_kl07/units/transports-et-mobilite-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/vacances-en-bretagne/",
+   "en": "Holidays in Brittany",
+   "de": "Ferien in der Bretagne",
+   "fr": "Vacances en Bretagne",
+   "exam": "/fle/track_e_kl07/units/vacances-en-bretagne-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/le-quebec-e/",
+   "en": "Quebec and its variety of French",
+   "de": "Québec und sein Französisch",
+   "fr": "Le Québec — un autre français",
+   "exam": "/fle/track_e_kl07/units/le-quebec-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/fete-et-invitations/",
+   "en": "A party and invitations",
+   "de": "Eine Feier und Einladungen",
+   "fr": "Fête et invitations",
+   "exam": "/fle/track_e_kl07/units/fete-et-invitations-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/musique-et-chanson-e/",
+   "en": "French-language music and songs",
+   "de": "Französischsprachige Musik und Lieder",
+   "fr": "Musique et chanson francophones",
+   "exam": "/fle/track_e_kl07/units/musique-et-chanson-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/premiere-mediation/",
+   "en": "First steps in German-to-French language mediation",
+   "de": "Erste Schritte in der Sprachmittlung vom Deutschen ins Französische",
+   "fr": "Première médiation DE → FR",
+   "exam": "/fle/track_e_kl07/units/premiere-mediation-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl07/units/bilan-progres-7e-e/",
+   "en": "My progress in Year 7",
+   "de": "Meine Fortschritte in Klasse 7",
+   "fr": "Bilan : mes progrès en 7e",
+   "exam": "/fle/track_e_kl07/units/bilan-progres-7e-e-exam/"
+  }
+ ],
+ "track-e-kl08": [
+  {
+   "unit": "/fle/track_e_kl08/units/la-rentree-en-8e/",
+   "en": "Back to school in Year 8",
+   "de": "Schulstart in Klasse 8",
+   "fr": "La rentrée en 8e",
+   "exam": "/fle/track_e_kl08/units/la-rentree-en-8e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/correspondance-avec-montreal-e/",
+   "en": "Exchanging letters with Montreal",
+   "de": "Briefwechsel mit Montréal",
+   "fr": "Correspondance avec Montréal",
+   "exam": "/fle/track_e_kl08/units/correspondance-avec-montreal-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/mes-medias-preferes-e/",
+   "en": "My favourite media",
+   "de": "Meine Lieblingsmedien",
+   "fr": "Mes médias préférés",
+   "exam": "/fle/track_e_kl08/units/mes-medias-preferes-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/autour-de-la-planete-francophone-e/",
+   "en": "Around the French-speaking world",
+   "de": "Unterwegs in der französischsprachigen Welt",
+   "fr": "Autour de la planète francophone",
+   "exam": "/fle/track_e_kl08/units/autour-de-la-planete-francophone-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/sprachmittlung-de-fr-resume-e/",
+   "en": "Summarising a German text in French",
+   "de": "Einen deutschen Text auf Französisch zusammenfassen",
+   "fr": "Médiation linguistique DE → résumé FR",
+   "exam": "/fle/track_e_kl08/units/sprachmittlung-de-fr-resume-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/musiques-du-maghreb-e/",
+   "en": "Music from the Maghreb",
+   "de": "Musik aus dem Maghreb",
+   "fr": "Musiques du Maghreb",
+   "exam": "/fle/track_e_kl08/units/musiques-du-maghreb-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/champs-de-bataille/",
+   "en": "The battlefields of Verdun and Ypres",
+   "de": "Die Schlachtfelder von Verdun und Ypern",
+   "fr": "Champs de bataille (Verdun / Ypres)",
+   "exam": "/fle/track_e_kl08/units/champs-de-bataille-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/un-allemand-a-paris-e/",
+   "en": "A German in Paris",
+   "de": "Als Deutsche oder Deutscher in Paris",
+   "fr": "Un·e Allemand·e à Paris",
+   "exam": "/fle/track_e_kl08/units/un-allemand-a-paris-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/stereotypes-et-prejuges-e/",
+   "en": "Stereotypes and prejudice",
+   "de": "Stereotype und Vorurteile",
+   "fr": "Stéréotypes et préjugés",
+   "exam": "/fle/track_e_kl08/units/stereotypes-et-prejuges-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/cinema-quebecois-e/",
+   "en": "Cinema in Quebec",
+   "de": "Kino in Québec",
+   "fr": "Cinéma québécois",
+   "exam": "/fle/track_e_kl08/units/cinema-quebecois-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/un-projet-solidaire-e/",
+   "en": "A project to help others",
+   "de": "Ein Hilfsprojekt",
+   "fr": "Un projet solidaire",
+   "exam": "/fle/track_e_kl08/units/un-projet-solidaire-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl08/units/bilan-portrait-d-une-rencontre-e/",
+   "en": "Review of a memorable encounter",
+   "de": "Rückblick auf eine Begegnung",
+   "fr": "Bilan : Portrait d'une rencontre",
+   "exam": "/fle/track_e_kl08/units/bilan-portrait-d-une-rencontre-e-exam/"
+  }
+ ],
+ "track-e-kl09": [
+  {
+   "unit": "/fle/track_e_kl09/units/le-monde-du-travail-e/",
+   "en": "The world of work (career exploration at school)",
+   "de": "Die Arbeitswelt (Berufsorientierungspraktikum in der Oberstufe)",
+   "fr": "Le monde du travail (stage d'orientation au lycée)",
+   "exam": "/fle/track_e_kl09/units/le-monde-du-travail-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/lettre-de-motivation-e/",
+   "en": "A cover letter in French",
+   "de": "Ein Bewerbungsschreiben auf Französisch",
+   "fr": "Lettre de motivation (FR)",
+   "exam": "/fle/track_e_kl09/units/lettre-de-motivation-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/ecologie-au-quotidien-e/",
+   "en": "Everyday choices for the environment",
+   "de": "Umweltschutz im Alltag",
+   "fr": "Écologie au quotidien",
+   "exam": "/fle/track_e_kl09/units/ecologie-au-quotidien-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/argumenter-pour-contre-e/",
+   "en": "Arguing for and against",
+   "de": "Argumente dafür und dagegen",
+   "fr": "Argumenter pour / contre",
+   "exam": "/fle/track_e_kl09/units/argumenter-pour-contre-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/le-petit-nicolas/",
+   "en": "Reading *Le Petit Nicolas* together (extracts)",
+   "de": "Gemeinsam *Le Petit Nicolas* lesen (Auszüge)",
+   "fr": "Lecture suivie : *Le Petit Nicolas* (extraits)",
+   "exam": "/fle/track_e_kl09/units/le-petit-nicolas-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/podcasts-en-francais-e/",
+   "en": "Podcasts in French",
+   "de": "Podcasts auf Französisch",
+   "fr": "Podcasts en français",
+   "exam": "/fle/track_e_kl09/units/podcasts-en-francais-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/harcelement-et-respect-e/",
+   "en": "Bullying and respect",
+   "de": "Mobbing und Respekt",
+   "fr": "Harcèlement et respect",
+   "exam": "/fle/track_e_kl09/units/harcelement-et-respect-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/differences-culturelles-e/",
+   "en": "Cultural differences between France and Germany",
+   "de": "Kulturelle Unterschiede zwischen Frankreich und Deutschland",
+   "fr": "Différences culturelles franco-allemandes",
+   "exam": "/fle/track_e_kl09/units/differences-culturelles-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/internet-et-vie-privee-e/",
+   "en": "The internet and privacy",
+   "de": "Internet und Privatsphäre",
+   "fr": "Internet et vie privée",
+   "exam": "/fle/track_e_kl09/units/internet-et-vie-privee-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/consommation-responsable-e/",
+   "en": "Responsible consumption",
+   "de": "Verantwortungsvoll konsumieren",
+   "fr": "Consommation responsable",
+   "exam": "/fle/track_e_kl09/units/consommation-responsable-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/francais-au-travail-e/",
+   "en": "French at work",
+   "de": "Französisch im Berufsleben",
+   "fr": "Français au travail",
+   "exam": "/fle/track_e_kl09/units/francais-au-travail-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl09/units/bilan-9e-e/",
+   "en": "Year 9 review and the road to sixth form",
+   "de": "Rückblick auf Klasse 9 und Ausblick auf die Oberstufe",
+   "fr": "Bilan : 9e en route vers le cycle terminal",
+   "exam": "/fle/track_e_kl09/units/bilan-9e-e-exam/"
+  }
+ ],
+ "track-e-kl10": [
+  {
+   "unit": "/fle/track_e_kl10/units/transition-vers-la-kursstufe/",
+   "en": "Moving into upper secondary school",
+   "de": "Übergang in die Oberstufe",
+   "fr": "Transition vers le cycle terminal",
+   "exam": "/fle/track_e_kl10/units/transition-vers-la-kursstufe-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/presse-francaise-e/",
+   "en": "The French press",
+   "de": "Die französische Presse",
+   "fr": "La presse française",
+   "exam": "/fle/track_e_kl10/units/presse-francaise-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/vie-democratique-e/",
+   "en": "Democracy in France",
+   "de": "Demokratie in Frankreich",
+   "fr": "Vie démocratique en France",
+   "exam": "/fle/track_e_kl10/units/vie-democratique-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/francophonie-aujourd-hui-e/",
+   "en": "The French-speaking world today",
+   "de": "Die Frankophonie heute",
+   "fr": "Francophonie aujourd'hui",
+   "exam": "/fle/track_e_kl10/units/francophonie-aujourd-hui-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/premiere-analyse-poesie/",
+   "en": "Analysing a poem for the first time",
+   "de": "Ein erstes Gedicht analysieren",
+   "fr": "Première analyse : un poème",
+   "exam": "/fle/track_e_kl10/units/premiere-analyse-poesie-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/mediation-avancee-e/",
+   "en": "Advanced German–French language mediation",
+   "de": "Sprachmittlung Deutsch–Französisch für Fortgeschrittene",
+   "fr": "Médiation avancée DE↔FR",
+   "exam": "/fle/track_e_kl10/units/mediation-avancee-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/engagement-citoyen-e/",
+   "en": "Young people and civic engagement",
+   "de": "Wie sich Jugendliche gesellschaftlich engagieren",
+   "fr": "Engagement citoyen des jeunes",
+   "exam": "/fle/track_e_kl10/units/engagement-citoyen-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/reseaux-sociaux-e/",
+   "en": "Social media and identity",
+   "de": "Soziale Medien und Identität",
+   "fr": "Réseaux sociaux et identité",
+   "exam": "/fle/track_e_kl10/units/reseaux-sociaux-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/extraits-romans-jeunes/",
+   "en": "Extracts from French young adult novels",
+   "de": "Auszüge aus französischen Jugendromanen",
+   "fr": "Extraits de romans jeunes (FR)",
+   "exam": "/fle/track_e_kl10/units/extraits-romans-jeunes-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/mobilite-erasmus-jeune-e/",
+   "en": "Youth exchanges with Erasmus",
+   "de": "Jugendaustausch mit Erasmus",
+   "fr": "Mobilité (Erasmus jeune)",
+   "exam": "/fle/track_e_kl10/units/mobilite-erasmus-jeune-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/preparer-un-discours-e/",
+   "en": "Preparing a speech",
+   "de": "Eine Rede vorbereiten",
+   "fr": "Préparer un discours",
+   "exam": "/fle/track_e_kl10/units/preparer-un-discours-e-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl10/units/bilan-fin-sek-i/",
+   "en": "Review at the end of lower secondary school",
+   "de": "Rückblick zum Ende der Sekundarstufe I",
+   "fr": "Bilan : fin de la Sekundarstufe I",
+   "exam": "/fle/track_e_kl10/units/bilan-fin-sek-i-exam/"
+  }
+ ],
+ "track-e-kl11": [
+  {
+   "unit": "/fle/track_e_kl11/units/ecrire-sur-soi/",
+   "en": "Writing about yourself (Annie Ernaux)",
+   "de": "Über sich selbst schreiben (Annie Ernaux)",
+   "fr": "Écrire sur soi (Annie Ernaux)",
+   "exam": "/fle/track_e_kl11/units/ecrire-sur-soi-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/francophonie-postcoloniale/",
+   "en": "The postcolonial French-speaking world",
+   "de": "Die postkoloniale Frankophonie",
+   "fr": "Francophonie postcoloniale",
+   "exam": "/fle/track_e_kl11/units/francophonie-postcoloniale-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/presse-d-opinion/",
+   "en": "Opinion journalism",
+   "de": "Meinungsjournalismus",
+   "fr": "Presse d'opinion",
+   "exam": "/fle/track_e_kl11/units/presse-d-opinion-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/court-metrage/",
+   "en": "A French-language short film",
+   "de": "Ein französischsprachiger Kurzfilm",
+   "fr": "Court-métrage francophone",
+   "exam": "/fle/track_e_kl11/units/court-metrage-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/mediation-academique/",
+   "en": "Academic language mediation",
+   "de": "Sprachmittlung im akademischen Kontext",
+   "fr": "Médiation académique",
+   "exam": "/fle/track_e_kl11/units/mediation-academique-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/argumentation-structuree/",
+   "en": "Structuring an argument",
+   "de": "Eine Argumentation aufbauen",
+   "fr": "Argumentation structurée",
+   "exam": "/fle/track_e_kl11/units/argumentation-structuree-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/extrait-roman-contemporain/",
+   "en": "An extract from a contemporary novel",
+   "de": "Auszug aus einem zeitgenössischen Roman",
+   "fr": "Extrait de roman contemporain",
+   "exam": "/fle/track_e_kl11/units/extrait-roman-contemporain-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/voix-feminines/",
+   "en": "Women’s voices in literature",
+   "de": "Frauenstimmen in der Literatur",
+   "fr": "Voix féminines en littérature",
+   "exam": "/fle/track_e_kl11/units/voix-feminines-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/histoire-et-memoire/",
+   "en": "History and memory (Vichy, Algeria)",
+   "de": "Geschichte und Erinnerung (Vichy, Algerien)",
+   "fr": "Histoire et mémoire (Vichy, Algérie)",
+   "exam": "/fle/track_e_kl11/units/histoire-et-memoire-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/ecologie-en-france/",
+   "en": "Environmental issues in France",
+   "de": "Umweltschutz in Frankreich",
+   "fr": "Écologie en France",
+   "exam": "/fle/track_e_kl11/units/ecologie-en-france-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/discours-politique/",
+   "en": "Analysing a political speech",
+   "de": "Eine politische Rede analysieren",
+   "fr": "Discours politique : analyser",
+   "exam": "/fle/track_e_kl11/units/discours-politique-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl11/units/bilan-classe-11/",
+   "en": "Review of Year 11",
+   "de": "Rückblick auf Klasse 11",
+   "fr": "Bilan : 11e",
+   "exam": "/fle/track_e_kl11/units/bilan-classe-11-exam/"
+  }
+ ],
+ "track-e-kl12": [
+  {
+   "unit": "/fle/track_e_kl12/units/introduire-camus/",
+   "en": "Introduction to Camus’s *L’Étranger*",
+   "de": "Einführung in Camus’ *L’Étranger*",
+   "fr": "Introduire : *L'Étranger* (Camus)",
+   "exam": "/fle/track_e_kl12/units/introduire-camus-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/analyse-stylistique/",
+   "en": "Analysing style",
+   "de": "Stilanalyse",
+   "fr": "Analyse stylistique",
+   "exam": "/fle/track_e_kl12/units/analyse-stylistique-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/decolonisation-litteraire/",
+   "en": "Decolonisation in literature (Maryse Condé)",
+   "de": "Dekolonisierung in der Literatur (Maryse Condé)",
+   "fr": "Décolonisation littéraire (Maryse Condé)",
+   "exam": "/fle/track_e_kl12/units/decolonisation-litteraire-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/presse-engagee/",
+   "en": "Journalism with a point of view (*Le Monde diplomatique*)",
+   "de": "Journalismus mit Haltung (*Le Monde diplomatique*)",
+   "fr": "Presse engagée (*Le Monde diplomatique*)",
+   "exam": "/fle/track_e_kl12/units/presse-engagee-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/mediation-fr-de/",
+   "en": "French–German language mediation (final exam)",
+   "de": "Sprachmittlung Französisch–Deutsch (Abschlussprüfung)",
+   "fr": "Médiation FR↔DE (épreuve finale)",
+   "exam": "/fle/track_e_kl12/units/mediation-fr-de-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/etude-de-roman/",
+   "en": "Studying a novel in full (selected extracts)",
+   "de": "Eine Ganzschrift untersuchen (Auszüge)",
+   "fr": "Étude de roman complet (extraits)",
+   "exam": "/fle/track_e_kl12/units/etude-de-roman-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/discours-radio/",
+   "en": "Speeches on the radio (France Inter)",
+   "de": "Reden im Radio (France Inter)",
+   "fr": "Discours et radio (France Inter)",
+   "exam": "/fle/track_e_kl12/units/discours-radio-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/gender-litteraire/",
+   "en": "Gender in contemporary literature",
+   "de": "Geschlechterrollen in der Gegenwartsliteratur",
+   "fr": "Gender et littérature contemporaine",
+   "exam": "/fle/track_e_kl12/units/gender-litteraire-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/memoire-et-traumatisme/",
+   "en": "Memory and trauma (Modiano)",
+   "de": "Erinnerung und Trauma (Modiano)",
+   "fr": "Mémoire et traumatisme (Modiano)",
+   "exam": "/fle/track_e_kl12/units/memoire-et-traumatisme-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/argumenter-en-public/",
+   "en": "Arguing a case in public (oral exam)",
+   "de": "Vor Publikum argumentieren (Kommunikationsprüfung)",
+   "fr": "Argumenter en public (épreuve communicative)",
+   "exam": "/fle/track_e_kl12/units/argumenter-en-public-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/preparer-l-abitur-ecrit/",
+   "en": "Preparing for the written final exam",
+   "de": "Vorbereitung auf die schriftliche Abschlussprüfung",
+   "fr": "Préparer l'épreuve finale écrit",
+   "exam": "/fle/track_e_kl12/units/preparer-l-abitur-ecrit-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl12/units/bilan-12e/",
+   "en": "Review of Year 12",
+   "de": "Rückblick auf Klasse 12",
+   "fr": "Bilan : 12e",
+   "exam": "/fle/track_e_kl12/units/bilan-12e-exam/"
+  }
+ ],
+ "track-e-kl13": [
+  {
+   "unit": "/fle/track_e_kl13/units/synthese-themes-litteraires/",
+   "en": "Bringing literary themes together",
+   "de": "Literarische Themen zusammenführen",
+   "fr": "Synthèse des thèmes littéraires",
+   "exam": "/fle/track_e_kl13/units/synthese-themes-litteraires-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/francophonie-pluralite/",
+   "en": "Cultural diversity in the French-speaking world",
+   "de": "Kulturelle Vielfalt in der Frankophonie",
+   "fr": "Francophonie : pluralité culturelle",
+   "exam": "/fle/track_e_kl13/units/francophonie-pluralite-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/essai-personnel/",
+   "en": "Structuring a personal essay",
+   "de": "Einen persönlichen Essay gliedern",
+   "fr": "Essai personnel : structure",
+   "exam": "/fle/track_e_kl13/units/essai-personnel-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/abitur-mock-1/",
+   "en": "Practice final exam 1 — newspaper article",
+   "de": "Probeabschlussprüfung 1 — Zeitungsartikel",
+   "fr": "épreuve finale mock 1 — texte journalistique",
+   "exam": "/fle/track_e_kl13/units/abitur-mock-1-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/abitur-mock-2/",
+   "en": "Practice final exam 2 — literary extract",
+   "de": "Probeabschlussprüfung 2 — literarischer Auszug",
+   "fr": "épreuve finale mock 2 — extrait littéraire",
+   "exam": "/fle/track_e_kl13/units/abitur-mock-2-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/mediation-finale/",
+   "en": "French–German language mediation (final)",
+   "de": "Sprachmittlung Französisch–Deutsch (Abschluss)",
+   "fr": "Médiation FR↔DE (finale)",
+   "exam": "/fle/track_e_kl13/units/mediation-finale-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/kommunikationspruefung-prep/",
+   "en": "Preparing for the oral exam",
+   "de": "Vorbereitung auf die Kommunikationsprüfung",
+   "fr": "épreuve communicative : préparation",
+   "exam": "/fle/track_e_kl13/units/kommunikationspruefung-prep-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/discussion-sur-stimulus/",
+   "en": "Discussing an image",
+   "de": "Über ein Bild diskutieren",
+   "fr": "Discussion sur stimulus visuel",
+   "exam": "/fle/track_e_kl13/units/discussion-sur-stimulus-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/monologue-et-presentation/",
+   "en": "Speaking on your own about a set of documents",
+   "de": "Einen Vortrag zu einer Materialsammlung halten",
+   "fr": "Monologue : présenter un dossier",
+   "exam": "/fle/track_e_kl13/units/monologue-et-presentation-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/reflexion-sur-soi/",
+   "en": "Reflecting on your experience of learning French",
+   "de": "Über den eigenen Lernweg im Französischen nachdenken",
+   "fr": "Réflexion sur son propre parcours FLE",
+   "exam": "/fle/track_e_kl13/units/reflexion-sur-soi-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/abitur-mock-final/",
+   "en": "Final mock exam under exam conditions",
+   "de": "Letzte Probeprüfung unter Prüfungsbedingungen",
+   "fr": "épreuve finale mock final (conditions réelles)",
+   "exam": "/fle/track_e_kl13/units/abitur-mock-final-exam/"
+  },
+  {
+   "unit": "/fle/track_e_kl13/units/bilan-final-abitur/",
+   "en": "Final review before the exam",
+   "de": "Letzte Wiederholung vor der Abschlussprüfung",
+   "fr": "Bilan final : épreuve finale en vue",
+   "exam": "/fle/track_e_kl13/units/bilan-final-abitur-exam/"
+  }
+ ]
+}

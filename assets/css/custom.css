@@ -247,3 +247,59 @@ body[class] .worldmap .wm-cap:focus-visible {outline:2px solid currentColor}
 #partner summary{font-weight:600;cursor:pointer}
 #partner .pair-text{font-size:1.12em;text-align:start;line-height:1.7;border-inline-start:.35rem solid;padding-inline-start:1.2rem}
 #partner .pair-text[dir=rtl]{font-family:system-ui,sans-serif}
+
+/* Lesson finder */
+.finder {
+  padding:1.9rem 2.4rem;
+  border:1px solid var(--boulingua-border);
+  border-radius:1.2rem;
+  margin-block-end:3rem;
+  background:var(--boulingua-surface);
+  color:var(--boulingua-fg);
+  text-align:start;
+}
+.finder [hidden] {display:none!important}
+body[class] .content .finder h2 {margin:0 0 1rem;padding:0;border:0;font-size:2.4rem}
+.finder-controls {display:grid;grid-template-columns:1fr 1.15fr 2fr;gap:1.6rem}
+.finder-controls label {display:grid;min-width:0;gap:.45rem;font-weight:600;font-size:1.6rem}
+.finder select,.finder button {
+  font:inherit;
+  font-weight:400;
+  font-size:1.7rem;
+  border:1px solid var(--boulingua-fg-muted);
+  background:var(--boulingua-page-bg);
+  color:inherit;
+  padding:.65rem .9rem;
+  min-height:4.5rem;
+  border-radius:.6rem;
+  cursor:pointer;
+}
+.finder select {width:100%;min-width:0;text-overflow:ellipsis}
+.finder select:focus-visible {outline:3px solid var(--boulingua-accent);outline-offset:3px}
+.finder-actions {display:flex;align-items:center;gap:1.6rem;margin-block-start:1.8rem;flex-wrap:wrap}
+body[class] .content .finder-actions p {margin:0;flex:1 1 16rem;font-size:1.8rem;line-height:1.3;text-align:start}
+body[class] .content .finder-actions a {
+  font-weight:700;
+  font-size:1.7rem;
+  min-height:4.5rem;
+  display:inline-flex;
+  align-items:center;
+  text-decoration:underline;
+}
+body[class] .content .finder-actions .finder-unit {
+  color:var(--boulingua-page-bg);
+  background:var(--boulingua-accent);
+  padding:.55rem 1.7rem;
+  border-radius:.6rem;
+  text-decoration:none;
+}
+body[class] .content .finder-unit:focus-visible {outline-color:var(--boulingua-accent)}
+body[class] .content .finder-actions .finder-unit:hover {text-decoration:underline}
+@media (max-width:760px) {
+  .finder {padding:1.5rem}
+  .finder-controls {grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+  .finder-controls label {align-content:end}
+  .finder-controls label:last-child {grid-column:1/-1}
+  .finder-actions {margin-block-start:1.1rem;gap:.7rem 1.6rem}
+  body[class] .content .finder-actions p {flex-basis:100%}
+}
