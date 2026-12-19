@@ -8,7 +8,7 @@
         {{ $names := dict "afl" "Arabisch" "cfl" "Chinesisch" "gfl" "Griechisch" "ils" "Italienisch" "jfl" "Japanisch" "lle" "Latein" "nvt" "Niederländisch" "nsf" "Norwegisch" "pfa" "Persisch" "pfl" "Polnisch" "ple" "Portugiesisch" "rki" "Russisch" "ele" "Spanisch" "tfl" "Türkisch" "ufl" "Ukrainisch" }}
         {{ range $code, $name := $names }}
           {{ $match := index (where hugo.Data.worldmap "code" $code) 0 }}
-          <option value="{{ $code }}" data-url="{{ $match.url }}" {{ if eq $code "ele" }}selected{{ end }}>{{ $name }}</option>
+          <option value="{{ $code }}" data-url="{{ $match.url }}" data-name="{{ $name }}" {{ if eq $code "ele" }}selected{{ end }}>{{ $name }}</option>
         {{ end }}
       </select>
     </label>
@@ -97,7 +97,11 @@
       const question = page.querySelector('article #practise ~ h3[id^="aufgabe-2-"] + p');
       const answer = page.querySelector('article details[data-role="key"] ol > li:nth-child(2)');
       if (![reading, question, answer].every(el => el?.textContent.trim())) throw new Error("Incomplete exercise");
-      find("h4").textContent = language.selectedOptions[0].text + " · " + anchor.textContent.trim();
+      const name = document.createElement("span");
+      const title = document.createElement("span");
+      name.textContent = language.selectedOptions[0].dataset.name;
+      title.textContent = anchor.textContent.trim();
+      find("h4").replaceChildren(name, " · ", title);
       find(".pair-question").textContent = question.textContent.trim();
       find(".pair-role").textContent = latin ?
         "Lies die lateinische Vorlage abschnittsweise. Lass B eine Satzgrenze begründen und eine erste Übersetzung versuchen." :
