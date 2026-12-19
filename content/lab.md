@@ -3,7 +3,7 @@ title: "Boulingua Lab"
 description: "Use the R package and local Shiny app to practise in 18 languages with optional local feedback."
 ---
 
-**Boulingua Lab** includes 720 units in German, English and French in a Shiny app that runs on your computer. Once installed, the app supports offline study from the first dialogue to the final practice assessment.
+The 720 units in **Boulingua Lab** cover German, English and French. The Shiny app runs on your computer. Once you have installed it, you can work offline from the first dialogue to the final practice assessment.
 
 <div class="lab-links">
   <a href="https://github.com/boulingua/boulinguaLab#start-in-r">Package guide</a>
@@ -25,11 +25,11 @@ Download the illustrated guide for offline use in [English](https://github.com/b
 
 ## Optional editions
 
-The development version on GitHub can also open [15 practice editions](../platforms/#open-practice-editions) with German instructions. Each download adds 20 courses for one language. The drafts await language and classroom review. Microphone exercises are available in the three bundled languages.
+With the development version on GitHub, you can also open [15 practice editions](../platforms/#open-practice-editions) with instructions in German. Each download adds 20 courses in one language. These drafts still require linguistic review and classroom testing. Microphone exercises are available in the three bundled languages.
 
-In the reading step, **Read with device voice** appears when the browser reports a matching local voice. It reads the passage only. Computer pronunciation may vary. These editions do not include reviewed recordings.
+If your browser reports a matching local voice, **Read with device voice** appears in the reading step. The device reads only the passage. Pronunciation may vary with the synthesised voice. The practice editions do not include reviewed recordings.
 
-Run the download once while online. For Spanish, use the code ele. Keep the saved file and use the last line to reopen it offline.
+In the following example, ele identifies the Spanish edition. Download the file once while online and retain it on your computer. To reopen the same file offline, run the last line.
 
 ~~~r
 boulinguaLab::practice_editions()

@@ -3,7 +3,7 @@ title: "Platforms"
 date: 2025-01-01
 ---
 
-For each of the three original languages, **20 courses and 240 units** are available, with twelve units per course. Choose one of five CEFR levels from A1 through C1, a G + M course for years 5–10 or an E course for years 5–13. Each collection includes worksheets, slides and optional practice assessments.
+Each of the three original languages has **20 courses and 240 units**, with twelve units per course. Choose one of five CEFR levels from A1 through C1, a G + M course for years 5–10 or an E course for years 5–13. Each collection includes worksheets, slides and optional practice assessments.
 
 - [English · EFL](https://boulingua.github.io/efl/) covers listening, reading, speaking and writing in English.
 - [Français · FLE](https://boulingua.github.io/fle/) combines French dialogues, vocabulary and written and spoken tasks.
@@ -14,17 +14,17 @@ For each of the three original languages, **20 courses and 240 units** are avail
 
 ## Open practice editions
 
-DaF, EFL and FLE have been editorially reviewed. The 15 additional language editions are still under review.
+Editorial review is complete for DaF, EFL and FLE. Review of the 15 additional language editions is still in progress.
 
 The additional courses adapt classroom situations and tasks from the original courses to other languages. The adaptations used machine translation and locally hosted language models. The approach follows the workflow described by CTTIR, which also includes GWDG’s KISSKI service.
 
-Choose a language for 20 courses, 240 illustrated lessons and 240 practice assessments with public solutions. Use the slider to change the language of explanations. Latin focuses on reading and translation. Language review, curriculum alignment and classroom trials are pending. [Download an optional edition for Boulingua Lab](../lab/#optional-editions) to work offline.
+For each language, the 20 courses comprise 240 illustrated lessons and 240 practice assessments. The solutions are publicly available. Use the slider to select the language of the explanations. The emphasis in Latin is on reading and translation. Language review, curriculum alignment and classroom trials are pending. [Download an optional edition for Boulingua Lab](../lab/#optional-editions) to work offline.
 
 {{< practice-courses >}}
 
 ## Listen and respond
 
-Choose a language, a course and a unit. One person reads the passage and the other answers a question. Latin uses paired translation. The exercise loads the text and suggested answer directly from the selected course.
+Select a language, a course and a unit. The exercise retrieves the passage and the suggested answer directly from that course. One person reads the passage and the other answers a question. For Latin, the two participants work on a translation together.
 
 {{< partner >}}
 
