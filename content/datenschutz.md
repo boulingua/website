@@ -43,23 +43,12 @@ Stelle. Die [Dokumentation der Software](https://plausible.io/data-policy)
 beschreibt Plausible allgemein; sie bestätigt nicht die konkrete
 Serverkonfiguration dieses Angebots.
 
-## 4. VG Wort Zählpixel (METIS)
+## 4. VG WORT
 
-Auf einigen Seiten dieser Website werden Zählpixel der Verwertungsgesellschaft
-Wort (VG Wort, Untere Weidenstraße 5, 81543 München) eingebunden. Diese
-sogenannten METIS-Zählmarken ermöglichen es, die Zugriffe auf
-urheberrechtlich geschützte Texte zu messen, um Autorinnen und Autoren am
-gesetzlichen Vergütungsanspruch nach §§ 53 ff. UrhG zu beteiligen. Die
-Zählmarke besteht aus einem 1×1-Pixel-Bild, das von der INFOnline GmbH im
-Auftrag der VG Wort ausgeliefert wird. Erfasst werden anonymisierte
-Zugriffsdaten; die IP-Adresse wird ausschließlich in stark gekürzter Form
-(als nicht zurückrechenbarer Hashwert) verarbeitet und nicht dauerhaft
-gespeichert. Eine Zusammenführung mit anderen Daten oder eine Identifikation
-der Nutzerinnen und Nutzer findet nicht statt. Rechtsgrundlage ist Art. 6
-Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in der korrekten
-Abrechnung urheberrechtlicher Vergütungsansprüche. Weitere Informationen
-sowie Widerspruchsmöglichkeiten finden sich unter
-[https://www.vgwort.de/datenschutz.html](https://www.vgwort.de/datenschutz.html).
+Das Portal selbst enthält keine Zählmarken der VG WORT. Solche Marken
+sind auf ausgewählten Textseiten der verlinkten Originalkurse DaF, EFL
+und FLE eingebunden. Für die 15 weiteren Sprachfassungen werden keine
+VG-WORT-Zählmarken verwendet.
 
 ## Darstellung und lokale Lernanwendung
 
